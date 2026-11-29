@@ -170,5 +170,9 @@ Note sulla build ([vite.config.js](vite.config.js)):
   progetti ospite senza registrazione globale dei componenti.
 - Il CSS dei componenti viene iniettato dal JS (`vite-plugin-css-injected-by-js`):
   il progetto ospite non deve importare nessun foglio di stile.
+- Klaro (JS + CSS, ~300 kB) sta in un chunk a parte (`klaroLoader-*.js`) caricato con un
+  import dinamico da `createKlaroPlugin`: parte a pagina caricata (`load` + 500 ms) e il banner
+  compare subito dopo. `window.klaroConfig` e' disponibile subito, `window.klaro` appena il chunk
+  e' arrivato. Il file va tenuto in `dist/` insieme agli altri.
 - Non importare asset pesanti (font, immagini) in `src`: in library mode Vite li
   inlina in base64 dentro il bundle.

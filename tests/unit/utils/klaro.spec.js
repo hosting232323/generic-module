@@ -1,8 +1,8 @@
-import { describe, expect, it, vi, beforeEach } from 'vitest';
+import { describe, expect, it, vi, beforeEach, afterEach } from 'vitest';
 
 import { createKlaroPlugin } from '@/utils/klaro.js';
 
-vi.mock('klaro/dist/klaro-no-css', () => ({ setup: vi.fn() }));
+vi.mock('@/utils/klaroLoader.js', () => ({ default: { setup: vi.fn() } }));
 
 const fakeInstance = (trackingId = null) => ({
   getTrackingId: vi.fn(() => trackingId),
@@ -17,20 +17,46 @@ beforeEach(async () => {
   delete window.klaro;
   delete window.klaroConfig;
   document.querySelectorAll('script[src*="googletagmanager.com"]').forEach(script => script.remove());
-  const klaro = await import('klaro/dist/klaro-no-css');
+  vi.useFakeTimers();
+  const { default: klaro } = await import('@/utils/klaroLoader.js');
   klaro.setup.mockClear();
 });
 
-describe('createKlaroPlugin', () => {
-  it('inizializza klaro e lo espone globalmente insieme alla config usata', async () => {
-    const instance = fakeInstance();
-    const plugin = createKlaroPlugin(instance);
-    plugin();
+afterEach(() => {
+  vi.useRealTimers();
+});
 
-    const klaro = await import('klaro/dist/klaro-no-css');
+describe('createKlaroPlugin', () => {
+  it('espone subito la config e, a pagina caricata, inizializza klaro e lo espone globalmente', async () => {
+    const instance = fakeInstance();
+    const ready = createKlaroPlugin(instance)();
+
+    const { default: klaro } = await import('@/utils/klaroLoader.js');
+    expect(window.klaroConfig).toBeDefined();
+    expect(window.klaro).toBeUndefined();
+    expect(klaro.setup).not.toHaveBeenCalled();
+
+    await vi.advanceTimersByTimeAsync(500);
+    await ready;
+
     expect(klaro.setup).toHaveBeenCalledTimes(1);
-    expect(window.klaro).toBeDefined();
+    expect(window.klaro).toBe(klaro);
     expect(window.klaroConfig).toBe(klaro.setup.mock.calls[0][0]);
+  });
+
+  it('se la pagina non e\' ancora caricata, aspetta l\'evento load prima di caricare klaro', async () => {
+    const readyState = vi.spyOn(document, 'readyState', 'get').mockReturnValue('loading');
+    const ready = createKlaroPlugin(fakeInstance())();
+    const { default: klaro } = await import('@/utils/klaroLoader.js');
+
+    await vi.advanceTimersByTimeAsync(1000);
+    expect(klaro.setup).not.toHaveBeenCalled();
+
+    readyState.mockRestore();
+    window.dispatchEvent(new Event('load'));
+    await vi.advanceTimersByTimeAsync(500);
+    await ready;
+    expect(klaro.setup).toHaveBeenCalledTimes(1);
   });
 
   it('usa /privacy-policy come default e accetta un override', async () => {
@@ -116,7 +142,7 @@ describe('createKlaroPlugin', () => {
   });
 
   it('in SSR (senza window) l\'install e\' un no-op e non chiama klaro.setup', async () => {
-    const klaro = await import('klaro/dist/klaro-no-css');
+    const { default: klaro } = await import('@/utils/klaroLoader.js');
 
     try {
       vi.stubGlobal('window', undefined);

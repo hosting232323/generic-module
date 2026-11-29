@@ -1,5 +1,6 @@
-import * as klaro from 'klaro/dist/klaro-no-css';
-import 'klaro/dist/klaro.css';
+// Klaro (JS + CSS) sta in klaroLoader.js e si carica con un import dinamico: pesa ~290 KB, quasi tutto
+// il bundle iniziale dei siti ospiti, e non serve al primo render.
+const START_DELAY = 500;
 
 const translations = {
   it: {
@@ -126,12 +127,21 @@ export function createKlaroPlugin(instance, overrides = {}) {
     }
 
     const klaroConfig = buildKlaroConfig(instance, privacyPolicy);
-    klaro.setup(klaroConfig);
-
-    // Rendi Klaro disponibile globalmente. Serve anche la config: klaro.show()
-    // senza argomenti ricade sulla config di default della libreria, che non ha
-    // servizi, e non apre nulla.
-    window.klaro = klaro;
     window.klaroConfig = klaroConfig;
+
+    // Klaro si carica a pagina caricata e il banner compare subito dopo. Serve anche la config
+    // globale: klaro.show() senza argomenti ricade sulla config di default della libreria, che
+    // non ha servizi, e non apre nulla. window.klaro (usato da CookieSettings) e' pronto appena
+    // il chunk e' arrivato; la promessa restituita si risolve in quel momento.
+    return new Promise((resolve) => {
+      const start = () => import('./klaroLoader.js').then(({ default: klaro }) => {
+        klaro.setup(klaroConfig);
+        window.klaro = klaro;
+        resolve(klaro);
+      });
+      const scheduleStart = () => setTimeout(start, START_DELAY);
+      if (document.readyState === 'complete') scheduleStart();
+      else window.addEventListener('load', scheduleStart, { once: true });
+    });
   };
 }
