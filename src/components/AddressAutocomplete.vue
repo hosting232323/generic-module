@@ -5,7 +5,7 @@
     :label="label"
     :class="customClass"
     :rules="rules"
-    :append-inner-icon="isCameback ? (showOtherLocation ? 'mdi-minus' : 'mdi-plus') : ''"
+    :append-inner-icon="isCameback ? (showOtherLocation ? icons.minus : icons.plus) : ''"
     autocomplete="off"
     clearable
     @update:model-value="onInput"
@@ -26,6 +26,7 @@
 <script setup>
 import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue';
 import { loadGoogleMaps } from '@/utils/googleMaps';
+import icons from '@/utils/icons';
 
 const props = defineProps({
   modelValue: {

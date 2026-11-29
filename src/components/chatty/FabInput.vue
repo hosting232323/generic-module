@@ -14,19 +14,20 @@
       v-if="!loading"
       @click="chattyStore.sendMessage()"
     >
-      <v-icon>mdi-send-circle</v-icon>
+      <v-icon :icon="icons.sendCircle" />
     </button>
     <button
       v-else
       style="cursor: default;"
     >
-      <v-icon>mdi-stop-circle</v-icon>
+      <v-icon :icon="icons.stopCircle" />
     </button>
   </div>
 </template>
 
 <script setup>
 import { storeToRefs } from 'pinia';
+import icons from '@/utils/icons';
 import { useChattyStore } from '@/stores/chatty';
 
 const chattyStore = useChattyStore();

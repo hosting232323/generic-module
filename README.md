@@ -16,8 +16,9 @@ devono essere fornite dal progetto ospite.
 Il modulo importa i componenti Vuetify direttamente da `vuetify/components/*`
 (risolti dalla copia di Vuetify del progetto ospite), quindi funziona sia con
 `autoImport` sia con la registrazione globale. I font delle icone **non** sono
-inclusi: il progetto ospite deve importare `@mdi/font` per conto suo, tipicamente
-in `src/plugins/vuetify.js`:
+inclusi, ma i componenti del modulo non ne hanno bisogno: le loro icone sono percorsi SVG
+(prefisso `svg:`, set sempre presente in Vuetify). Il font `@mdi/font` serve al progetto ospite
+solo per le icone `mdi-*` che usa nel proprio codice, tipicamente in `src/plugins/vuetify.js`:
 
 ```js
 import '@mdi/font/css/materialdesignicons.css';

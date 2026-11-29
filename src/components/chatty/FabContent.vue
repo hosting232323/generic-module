@@ -50,7 +50,7 @@
       class="arrow-dynamic"
       @click="scrollToBottom"
     >
-      <v-icon>mdi-arrow-down</v-icon>
+      <v-icon :icon="icons.arrowDown" />
     </div>
   </main>
   <div
@@ -100,6 +100,7 @@
 
 <script setup>
 import { marked } from 'marked';
+import icons from '@/utils/icons';
 import { storeToRefs } from 'pinia';
 import { useChattyStore } from '@/stores/chatty';
 import { computed, ref, nextTick, watch, onMounted } from 'vue';
