@@ -1,18 +1,18 @@
 (function(){"use strict";try{if(typeof document<"u"){var a=document.createElement("style");a.appendChild(document.createTextNode('@import"https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap";.button-container[data-v-505b4527]{width:100%;max-width:300px}.google-btn[data-v-505b4527]{background-color:#fff!important;border:1px solid #ddd!important}.google-icon-wrapper[data-v-505b4527]{margin-right:8px;display:flex;align-items:center}.google-icon[data-v-505b4527]{width:18px;height:18px}.google-btn-text[data-v-505b4527]{color:#757575}.google-btn[data-v-505b4527]:hover{box-shadow:0 0 3px 3px #4285f44d!important}.google-btn[data-v-505b4527]:active{background-color:#eee!important}.fab-nav[data-v-7a029afd]{height:125px;display:flex;flex-shrink:0;justify-content:space-around;align-items:center;background-color:#fff;border-radius:30px;box-shadow:0 15px 60px #0003;z-index:10000;position:relative}.fab-nav i[data-v-7a029afd]{color:var(--theme-color);font-size:30px;cursor:pointer;width:30px;transition:color .3s ease}.fab-nav i[data-v-7a029afd]:hover{color:var(--theme-color-hover)}.avatar[data-v-7a029afd]{display:flex;justify-content:center;flex-direction:column;align-items:center}.avatar img[data-v-7a029afd]{width:50px}.avatar p[data-v-7a029afd]{color:#000;font-size:16px;margin:5px 0}.close[data-v-7a029afd]{width:32px;height:32px;position:relative;cursor:pointer;transition:background-color .3s ease}.close .line[data-v-7a029afd]{width:35px;height:5px;background-color:var(--theme-color);position:absolute;top:45%;transform:translateY(-50%);transition:background-color .3s ease}.close:hover .line[data-v-7a029afd]{background-color:var(--theme-color-hover)}.line[data-v-7a029afd]:nth-child(1){transform:rotate(45deg)}.line[data-v-7a029afd]:nth-child(2){transform:rotate(-45deg)}@media(min-width:768px)and (max-width:1440px){.fab-nav[data-v-7a029afd]{height:100px}.avatar p[data-v-7a029afd]{font-size:14px}}@media screen and (max-width:768px){.fab-nav[data-v-7a029afd]{height:75px;border-radius:0;width:100vw}.avatar p[data-v-7a029afd]{margin-top:0;margin-bottom:10px}}.fab-send[data-v-6dc6f1ae]{height:75px;display:flex;justify-content:center;align-items:center;background-color:#fff;box-shadow:0 -15px 60px #0000001a;z-index:999}.fab-send input[data-v-6dc6f1ae]{border-radius:30px 0 0;height:70px;width:80%;border:none;padding-left:40px;font-size:17px;color:#969ba6;outline:none;background-color:#fff}.fab-send input[data-v-6dc6f1ae]:focus{color:#000}.fab-send input[data-v-6dc6f1ae]:not(:placeholder-shown){color:#000}.fab-send button[data-v-6dc6f1ae]{display:flex;justify-content:center;align-items:center;height:70px;width:20%;font-size:20px;background-color:#fff;color:var(--theme-color);border:none;border-radius:0 30px 0 0;cursor:pointer;transition:color .3s ease}.fab-send button[data-v-6dc6f1ae]:hover{color:var(--theme-color-hover)}@media(min-width:768px)and (max-width:1440px){.fab-send[data-v-6dc6f1ae]{height:60px}.fab-send input[data-v-6dc6f1ae]{height:60px;font-size:15px}.fab-send button[data-v-6dc6f1ae]{height:60px;font-size:18px}}.fab-footer[data-v-859dcbee]{display:flex;justify-content:center;align-items:center;height:50px;border-top:1px solid;border-top-color:var(--border-color);background-color:#f9f9f9;border-radius:0 0 30px 30px;color:#000;flex-shrink:0;font-size:14px}.link-decoration[data-v-859dcbee]{color:var(--theme-color);text-decoration:none}.link-decoration[data-v-859dcbee]:hover{text-decoration:underline}@media screen and (max-width:768px){.fab-footer[data-v-859dcbee]{height:40px;font-size:12px;border-radius:0;padding:0 10px}}@media(min-width:768px)and (max-width:1440px){.fab-footer[data-v-859dcbee]{height:35px;font-size:13px}}.fab-content[data-v-3fb3dfcd]{position:relative;flex-grow:1;overflow-y:auto;padding:0 25px 10px;display:flex;flex-direction:column}.fab-content .bot[data-v-3fb3dfcd]{align-self:flex-start}.fab-content .user[data-v-3fb3dfcd]{align-self:flex-end;border-radius:25px 0 25px 25px!important}.fab-content .msg[data-v-3fb3dfcd]{background-color:#fff;padding:15px 20px;color:#000;border-radius:25px;margin:5px 0;line-height:20px;display:inline-block}.fab-content .msg p[data-v-3fb3dfcd]{width:auto}.first[data-v-3fb3dfcd]{border-radius:0 25px 25px!important}.fab-message[data-v-3fb3dfcd]{display:flex;flex-direction:column}.fab-message .msg.bot[data-v-3fb3dfcd] ol,.fab-message .msg.bot[data-v-3fb3dfcd] ul{padding-left:30px}.fab-message .msg.bot[data-v-3fb3dfcd] img{height:500px}.fab-content .sender[data-v-3fb3dfcd]{display:flex;align-items:center;color:#000;margin-top:15px}.fab-content .bot_s img[data-v-3fb3dfcd]{height:20px;margin-right:8px}.user_s[data-v-3fb3dfcd]{align-self:flex-end}#faq[data-v-3fb3dfcd]{display:flex;flex-wrap:wrap;-webkit-user-select:none;user-select:none;margin-top:10px}.faq-card[data-v-3fb3dfcd]{padding:8px 15px;margin:5px 10px 5px 0;border:2px solid var(--theme-color);font-size:15px;font-weight:600;border-radius:10px;background-color:#fff;color:var(--theme-color);text-align:center;cursor:pointer;transition:background-color .3s ease,color .3s ease}.faq-card[data-v-3fb3dfcd]:hover{background-color:var(--theme-color);color:#fff}.loading-dots[data-v-3fb3dfcd]{display:inline-flex;align-items:center;gap:6px;height:20px}.loading-dots span[data-v-3fb3dfcd]{width:10px;height:10px;background-color:var(--theme-color);border-radius:50%;display:inline-block;animation:bounce-3fb3dfcd 1.4s infinite ease-in-out both}.loading-dots span[data-v-3fb3dfcd]:nth-child(1){animation-delay:-.32s}.loading-dots span[data-v-3fb3dfcd]:nth-child(2){animation-delay:-.16s}.loading-dots span[data-v-3fb3dfcd]:nth-child(3){animation-delay:0s}.arrow-dynamic[data-v-3fb3dfcd]{position:fixed;bottom:120px;left:50%;transform:translate(-50%);z-index:9999;background-color:#fff;color:#000;width:30px;height:30px;border-radius:100%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 4px #0003;font-size:12px;cursor:pointer}.export-chat[data-v-3fb3dfcd]{display:flex;justify-content:center;align-items:center;flex-direction:column;flex-grow:1;border-radius:20px;padding:20px;margin-bottom:25%}.export-chat h3[data-v-3fb3dfcd]{font-size:24px;margin-bottom:20px;color:#333}.content-button[data-v-3fb3dfcd]{display:flex;justify-content:center;align-items:center}.content-button button[data-v-3fb3dfcd]{height:45px;width:80px;margin:0 10px;font-size:18px;border:none;border-radius:10px;cursor:pointer;transition:all .3s ease;color:#fff;box-shadow:0 0 5px #0000004d}.content-button button[data-v-3fb3dfcd]:nth-child(2){background-color:#ff5733}.content-button button[data-v-3fb3dfcd]:nth-child(1){background-color:#4caf50}.content-button button[data-v-3fb3dfcd]:hover{box-shadow:0 0 10px #0006;transform:scale(1.05)}.checkmark[data-v-3fb3dfcd]{width:100px;height:100px;border-radius:50%;display:block;stroke-width:2;stroke:#4bb71b;stroke-miterlimit:10;box-shadow:inset 0 0 #4bb71b;animation:fill-3fb3dfcd .4s ease-in-out .4s forwards,scale-3fb3dfcd .3s ease-in-out .9s both;position:relative;top:5px;right:5px;margin:0 auto}.checkmark__circle[data-v-3fb3dfcd]{stroke-dasharray:166;stroke-dashoffset:166;stroke-width:2;stroke-miterlimit:10;stroke:#4bb71b;fill:#eaeef3;animation:stroke-3fb3dfcd .6s ease-in-out}.checkmark__check[data-v-3fb3dfcd]{stroke-dasharray:48;stroke-dashoffset:48;animation:stroke-3fb3dfcd .3s ease-in-out .4s forwards}@keyframes stroke-3fb3dfcd{to{stroke-dashoffset:0}}@keyframes scale-3fb3dfcd{0%{transform:none}to{transform:scale(1)}}@keyframes fill-3fb3dfcd{0%{fill:none}to{fill:#eaeef3}}@keyframes bounce-3fb3dfcd{0%,80%,to{transform:scale(.6);opacity:.5}40%{transform:scale(1);opacity:1}}@media(min-width:768px)and (max-width:1440px){.fab-content .sender[data-v-3fb3dfcd]{font-size:13px}.fab-content .msg[data-v-3fb3dfcd]{padding:12px 16px;font-size:14px}}.fab[data-v-b302e0c0]{position:fixed;height:4rem;bottom:0;right:0;margin:30px;width:4rem;background:var(--theme-color);box-shadow:0 5px 20px var(--fab-shadow);border:1px solid var(--fab-border);border-radius:50% 50% 6px;cursor:pointer;z-index:99;transform:scale(1);transform-origin:bottom right;transition:all .3s ease}.fab[data-v-b302e0c0]:before{content:"";position:absolute;width:100%;height:100%;left:0;top:0;border-radius:50%;background-color:#ffffff1a}.fab[data-v-b302e0c0]:hover{background:var(--fab-hover);box-shadow:0 5px 20px 5px var(--fab-shadow)}.fab-dots[data-v-b302e0c0]{position:absolute;height:8px;width:8px;background-color:var(--dot-color);border-radius:50%;top:50%;transform:translate(0) translateY(-50%) rotate(0);opacity:1;animation:blink-b302e0c0 3s ease infinite;transition:all .3s ease}@keyframes blink-b302e0c0{50%{opacity:.25}}.fab-dots-1[data-v-b302e0c0]{left:15px;animation-delay:0s}.fab-dots-2[data-v-b302e0c0]{left:50%;transform:translate(-50%) translateY(-50%);animation-delay:.4s}.fab-dots-3[data-v-b302e0c0]{right:15px;animation-delay:.8s}.fab .fab-dots-2[data-v-b302e0c0]{transform:translate(-50%) translateY(-50%) rotate(0)}.fab-wheel[data-v-b302e0c0]{position:fixed;bottom:0;right:0;margin:45px;height:calc(100vh - 150px);width:500px;display:flex;flex-direction:column;border-radius:30px;color:#fff;background-color:#eaeef3;z-index:9999;transform:scale(0);transform-origin:bottom right;transition:all .3s ease;box-shadow:0 0 10px #0000004d;font-family:Roboto,sans-serif}@media(min-width:768px)and (max-width:1440px){.fab-wheel[data-v-b302e0c0]{height:85vh;margin:20px}}@media screen and (max-width:768px){.fab[data-v-b302e0c0]{height:60px;width:60px;margin:15px}.fab-dots[data-v-b302e0c0]{height:6px;width:6px}.fab-wheel[data-v-b302e0c0]{margin:0;height:100%;width:100vw;border-radius:0}}.error-message[data-v-61163f8b]{color:#b00020;font-size:12px;padding:6px 16px;margin-bottom:-20px;display:block;white-space:normal;word-wrap:break-word}.cookie-settings[data-v-eb0943fa]{display:inline-block}')),document.head.appendChild(a)}}catch(t){console.error("vite-plugin-css-injected-by-js",t)}})();
-import { v as j, d as ne, l as xt, g as vt, r as St, a as At } from "./utils-entry-FQPP5AAT.js";
-import { c as Ks, f as Xs } from "./utils-entry-FQPP5AAT.js";
-import { ref as S, openBlock as b, createBlock as V, withCtx as w, createVNode as g, createTextVNode as Q, toDisplayString as N, withModifiers as we, unref as k, createCommentVNode as M, computed as te, createElementVNode as v, nextTick as nt, createElementBlock as R, withDirectives as _e, withKeys as Ct, isRef as Tt, vModelText as $t, watch as Ve, onMounted as st, Fragment as ue, renderList as Ie, normalizeClass as Me, vShow as Qe, onBeforeUnmount as Rt } from "vue";
-import { useRoute as Lt, useRouter as _t } from "vue-router";
-import { VAlert as ye } from "vuetify/components/VAlert";
+import { v as j, d as ne, l as vt, g as St, r as At, a as Ct } from "./utils-entry-FQPP5AAT.js";
+import { c as er, f as tr } from "./utils-entry-FQPP5AAT.js";
+import { ref as S, openBlock as b, createBlock as V, withCtx as y, createVNode as g, createTextVNode as Q, toDisplayString as N, withModifiers as ye, unref as k, createCommentVNode as M, computed as te, createElementVNode as v, nextTick as nt, createElementBlock as R, withDirectives as _e, withKeys as Tt, isRef as $t, vModelText as Rt, watch as Ve, onMounted as st, Fragment as ue, renderList as Ie, normalizeClass as Me, vShow as Qe, onBeforeUnmount as Lt } from "vue";
+import { useRoute as _t, useRouter as It } from "vue-router";
+import { VAlert as we } from "vuetify/components/VAlert";
 import { VBtn as G } from "vuetify/components/VBtn";
 import { VCard as xe, VCardTitle as ve, VCardText as Se } from "vuetify/components/VCard";
 import { VForm as Ae } from "vuetify/components/VForm";
-import { VContainer as he, VRow as Ce, VCol as de, VSpacer as It } from "vuetify/components/VGrid";
+import { VContainer as he, VRow as Ce, VCol as de, VSpacer as Mt } from "vuetify/components/VGrid";
 import { VImg as Te } from "vuetify/components/VImg";
-import { VTextField as Y } from "vuetify/components/VTextField";
-import { defineStore as Mt, storeToRefs as Be } from "pinia";
+import { VTextField as J } from "vuetify/components/VTextField";
+import { defineStore as Pt, storeToRefs as Be } from "pinia";
 import { VIcon as pe } from "vuetify/components/VIcon";
-const Hs = {
+const Zs = {
   __name: "UserPassword",
   props: {
     logo: {
@@ -41,7 +41,7 @@ const Hs = {
     }
   },
   setup(t) {
-    const e = t, n = S(""), r = S(""), s = Lt(), a = _t(), l = S(!1), i = S(""), o = S("error"), u = () => {
+    const e = t, n = S(""), r = S(""), s = _t(), a = It(), l = S(!1), i = S(""), o = S("error"), u = () => {
       !j.validateInput(n.value, j.passwordRules) && !j.validateInput(i.value, j.passwordRules) && (n.value !== i.value ? (o.value = "error", r.value = "Le password non coincidono") : (r.value = "", l.value = !0, ne.makeRequest("user/change-password", "POST", {
         body: {
           pass_token: s.params.token,
@@ -53,13 +53,13 @@ const Hs = {
       })));
     };
     return (c, d) => (b(), V(he, { class: "d-flex align-center justify-center fill-height" }, {
-      default: w(() => [
+      default: y(() => [
         g(xe, {
           elevation: 20,
           width: "500",
           class: "pa-5"
         }, {
-          default: w(() => [
+          default: y(() => [
             g(Te, {
               src: t.logo,
               "max-width": "100",
@@ -67,18 +67,18 @@ const Hs = {
               alt: "Logo"
             }, null, 8, ["src"]),
             g(ve, { class: "text-h5 text-center mb-6" }, {
-              default: w(() => [
+              default: y(() => [
                 Q(N(t.title), 1)
               ]),
               _: 1
             }),
             g(Se, null, {
-              default: w(() => [
+              default: y(() => [
                 g(Ae, {
-                  onSubmit: we(u, ["prevent"])
+                  onSubmit: ye(u, ["prevent"])
                 }, {
-                  default: w(() => [
-                    g(Y, {
+                  default: y(() => [
+                    g(J, {
                       modelValue: n.value,
                       "onUpdate:modelValue": d[0] || (d[0] = (p) => n.value = p),
                       label: "Password",
@@ -87,7 +87,7 @@ const Hs = {
                       outlined: "",
                       class: "mb-2"
                     }, null, 8, ["modelValue", "rules"]),
-                    g(Y, {
+                    g(J, {
                       modelValue: i.value,
                       "onUpdate:modelValue": d[1] || (d[1] = (p) => i.value = p),
                       label: "Conferma password",
@@ -110,9 +110,9 @@ const Hs = {
                       md: "6",
                       "no-gutters": ""
                     }, {
-                      default: w(() => [
+                      default: y(() => [
                         g(de, { class: "d-flex justify-start align-center" }, {
-                          default: w(() => [
+                          default: y(() => [
                             g(G, {
                               color: t.primaryColor,
                               class: "mb-4",
@@ -126,12 +126,12 @@ const Hs = {
                       ]),
                       _: 1
                     }),
-                    r.value ? (b(), V(ye, {
+                    r.value ? (b(), V(we, {
                       key: 0,
                       type: o.value,
                       dense: ""
                     }, {
-                      default: w(() => [
+                      default: y(() => [
                         Q(N(r.value), 1)
                       ]),
                       _: 1
@@ -150,27 +150,27 @@ const Hs = {
     }));
   }
 };
-var Pt = "M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,15.79 20,18V20H4V18C4,15.79 7.58,14 12,14Z", zt = "M11,4H13V16L18.5,10.5L19.92,11.92L12,19.84L4.08,11.92L5.5,10.5L11,16V4Z", Et = "M15,9H5V5H15M12,19A3,3 0 0,1 9,16A3,3 0 0,1 12,13A3,3 0 0,1 15,16A3,3 0 0,1 12,19M17,3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V7L17,3Z", Vt = "M12,3A9,9 0 0,0 3,12A9,9 0 0,0 12,21A9,9 0 0,0 21,12C21,11.5 20.96,11 20.87,10.5C20.6,10 20,10 20,10H18V9C18,8 17,8 17,8H15V7C15,6 14,6 14,6H13V4C13,3 12,3 12,3M9.5,6A1.5,1.5 0 0,1 11,7.5A1.5,1.5 0 0,1 9.5,9A1.5,1.5 0 0,1 8,7.5A1.5,1.5 0 0,1 9.5,6M6.5,10A1.5,1.5 0 0,1 8,11.5A1.5,1.5 0 0,1 6.5,13A1.5,1.5 0 0,1 5,11.5A1.5,1.5 0 0,1 6.5,10M11.5,11A1.5,1.5 0 0,1 13,12.5A1.5,1.5 0 0,1 11.5,14A1.5,1.5 0 0,1 10,12.5A1.5,1.5 0 0,1 11.5,11M16.5,13A1.5,1.5 0 0,1 18,14.5A1.5,1.5 0 0,1 16.5,16H16.5A1.5,1.5 0 0,1 15,14.5H15A1.5,1.5 0 0,1 16.5,13M11,16A1.5,1.5 0 0,1 12.5,17.5A1.5,1.5 0 0,1 11,19A1.5,1.5 0 0,1 9.5,17.5A1.5,1.5 0 0,1 11,16Z", Bt = "M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4Z", Dt = "M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9M12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17M12,4.5C7,4.5 2.73,7.61 1,12C2.73,16.39 7,19.5 12,19.5C17,19.5 21.27,16.39 23,12C21.27,7.61 17,4.5 12,4.5Z", qt = "M11.83,9L15,12.16C15,12.11 15,12.05 15,12A3,3 0 0,0 12,9C11.94,9 11.89,9 11.83,9M7.53,9.8L9.08,11.35C9.03,11.56 9,11.77 9,12A3,3 0 0,0 12,15C12.22,15 12.44,14.97 12.65,14.92L14.2,16.47C13.53,16.8 12.79,17 12,17A5,5 0 0,1 7,12C7,11.21 7.2,10.47 7.53,9.8M2,4.27L4.28,6.55L4.73,7C3.08,8.3 1.78,10 1,12C2.73,16.39 7,19.5 12,19.5C13.55,19.5 15.03,19.2 16.38,18.66L16.81,19.08L19.73,22L21,20.73L3.27,3M12,7A5,5 0 0,1 17,12C17,12.64 16.87,13.26 16.64,13.82L19.57,16.75C21.07,15.5 22.27,13.86 23,12C21.27,7.61 17,4.5 12,4.5C10.6,4.5 9.26,4.75 8,5.2L10.17,7.35C10.74,7.13 11.35,7 12,7Z", Nt = "M12,17A2,2 0 0,0 14,15C14,13.89 13.1,13 12,13A2,2 0 0,0 10,15A2,2 0 0,0 12,17M18,8A2,2 0 0,1 20,10V20A2,2 0 0,1 18,22H6A2,2 0 0,1 4,20V10C4,8.89 4.9,8 6,8H7V6A5,5 0 0,1 12,1A5,5 0 0,1 17,6V8H18M12,3A3,3 0 0,0 9,6V8H15V6A3,3 0 0,0 12,3Z", jt = "M19,13H5V11H19V13Z", Ht = "M19,13H13V19H11V13H5V11H11V5H13V11H19V13Z", Ot = "M13,3A9,9 0 0,0 4,12H1L4.89,15.89L4.96,16.03L9,12H6A7,7 0 0,1 13,5A7,7 0 0,1 20,12A7,7 0 0,1 13,19C11.07,19 9.32,18.21 8.06,16.94L6.64,18.36C8.27,20 10.5,21 13,21A9,9 0 0,0 22,12A9,9 0 0,0 13,3Z", Zt = "M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M8,7.71V11.05L15.14,12L8,12.95V16.29L18,12L8,7.71Z", Gt = "M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M9,9H15V15H9";
+var zt = "M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,15.79 20,18V20H4V18C4,15.79 7.58,14 12,14Z", Et = "M11,4H13V16L18.5,10.5L19.92,11.92L12,19.84L4.08,11.92L5.5,10.5L11,16V4Z", Vt = "M15,9H5V5H15M12,19A3,3 0 0,1 9,16A3,3 0 0,1 12,13A3,3 0 0,1 15,16A3,3 0 0,1 12,19M17,3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V7L17,3Z", Bt = "M12,3A9,9 0 0,0 3,12A9,9 0 0,0 12,21A9,9 0 0,0 21,12C21,11.5 20.96,11 20.87,10.5C20.6,10 20,10 20,10H18V9C18,8 17,8 17,8H15V7C15,6 14,6 14,6H13V4C13,3 12,3 12,3M9.5,6A1.5,1.5 0 0,1 11,7.5A1.5,1.5 0 0,1 9.5,9A1.5,1.5 0 0,1 8,7.5A1.5,1.5 0 0,1 9.5,6M6.5,10A1.5,1.5 0 0,1 8,11.5A1.5,1.5 0 0,1 6.5,13A1.5,1.5 0 0,1 5,11.5A1.5,1.5 0 0,1 6.5,10M11.5,11A1.5,1.5 0 0,1 13,12.5A1.5,1.5 0 0,1 11.5,14A1.5,1.5 0 0,1 10,12.5A1.5,1.5 0 0,1 11.5,11M16.5,13A1.5,1.5 0 0,1 18,14.5A1.5,1.5 0 0,1 16.5,16H16.5A1.5,1.5 0 0,1 15,14.5H15A1.5,1.5 0 0,1 16.5,13M11,16A1.5,1.5 0 0,1 12.5,17.5A1.5,1.5 0 0,1 11,19A1.5,1.5 0 0,1 9.5,17.5A1.5,1.5 0 0,1 11,16Z", Dt = "M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4Z", qt = "M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9M12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17M12,4.5C7,4.5 2.73,7.61 1,12C2.73,16.39 7,19.5 12,19.5C17,19.5 21.27,16.39 23,12C21.27,7.61 17,4.5 12,4.5Z", Nt = "M11.83,9L15,12.16C15,12.11 15,12.05 15,12A3,3 0 0,0 12,9C11.94,9 11.89,9 11.83,9M7.53,9.8L9.08,11.35C9.03,11.56 9,11.77 9,12A3,3 0 0,0 12,15C12.22,15 12.44,14.97 12.65,14.92L14.2,16.47C13.53,16.8 12.79,17 12,17A5,5 0 0,1 7,12C7,11.21 7.2,10.47 7.53,9.8M2,4.27L4.28,6.55L4.73,7C3.08,8.3 1.78,10 1,12C2.73,16.39 7,19.5 12,19.5C13.55,19.5 15.03,19.2 16.38,18.66L16.81,19.08L19.73,22L21,20.73L3.27,3M12,7A5,5 0 0,1 17,12C17,12.64 16.87,13.26 16.64,13.82L19.57,16.75C21.07,15.5 22.27,13.86 23,12C21.27,7.61 17,4.5 12,4.5C10.6,4.5 9.26,4.75 8,5.2L10.17,7.35C10.74,7.13 11.35,7 12,7Z", jt = "M12,17A2,2 0 0,0 14,15C14,13.89 13.1,13 12,13A2,2 0 0,0 10,15A2,2 0 0,0 12,17M18,8A2,2 0 0,1 20,10V20A2,2 0 0,1 18,22H6A2,2 0 0,1 4,20V10C4,8.89 4.9,8 6,8H7V6A5,5 0 0,1 12,1A5,5 0 0,1 17,6V8H18M12,3A3,3 0 0,0 9,6V8H15V6A3,3 0 0,0 12,3Z", Ht = "M19,13H5V11H19V13Z", Ot = "M19,13H13V19H11V13H5V11H11V5H13V11H19V13Z", Zt = "M13,3A9,9 0 0,0 4,12H1L4.89,15.89L4.96,16.03L9,12H6A7,7 0 0,1 13,5A7,7 0 0,1 20,12A7,7 0 0,1 13,19C11.07,19 9.32,18.21 8.06,16.94L6.64,18.36C8.27,20 10.5,21 13,21A9,9 0 0,0 22,12A9,9 0 0,0 13,3Z", Gt = "M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M8,7.71V11.05L15.14,12L8,12.95V16.29L18,12L8,7.71Z", Ut = "M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M9,9H15V15H9";
 const D = (t) => `svg:${t}`, q = {
-  account: D(Pt),
-  arrowDown: D(zt),
-  contentSave: D(Et),
-  cookie: D(Vt),
-  email: D(Bt),
-  eye: D(Dt),
-  eyeOff: D(qt),
-  lock: D(Nt),
-  minus: D(jt),
-  plus: D(Ht),
-  restore: D(Ot),
-  sendCircle: D(Zt),
-  stopCircle: D(Gt)
-}, J = (t, e) => {
+  account: D(zt),
+  arrowDown: D(Et),
+  contentSave: D(Vt),
+  cookie: D(Bt),
+  email: D(Dt),
+  eye: D(qt),
+  eyeOff: D(Nt),
+  lock: D(jt),
+  minus: D(Ht),
+  plus: D(Ot),
+  restore: D(Zt),
+  sendCircle: D(Gt),
+  stopCircle: D(Ut)
+}, Y = (t, e) => {
   const n = t.__vccOpts || t;
   for (const [r, s] of e)
     n[r] = s;
   return n;
-}, Ut = {
+}, Ft = {
   __name: "UserLogin",
   props: {
     logo: {
@@ -214,7 +214,7 @@ const D = (t) => `svg:${t}`, q = {
   emits: ["callBack", "changeStatus"],
   setup(t, { emit: e }) {
     const n = t, r = S(""), s = S(""), a = S(""), l = S(!1), i = S(!1), o = S(!1), u = e, c = te(() => !!n.googleClientId), d = () => {
-      o.value = !0, vt(ne, {
+      o.value = !0, St(ne, {
         googleClientId: n.googleClientId,
         hostname: n.hostname,
         credentials: "include"
@@ -222,7 +222,7 @@ const D = (t) => `svg:${t}`, q = {
         o.value = !1, x.status === "ok" ? u("callBack", x) : a.value = x.message;
       });
     }, p = () => {
-      r.value && s.value && (a.value = "", i.value = !0, xt(ne, {
+      r.value && s.value && (a.value = "", i.value = !0, vt(ne, {
         body: {
           email: r.value,
           password: s.value
@@ -239,13 +239,13 @@ const D = (t) => `svg:${t}`, q = {
       }));
     };
     return (x, f) => (b(), V(he, { class: "d-flex align-center justify-center fill-height" }, {
-      default: w(() => [
+      default: y(() => [
         g(xe, {
           elevation: 20,
           width: "500",
           class: "pa-5"
         }, {
-          default: w(() => [
+          default: y(() => [
             g(Te, {
               src: t.logo,
               "max-width": "100",
@@ -253,18 +253,18 @@ const D = (t) => `svg:${t}`, q = {
               alt: "Logo"
             }, null, 8, ["src"]),
             g(ve, { class: "text-h5 text-center mb-6" }, {
-              default: w(() => [
+              default: y(() => [
                 Q(N(t.title), 1)
               ]),
               _: 1
             }),
             g(Se, null, {
-              default: w(() => [
+              default: y(() => [
                 g(Ae, {
-                  onSubmit: we(p, ["prevent"])
+                  onSubmit: ye(p, ["prevent"])
                 }, {
-                  default: w(() => [
-                    g(Y, {
+                  default: y(() => [
+                    g(J, {
                       modelValue: r.value,
                       "onUpdate:modelValue": f[0] || (f[0] = (C) => r.value = C),
                       label: t.identifierLabel,
@@ -273,7 +273,7 @@ const D = (t) => `svg:${t}`, q = {
                       outlined: "",
                       class: "mb-2"
                     }, null, 8, ["modelValue", "label", "type", "prepend-icon"]),
-                    g(Y, {
+                    g(J, {
                       modelValue: s.value,
                       "onUpdate:modelValue": f[1] || (f[1] = (C) => s.value = C),
                       type: l.value ? "text" : "password",
@@ -302,7 +302,7 @@ const D = (t) => `svg:${t}`, q = {
                       loading: o.value,
                       onClick: d
                     }, {
-                      default: w(() => [...f[5] || (f[5] = [
+                      default: y(() => [...f[5] || (f[5] = [
                         v("div", { class: "google-icon-wrapper" }, [
                           v("img", {
                             src: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGcgZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMTcuNiA5LjJsLS4xLTEuOEg5djMuNGg0LjhDMTMuNiAxMiAxMyAxMyAxMiAxMy42djIuMmgzYTguOCA4LjggMCAwIDAgMi42LTYuNnoiIGZpbGw9IiM0Mjg1RjQiIGZpbGwtcnVsZT0ibm9uemVybyIvPjxwYXRoIGQ9Ik05IDE4YzIuNCAwIDQuNS0uOCA2LTIuMmwtMy0yLjJhNS40IDUuNCAwIDAgMS04LTIuOUgxVjEzYTkgOSAwIDAgMCA4IDV6IiBmaWxsPSIjMzRBODUzIiBmaWxsLXJ1bGU9Im5vbnplcm8iLz48cGF0aCBkPSJNNCAxMC43YTUuNCA1LjQgMCAwIDEgMC0zLjRWNUgxYTkgOSAwIDAgMCAwIDhsMy0yLjN6IiBmaWxsPSIjRkJCQzA1IiBmaWxsLXJ1bGU9Im5vbnplcm8iLz48cGF0aCBkPSJNOSAzLjZjMS4zIDAgMi41LjQgMy40IDEuM0wxNSAyLjNBOSA5IDAgMCAwIDEgNWwzIDIuNGE1LjQgNS40IDAgMCAxIDUtMy43eiIgZmlsbD0iI0VBNDMzNSIgZmlsbC1ydWxlPSJub256ZXJvIi8+PHBhdGggZD0iTTAgMGgxOHYxOEgweiIvPjwvZz48L3N2Zz4=",
@@ -318,12 +318,12 @@ const D = (t) => `svg:${t}`, q = {
                       key: 1,
                       "no-gutters": ""
                     }, {
-                      default: w(() => [
+                      default: y(() => [
                         g(de, {
                           cols: "12",
                           md: "5"
                         }, {
-                          default: w(() => [
+                          default: y(() => [
                             g(G, {
                               text: "Registrati qui",
                               color: t.primaryColor,
@@ -334,12 +334,12 @@ const D = (t) => `svg:${t}`, q = {
                           ]),
                           _: 1
                         }),
-                        g(It),
+                        g(Mt),
                         g(de, {
                           cols: "12",
                           md: "5"
                         }, {
-                          default: w(() => [
+                          default: y(() => [
                             g(G, {
                               text: "Reset password",
                               color: t.primaryColor,
@@ -353,12 +353,12 @@ const D = (t) => `svg:${t}`, q = {
                       ]),
                       _: 1
                     })) : M("", !0),
-                    a.value ? (b(), V(ye, {
+                    a.value ? (b(), V(we, {
                       key: 2,
                       type: "error",
                       dense: ""
                     }, {
-                      default: w(() => [
+                      default: y(() => [
                         Q(N(a.value), 1)
                       ]),
                       _: 1
@@ -376,7 +376,7 @@ const D = (t) => `svg:${t}`, q = {
       _: 1
     }));
   }
-}, Ft = /* @__PURE__ */ J(Ut, [["__scopeId", "data-v-505b4527"]]), Qt = { class: "d-flex justify-start align-center" }, Wt = {
+}, Qt = /* @__PURE__ */ Y(Ft, [["__scopeId", "data-v-505b4527"]]), Wt = { class: "d-flex justify-start align-center" }, Jt = {
   __name: "UserSignin",
   props: {
     logo: {
@@ -403,7 +403,7 @@ const D = (t) => `svg:${t}`, q = {
   emits: ["changeStatus"],
   setup(t, { emit: e }) {
     const n = t, r = S(""), s = S(""), a = S(""), l = S(!1), i = S("error"), o = e, u = () => {
-      !j.validateInput(r.value, j.emailRules) && !j.validateInput(s.value, j.requiredRules) && (a.value = "", l.value = !0, St(ne, {
+      !j.validateInput(r.value, j.emailRules) && !j.validateInput(s.value, j.requiredRules) && (a.value = "", l.value = !0, At(ne, {
         body: {
           name: s.value,
           email: r.value
@@ -414,13 +414,13 @@ const D = (t) => `svg:${t}`, q = {
       }));
     };
     return (c, d) => (b(), V(he, { class: "d-flex align-center justify-center fill-height" }, {
-      default: w(() => [
+      default: y(() => [
         g(xe, {
           elevation: 20,
           width: "500",
           class: "pa-5"
         }, {
-          default: w(() => [
+          default: y(() => [
             g(Te, {
               src: t.logo,
               "max-width": "100",
@@ -428,25 +428,25 @@ const D = (t) => `svg:${t}`, q = {
               alt: "Logo"
             }, null, 8, ["src"]),
             g(ve, { class: "text-h5 text-center mb-6" }, {
-              default: w(() => [
+              default: y(() => [
                 Q(N(t.title), 1)
               ]),
               _: 1
             }),
             g(Se, null, {
-              default: w(() => [
+              default: y(() => [
                 g(Ae, {
-                  onSubmit: we(u, ["prevent"])
+                  onSubmit: ye(u, ["prevent"])
                 }, {
-                  default: w(() => [
-                    g(Y, {
+                  default: y(() => [
+                    g(J, {
                       modelValue: s.value,
                       "onUpdate:modelValue": d[0] || (d[0] = (p) => s.value = p),
                       label: "Nome",
                       outlined: "",
                       class: "mb-2"
                     }, null, 8, ["modelValue"]),
-                    g(Y, {
+                    g(J, {
                       modelValue: r.value,
                       "onUpdate:modelValue": d[1] || (d[1] = (p) => r.value = p),
                       label: "Email",
@@ -464,14 +464,14 @@ const D = (t) => `svg:${t}`, q = {
                       text: "Registrati"
                     }, null, 8, ["color", "loading"]),
                     g(Ce, null, {
-                      default: w(() => [
+                      default: y(() => [
                         g(de, {
                           cols: "12",
                           md: "5",
                           "no-gutters": ""
                         }, {
-                          default: w(() => [
-                            v("div", Qt, [
+                          default: y(() => [
+                            v("div", Wt, [
                               g(G, {
                                 color: t.primaryColor,
                                 class: "mb-4",
@@ -486,12 +486,12 @@ const D = (t) => `svg:${t}`, q = {
                       ]),
                       _: 1
                     }),
-                    a.value ? (b(), V(ye, {
+                    a.value ? (b(), V(we, {
                       key: 0,
                       type: i.value,
                       dense: ""
                     }, {
-                      default: w(() => [
+                      default: y(() => [
                         Q(N(a.value), 1)
                       ]),
                       _: 1
@@ -536,7 +536,7 @@ const D = (t) => `svg:${t}`, q = {
   emits: ["changeStatus"],
   setup(t, { emit: e }) {
     const n = t, r = S(""), s = S(""), a = S(!1), l = S("error"), i = e, o = () => {
-      j.validateInput(r.value, j.emailRules) || (s.value = "", a.value = !0, At(
+      j.validateInput(r.value, j.emailRules) || (s.value = "", a.value = !0, Ct(
         ne,
         {
           body: { email: r.value },
@@ -548,13 +548,13 @@ const D = (t) => `svg:${t}`, q = {
       ));
     };
     return (u, c) => (b(), V(he, { class: "d-flex align-center justify-center fill-height" }, {
-      default: w(() => [
+      default: y(() => [
         g(xe, {
           elevation: 20,
           width: "500",
           class: "pa-5"
         }, {
-          default: w(() => [
+          default: y(() => [
             g(Te, {
               src: t.logo,
               "max-width": "100",
@@ -562,18 +562,18 @@ const D = (t) => `svg:${t}`, q = {
               alt: "Logo"
             }, null, 8, ["src"]),
             g(ve, { class: "text-h5 text-center mb-6" }, {
-              default: w(() => [
+              default: y(() => [
                 Q(N(t.title), 1)
               ]),
               _: 1
             }),
             g(Se, null, {
-              default: w(() => [
+              default: y(() => [
                 g(Ae, {
-                  onSubmit: we(o, ["prevent"])
+                  onSubmit: ye(o, ["prevent"])
                 }, {
-                  default: w(() => [
-                    g(Y, {
+                  default: y(() => [
+                    g(J, {
                       modelValue: r.value,
                       "onUpdate:modelValue": c[0] || (c[0] = (d) => r.value = d),
                       label: "Email",
@@ -591,13 +591,13 @@ const D = (t) => `svg:${t}`, q = {
                       loading: a.value
                     }, null, 8, ["color", "loading"]),
                     g(Ce, null, {
-                      default: w(() => [
+                      default: y(() => [
                         g(de, {
                           cols: "12",
                           md: "5",
                           "no-gutters": ""
                         }, {
-                          default: w(() => [
+                          default: y(() => [
                             g(G, {
                               color: t.primaryColor,
                               class: "mb-4",
@@ -611,12 +611,12 @@ const D = (t) => `svg:${t}`, q = {
                       ]),
                       _: 1
                     }),
-                    s.value ? (b(), V(ye, {
+                    s.value ? (b(), V(we, {
                       key: 0,
                       type: l.value,
                       dense: ""
                     }, {
-                      default: w(() => [
+                      default: y(() => [
                         Q(N(s.value), 1)
                       ]),
                       _: 1
@@ -634,7 +634,7 @@ const D = (t) => `svg:${t}`, q = {
       _: 1
     }));
   }
-}, Os = {
+}, Gs = {
   __name: "AuthManager",
   props: {
     logo: {
@@ -688,8 +688,8 @@ const D = (t) => `svg:${t}`, q = {
       n.value = a;
     };
     return (a, l) => (b(), V(he, { class: "login-container" }, {
-      default: w(() => [
-        n.value == "login" ? (b(), V(k(Ft), {
+      default: y(() => [
+        n.value == "login" ? (b(), V(k(Qt), {
           key: 0,
           logo: t.logo,
           title: t.title,
@@ -703,7 +703,7 @@ const D = (t) => `svg:${t}`, q = {
           onChangeStatus: s,
           onCallBack: l[0] || (l[0] = (i) => r("callBack", i))
         }, null, 8, ["logo", "title", "primary-color", "secondary-color", "sign-up", "hostname", "google-client-id", "identifier-label", "identifier-type"])) : M("", !0),
-        n.value == "sign-in" && t.signUp ? (b(), V(k(Wt), {
+        n.value == "sign-in" && t.signUp ? (b(), V(k(Jt), {
           key: 1,
           logo: t.logo,
           title: t.signinTitle,
@@ -727,7 +727,7 @@ const D = (t) => `svg:${t}`, q = {
   }
 };
 let We = ne;
-const $e = Mt("chatty", {
+const $e = Pt("chatty", {
   state: () => ({
     data: {},
     messages: [],
@@ -777,12 +777,12 @@ const $e = Mt("chatty", {
       this.loading = !1, this.showFaq = !0;
     }
   }
-}), Jt = { class: "fab-nav" }, Kt = { class: "avatar" }, Xt = ["src"], en = {
+}), Kt = { class: "fab-nav" }, Xt = { class: "avatar" }, en = ["src"], tn = {
   __name: "FabNav",
   emits: ["toggle-wheel"],
   setup(t, { emit: e }) {
     const n = $e(), { data: r, exportMode: s } = Be(n), a = e;
-    return (l, i) => (b(), R("nav", Jt, [
+    return (l, i) => (b(), R("nav", Kt, [
       k(s) ? M("", !0) : (b(), V(pe, {
         key: 0,
         icon: k(q).contentSave,
@@ -793,11 +793,11 @@ const $e = Mt("chatty", {
         icon: k(q).restore,
         onClick: i[1] || (i[1] = (o) => s.value = !1)
       }, null, 8, ["icon"])) : M("", !0),
-      v("div", Kt, [
+      v("div", Xt, [
         v("img", {
           src: k(r).image,
           alt: "botAvatar"
-        }, null, 8, Xt),
+        }, null, 8, en),
         v("p", null, N(k(r).name), 1)
       ]),
       v("div", {
@@ -809,27 +809,27 @@ const $e = Mt("chatty", {
       ])])
     ]));
   }
-}, tn = /* @__PURE__ */ J(en, [["__scopeId", "data-v-7a029afd"]]), nn = {
+}, nn = /* @__PURE__ */ Y(tn, [["__scopeId", "data-v-7a029afd"]]), sn = {
   key: 0,
   class: "fab-send"
-}, sn = ["disabled"], rn = {
+}, rn = ["disabled"], ln = {
   key: 1,
   style: { cursor: "default" }
-}, ln = {
+}, an = {
   __name: "FabInput",
   setup(t) {
     const e = $e(), { exportMode: n, userMessage: r, loading: s } = Be(e);
-    return (a, l) => k(n) ? M("", !0) : (b(), R("div", nn, [
+    return (a, l) => k(n) ? M("", !0) : (b(), R("div", sn, [
       _e(v("input", {
-        "onUpdate:modelValue": l[0] || (l[0] = (i) => Tt(r) ? r.value = i : null),
+        "onUpdate:modelValue": l[0] || (l[0] = (i) => $t(r) ? r.value = i : null),
         type: "text",
         placeholder: "Scrivi qui...",
         disabled: k(s),
-        onKeyup: l[1] || (l[1] = Ct((i) => k(e).sendMessage(), ["enter"]))
-      }, null, 40, sn), [
-        [$t, k(r)]
+        onKeyup: l[1] || (l[1] = Tt((i) => k(e).sendMessage(), ["enter"]))
+      }, null, 40, rn), [
+        [Rt, k(r)]
       ]),
-      k(s) ? (b(), R("button", rn, [
+      k(s) ? (b(), R("button", ln, [
         g(pe, {
           icon: k(q).stopCircle
         }, null, 8, ["icon"])
@@ -843,9 +843,9 @@ const $e = Mt("chatty", {
       ]))
     ]));
   }
-}, an = /* @__PURE__ */ J(ln, [["__scopeId", "data-v-6dc6f1ae"]]), on = {}, cn = { class: "fab-footer" };
-function un(t, e) {
-  return b(), R("footer", cn, [...e[0] || (e[0] = [
+}, on = /* @__PURE__ */ Y(an, [["__scopeId", "data-v-6dc6f1ae"]]), cn = {}, un = { class: "fab-footer" };
+function dn(t, e) {
+  return b(), R("footer", un, [...e[0] || (e[0] = [
     v("p", null, [
       Q(" Powered by "),
       v("a", {
@@ -856,7 +856,7 @@ function un(t, e) {
     ], -1)
   ])]);
 }
-const dn = /* @__PURE__ */ J(on, [["render", un], ["__scopeId", "data-v-859dcbee"]]);
+const pn = /* @__PURE__ */ Y(cn, [["render", dn], ["__scopeId", "data-v-859dcbee"]]);
 function De() {
   return { async: !1, breaks: !1, extensions: null, gfm: !0, hooks: null, pedantic: !1, renderer: null, silent: !1, tokenizer: null, walkTokens: null };
 }
@@ -865,21 +865,21 @@ function rt(t) {
   ee = t;
 }
 var K = { exec: () => null };
-function y(t, e = "") {
+function w(t, e = "") {
   let n = typeof t == "string" ? t : t.source, r = { replace: (s, a) => {
     let l = typeof a == "string" ? a : a.source;
     return l = l.replace(B.caret, "$1"), n = n.replace(s, l), r;
   }, getRegex: () => new RegExp(n, e) };
   return r;
 }
-var pn = (() => {
+var hn = (() => {
   try {
     return !!new RegExp("(?<=1)(?<!1)");
   } catch {
     return !1;
   }
-})(), B = { codeRemoveIndent: /^(?: {1,4}| {0,3}\t)/gm, outputLinkReplace: /\\([\[\]])/g, indentCodeCompensation: /^(\s+)(?:```)/, beginningSpace: /^\s+/, endingHash: /#$/, startingSpaceChar: /^ /, endingSpaceChar: / $/, nonSpaceChar: /[^ ]/, newLineCharGlobal: /\n/g, tabCharGlobal: /\t/g, multipleSpaceGlobal: /\s+/g, blankLine: /^[ \t]*$/, doubleBlankLine: /\n[ \t]*\n[ \t]*$/, blockquoteStart: /^ {0,3}>/, blockquoteSetextReplace: /\n {0,3}((?:=+|-+) *)(?=\n|$)/g, blockquoteSetextReplace2: /^ {0,3}>[ \t]?/gm, listReplaceNesting: /^ {1,4}(?=( {4})*[^ ])/g, listIsTask: /^\[[ xX]\] +\S/, listReplaceTask: /^\[[ xX]\] +/, listTaskCheckbox: /\[[ xX]\]/, anyLine: /\n.*\n/, hrefBrackets: /^<(.*)>$/, tableDelimiter: /[:|]/, tableAlignChars: /^\||\| *$/g, tableRowBlankLine: /\n[ \t]*$/, tableAlignRight: /^ *-+: *$/, tableAlignCenter: /^ *:-+: *$/, tableAlignLeft: /^ *:-+ *$/, startATag: /^<a /i, endATag: /^<\/a>/i, startPreScriptTag: /^<(pre|code|kbd|script)(\s|>)/i, endPreScriptTag: /^<\/(pre|code|kbd|script)(\s|>)/i, startAngleBracket: /^</, endAngleBracket: />$/, pedanticHrefTitle: /^([^'"]*[^\s])\s+(['"])(.*)\2/, unicodeAlphaNumeric: /[\p{L}\p{N}]/u, escapeTest: /[&<>"']/, escapeReplace: /[&<>"']/g, escapeTestNoEncode: /[<>"']|&(?!(#\d{1,7}|#[Xx][a-fA-F0-9]{1,6}|\w+);)/, escapeReplaceNoEncode: /[<>"']|&(?!(#\d{1,7}|#[Xx][a-fA-F0-9]{1,6}|\w+);)/g, caret: /(^|[^\[])\^/g, percentDecode: /%25/g, findPipe: /\|/g, splitPipe: / \|/, slashPipe: /\\\|/g, carriageReturn: /\r\n|\r/g, spaceLine: /^ +$/gm, notSpaceStart: /^\S*/, endingNewline: /\n$/, listItemRegex: (t) => new RegExp(`^( {0,3}${t})((?:[	 ][^\\n]*)?(?:\\n|$))`), nextBulletRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}(?:[*+-]|\\d{1,9}[.)])((?:[ 	][^\\n]*)?(?:\\n|$))`), hrRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}((?:- *){3,}|(?:_ *){3,}|(?:\\* *){3,})(?:\\n+|$)`), fencesBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}(?:\`\`\`|~~~)`), headingBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}#`), htmlBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}<(?:[a-z].*>|!--)`, "i"), blockquoteBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}>`) }, hn = /^(?:[ \t]*(?:\n|$))+/, gn = /^((?: {4}| {0,3}\t)[^\n]+(?:\n(?:[ \t]*(?:\n|$))*)?)+/, fn = /^ {0,3}(`{3,}(?=[^`\n]*(?:\n|$))|~{3,})([^\n]*)(?:\n|$)(?:|([\s\S]*?)(?:\n|$))(?: {0,3}\1[~`]* *(?=\n|$)|$)/, ge = /^ {0,3}((?:-[\t ]*){3,}|(?:_[ \t]*){3,}|(?:\*[ \t]*){3,})(?:\n+|$)/, mn = /^ {0,3}(#{1,6})(?=\s|$)(.*)(?:\n+|$)/, qe = / {0,3}(?:[*+-]|\d{1,9}[.)])/, lt = /^(?!bull |blockCode|fences|blockquote|heading|html|table)((?:.|\n(?!\s*?\n|bull |blockCode|fences|blockquote|heading|html|table))+?)\n {0,3}(=+|-+) *(?:\n+|$)/, at = y(lt).replace(/bull/g, qe).replace(/blockCode/g, /(?: {4}| {0,3}\t)/).replace(/fences/g, / {0,3}(?:`{3,}|~{3,})/).replace(/blockquote/g, / {0,3}>/).replace(/heading/g, / {0,3}#{1,6}/).replace(/html/g, / {0,3}<[^\n>]+>\n/).replace(/\|table/g, "").getRegex(), kn = y(lt).replace(/bull/g, qe).replace(/blockCode/g, /(?: {4}| {0,3}\t)/).replace(/fences/g, / {0,3}(?:`{3,}|~{3,})/).replace(/blockquote/g, / {0,3}>/).replace(/heading/g, / {0,3}#{1,6}/).replace(/html/g, / {0,3}<[^\n>]+>\n/).replace(/table/g, / {0,3}\|?(?:[:\- ]*\|)+[\:\- ]*\n/).getRegex(), Ne = /^([^\n]+(?:\n(?!hr|heading|lheading|blockquote|fences|list|html|table| +\n)[^\n]+)*)/, bn = /^[^\n]+/, je = /(?!\s*\])(?:\\[\s\S]|[^\[\]\\])+/, wn = y(/^ {0,3}\[(label)\]: *(?:\n[ \t]*)?([^<\s][^\s]*|<.*?>)(?:(?: +(?:\n[ \t]*)?| *\n[ \t]*)(title))? *(?:\n+|$)/).replace("label", je).replace("title", /(?:"(?:\\"?|[^"\\])*"|'[^'\n]*(?:\n[^'\n]+)*\n?'|\([^()]*\))/).getRegex(), yn = y(/^(bull)([ \t][^\n]+?)?(?:\n|$)/).replace(/bull/g, qe).getRegex(), Re = "address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|figcaption|figure|footer|form|frame|frameset|h[1-6]|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|meta|nav|noframes|ol|optgroup|option|p|param|search|section|summary|table|tbody|td|tfoot|th|thead|title|tr|track|ul", He = /<!--(?:-?>|[\s\S]*?(?:-->|$))/, xn = y("^ {0,3}(?:<(script|pre|style|textarea)[\\s>][\\s\\S]*?(?:</\\1>[^\\n]*\\n+|$)|comment[^\\n]*(\\n+|$)|<\\?[\\s\\S]*?(?:\\?>\\n*|$)|<![A-Z][\\s\\S]*?(?:>\\n*|$)|<!\\[CDATA\\[[\\s\\S]*?(?:\\]\\]>\\n*|$)|</?(tag)(?: +|\\n|/?>)[\\s\\S]*?(?:(?:\\n[ 	]*)+\\n|$)|<(?!script|pre|style|textarea)([a-z][\\w-]*)(?:attribute)*? */?>(?=[ \\t]*(?:\\n|$))[\\s\\S]*?(?:(?:\\n[ 	]*)+\\n|$)|</(?!script|pre|style|textarea)[a-z][\\w-]*\\s*>(?=[ \\t]*(?:\\n|$))[\\s\\S]*?(?:(?:\\n[ 	]*)+\\n|$))", "i").replace("comment", He).replace("tag", Re).replace("attribute", / +[a-zA-Z:_][\w.:-]*(?: *= *"[^"\n]*"| *= *'[^'\n]*'| *= *[^\s"'=<>`]+)?/).getRegex(), ot = y(Ne).replace("hr", ge).replace("heading", " {0,3}#{1,6}(?:\\s|$)").replace("|lheading", "").replace("|table", "").replace("blockquote", " {0,3}>").replace("fences", " {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list", " {0,3}(?:[*+-]|1[.)])[ \\t]").replace("html", "</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag", Re).getRegex(), vn = y(/^( {0,3}> ?(paragraph|[^\n]*)(?:\n|$))+/).replace("paragraph", ot).getRegex(), Oe = { blockquote: vn, code: gn, def: wn, fences: fn, heading: mn, hr: ge, html: xn, lheading: at, list: yn, newline: hn, paragraph: ot, table: K, text: bn }, Ye = y("^ *([^\\n ].*)\\n {0,3}((?:\\| *)?:?-+:? *(?:\\| *:?-+:? *)*(?:\\| *)?)(?:\\n((?:(?! *\\n|hr|heading|blockquote|code|fences|list|html).*(?:\\n|$))*)\\n*|$)").replace("hr", ge).replace("heading", " {0,3}#{1,6}(?:\\s|$)").replace("blockquote", " {0,3}>").replace("code", "(?: {4}| {0,3}	)[^\\n]").replace("fences", " {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list", " {0,3}(?:[*+-]|1[.)])[ \\t]").replace("html", "</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag", Re).getRegex(), Sn = { ...Oe, lheading: kn, table: Ye, paragraph: y(Ne).replace("hr", ge).replace("heading", " {0,3}#{1,6}(?:\\s|$)").replace("|lheading", "").replace("table", Ye).replace("blockquote", " {0,3}>").replace("fences", " {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list", " {0,3}(?:[*+-]|1[.)])[ \\t]").replace("html", "</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag", Re).getRegex() }, An = { ...Oe, html: y(`^ *(?:comment *(?:\\n|\\s*$)|<(tag)[\\s\\S]+?</\\1> *(?:\\n{2,}|\\s*$)|<tag(?:"[^"]*"|'[^']*'|\\s[^'"/>\\s]*)*?/?> *(?:\\n{2,}|\\s*$))`).replace("comment", He).replace(/tag/g, "(?!(?:a|em|strong|small|s|cite|q|dfn|abbr|data|time|code|var|samp|kbd|sub|sup|i|b|u|mark|ruby|rt|rp|bdi|bdo|span|br|wbr|ins|del|img)\\b)\\w+(?!:|[^\\w\\s@]*@)\\b").getRegex(), def: /^ *\[([^\]]+)\]: *<?([^\s>]+)>?(?: +(["(][^\n]+[")]))? *(?:\n+|$)/, heading: /^(#{1,6})(.*)(?:\n+|$)/, fences: K, lheading: /^(.+?)\n {0,3}(=+|-+) *(?:\n+|$)/, paragraph: y(Ne).replace("hr", ge).replace("heading", ` *#{1,6} *[^
-]`).replace("lheading", at).replace("|table", "").replace("blockquote", " {0,3}>").replace("|fences", "").replace("|list", "").replace("|html", "").replace("|tag", "").getRegex() }, Cn = /^\\([!"#$%&'()*+,\-./:;<=>?@\[\]\\^_`{|}~])/, Tn = /^(`+)([^`]|[^`][\s\S]*?[^`])\1(?!`)/, it = /^( {2,}|\\)\n(?!\s*$)/, $n = /^(`+|[^`])(?:(?= {2,}\n)|[\s\S]*?(?:(?=[\\<!\[`*_]|\b_|$)|[^ ](?= {2,}\n)))/, se = /[\p{P}\p{S}]/u, Le = /[\s\p{P}\p{S}]/u, Ze = /[^\s\p{P}\p{S}]/u, Rn = y(/^((?![*_])punctSpace)/, "u").replace(/punctSpace/g, Le).getRegex(), ct = /(?!~)[\p{P}\p{S}]/u, Ln = /(?!~)[\s\p{P}\p{S}]/u, _n = /(?:[^\s\p{P}\p{S}]|~)/u, In = y(/link|precode-code|html/, "g").replace("link", /\[(?:[^\[\]`]|(?<a>`+)[^`]+\k<a>(?!`))*?\]\((?:\\[\s\S]|[^\\\(\)]|\((?:\\[\s\S]|[^\\\(\)])*\))*\)/).replace("precode-", pn ? "(?<!`)()" : "(^^|[^`])").replace("code", /(?<b>`+)[^`]+\k<b>(?!`)/).replace("html", /<(?! )[^<>]*?>/).getRegex(), ut = /^(?:\*+(?:((?!\*)punct)|([^\s*]))?)|^_+(?:((?!_)punct)|([^\s_]))?/, Mn = y(ut, "u").replace(/punct/g, se).getRegex(), Pn = y(ut, "u").replace(/punct/g, ct).getRegex(), dt = "^[^_*]*?__[^_*]*?\\*[^_*]*?(?=__)|[^*]+(?=[^*])|(?!\\*)punct(\\*+)(?=[\\s]|$)|notPunctSpace(\\*+)(?!\\*)(?=punctSpace|$)|(?!\\*)punctSpace(\\*+)(?=notPunctSpace)|[\\s](\\*+)(?!\\*)(?=punct)|(?!\\*)punct(\\*+)(?!\\*)(?=punct)|notPunctSpace(\\*+)(?=notPunctSpace)", zn = y(dt, "gu").replace(/notPunctSpace/g, Ze).replace(/punctSpace/g, Le).replace(/punct/g, se).getRegex(), En = y(dt, "gu").replace(/notPunctSpace/g, _n).replace(/punctSpace/g, Ln).replace(/punct/g, ct).getRegex(), Vn = y("^[^_*]*?\\*\\*[^_*]*?_[^_*]*?(?=\\*\\*)|[^_]+(?=[^_])|(?!_)punct(_+)(?=[\\s]|$)|notPunctSpace(_+)(?!_)(?=punctSpace|$)|(?!_)punctSpace(_+)(?=notPunctSpace)|[\\s](_+)(?!_)(?=punct)|(?!_)punct(_+)(?!_)(?=punct)", "gu").replace(/notPunctSpace/g, Ze).replace(/punctSpace/g, Le).replace(/punct/g, se).getRegex(), Bn = y(/^~~?(?:((?!~)punct)|[^\s~])/, "u").replace(/punct/g, se).getRegex(), Dn = "^[^~]+(?=[^~])|(?!~)punct(~~?)(?=[\\s]|$)|notPunctSpace(~~?)(?!~)(?=punctSpace|$)|(?!~)punctSpace(~~?)(?=notPunctSpace)|[\\s](~~?)(?!~)(?=punct)|(?!~)punct(~~?)(?!~)(?=punct)|notPunctSpace(~~?)(?=notPunctSpace)", qn = y(Dn, "gu").replace(/notPunctSpace/g, Ze).replace(/punctSpace/g, Le).replace(/punct/g, se).getRegex(), Nn = y(/\\(punct)/, "gu").replace(/punct/g, se).getRegex(), jn = y(/^<(scheme:[^\s\x00-\x1f<>]*|email)>/).replace("scheme", /[a-zA-Z][a-zA-Z0-9+.-]{1,31}/).replace("email", /[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+(@)[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)+(?![-_])/).getRegex(), Hn = y(He).replace("(?:-->|$)", "-->").getRegex(), On = y("^comment|^</[a-zA-Z][\\w:-]*\\s*>|^<[a-zA-Z][\\w-]*(?:attribute)*?\\s*/?>|^<\\?[\\s\\S]*?\\?>|^<![a-zA-Z]+\\s[\\s\\S]*?>|^<!\\[CDATA\\[[\\s\\S]*?\\]\\]>").replace("comment", Hn).replace("attribute", /\s+[a-zA-Z:_][\w.:-]*(?:\s*=\s*"[^"]*"|\s*=\s*'[^']*'|\s*=\s*[^\s"'=<>`]+)?/).getRegex(), me = /(?:\[(?:\\[\s\S]|[^\[\]\\])*\]|\\[\s\S]|`+(?!`)[^`]*?`+(?!`)|``+(?=\])|[^\[\]\\`])*?/, Zn = y(/^!?\[(label)\]\(\s*(href)(?:(?:[ \t]+(?:\n[ \t]*)?|\n[ \t]*)(title))?\s*\)/).replace("label", me).replace("href", /<(?:\\.|[^\n<>\\])+>|[^ \t\n\x00-\x1f]*/).replace("title", /"(?:\\"?|[^"\\])*"|'(?:\\'?|[^'\\])*'|\((?:\\\)?|[^)\\])*\)/).getRegex(), pt = y(/^!?\[(label)\]\[(ref)\]/).replace("label", me).replace("ref", je).getRegex(), ht = y(/^!?\[(ref)\](?:\[\])?/).replace("ref", je).getRegex(), Gn = y("reflink|nolink(?!\\()", "g").replace("reflink", pt).replace("nolink", ht).getRegex(), Je = /[hH][tT][tT][pP][sS]?|[fF][tT][pP]/, Ge = { _backpedal: K, anyPunctuation: Nn, autolink: jn, blockSkip: In, br: it, code: Tn, del: K, delLDelim: K, delRDelim: K, emStrongLDelim: Mn, emStrongRDelimAst: zn, emStrongRDelimUnd: Vn, escape: Cn, link: Zn, nolink: ht, punctuation: Rn, reflink: pt, reflinkSearch: Gn, tag: On, text: $n, url: K }, Un = { ...Ge, link: y(/^!?\[(label)\]\((.*?)\)/).replace("label", me).getRegex(), reflink: y(/^!?\[(label)\]\s*\[([^\]]*)\]/).replace("label", me).getRegex() }, Pe = { ...Ge, emStrongRDelimAst: En, emStrongLDelim: Pn, delLDelim: Bn, delRDelim: qn, url: y(/^((?:protocol):\/\/|www\.)(?:[a-zA-Z0-9\-]+\.?)+[^\s<]*|^email/).replace("protocol", Je).replace("email", /[A-Za-z0-9._+-]+(@)[a-zA-Z0-9-_]+(?:\.[a-zA-Z0-9-_]*[a-zA-Z0-9])+(?![-_])/).getRegex(), _backpedal: /(?:[^?!.,:;*_'"~()&]+|\([^)]*\)|&(?![a-zA-Z0-9]+;$)|[?!.,:;*_'"~)]+(?!$))+/, del: /^(~~?)(?=[^\s~])((?:\\[\s\S]|[^\\])*?(?:\\[\s\S]|[^\s~\\]))\1(?=[^~]|$)/, text: y(/^([`~]+|[^`~])(?:(?= {2,}\n)|(?=[a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-]+@)|[\s\S]*?(?:(?=[\\<!\[`*~_]|\b_|protocol:\/\/|www\.|$)|[^ ](?= {2,}\n)|[^a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-](?=[a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-]+@)))/).replace("protocol", Je).getRegex() }, Fn = { ...Pe, br: y(it).replace("{2,}", "*").getRegex(), text: y(Pe.text).replace("\\b_", "\\b_| {2,}\\n").replace(/\{2,\}/g, "*").getRegex() }, fe = { normal: Oe, gfm: Sn, pedantic: An }, ae = { normal: Ge, gfm: Pe, breaks: Fn, pedantic: Un }, Qn = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }, Ke = (t) => Qn[t];
+})(), B = { codeRemoveIndent: /^(?: {1,4}| {0,3}\t)/gm, outputLinkReplace: /\\([\[\]])/g, indentCodeCompensation: /^(\s+)(?:```)/, beginningSpace: /^\s+/, endingHash: /#$/, startingSpaceChar: /^ /, endingSpaceChar: / $/, nonSpaceChar: /[^ ]/, newLineCharGlobal: /\n/g, tabCharGlobal: /\t/g, multipleSpaceGlobal: /\s+/g, blankLine: /^[ \t]*$/, doubleBlankLine: /\n[ \t]*\n[ \t]*$/, blockquoteStart: /^ {0,3}>/, blockquoteSetextReplace: /\n {0,3}((?:=+|-+) *)(?=\n|$)/g, blockquoteSetextReplace2: /^ {0,3}>[ \t]?/gm, listReplaceNesting: /^ {1,4}(?=( {4})*[^ ])/g, listIsTask: /^\[[ xX]\] +\S/, listReplaceTask: /^\[[ xX]\] +/, listTaskCheckbox: /\[[ xX]\]/, anyLine: /\n.*\n/, hrefBrackets: /^<(.*)>$/, tableDelimiter: /[:|]/, tableAlignChars: /^\||\| *$/g, tableRowBlankLine: /\n[ \t]*$/, tableAlignRight: /^ *-+: *$/, tableAlignCenter: /^ *:-+: *$/, tableAlignLeft: /^ *:-+ *$/, startATag: /^<a /i, endATag: /^<\/a>/i, startPreScriptTag: /^<(pre|code|kbd|script)(\s|>)/i, endPreScriptTag: /^<\/(pre|code|kbd|script)(\s|>)/i, startAngleBracket: /^</, endAngleBracket: />$/, pedanticHrefTitle: /^([^'"]*[^\s])\s+(['"])(.*)\2/, unicodeAlphaNumeric: /[\p{L}\p{N}]/u, escapeTest: /[&<>"']/, escapeReplace: /[&<>"']/g, escapeTestNoEncode: /[<>"']|&(?!(#\d{1,7}|#[Xx][a-fA-F0-9]{1,6}|\w+);)/, escapeReplaceNoEncode: /[<>"']|&(?!(#\d{1,7}|#[Xx][a-fA-F0-9]{1,6}|\w+);)/g, caret: /(^|[^\[])\^/g, percentDecode: /%25/g, findPipe: /\|/g, splitPipe: / \|/, slashPipe: /\\\|/g, carriageReturn: /\r\n|\r/g, spaceLine: /^ +$/gm, notSpaceStart: /^\S*/, endingNewline: /\n$/, listItemRegex: (t) => new RegExp(`^( {0,3}${t})((?:[	 ][^\\n]*)?(?:\\n|$))`), nextBulletRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}(?:[*+-]|\\d{1,9}[.)])((?:[ 	][^\\n]*)?(?:\\n|$))`), hrRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}((?:- *){3,}|(?:_ *){3,}|(?:\\* *){3,})(?:\\n+|$)`), fencesBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}(?:\`\`\`|~~~)`), headingBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}#`), htmlBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}<(?:[a-z].*>|!--)`, "i"), blockquoteBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}>`) }, gn = /^(?:[ \t]*(?:\n|$))+/, fn = /^((?: {4}| {0,3}\t)[^\n]+(?:\n(?:[ \t]*(?:\n|$))*)?)+/, mn = /^ {0,3}(`{3,}(?=[^`\n]*(?:\n|$))|~{3,})([^\n]*)(?:\n|$)(?:|([\s\S]*?)(?:\n|$))(?: {0,3}\1[~`]* *(?=\n|$)|$)/, ge = /^ {0,3}((?:-[\t ]*){3,}|(?:_[ \t]*){3,}|(?:\*[ \t]*){3,})(?:\n+|$)/, kn = /^ {0,3}(#{1,6})(?=\s|$)(.*)(?:\n+|$)/, qe = / {0,3}(?:[*+-]|\d{1,9}[.)])/, lt = /^(?!bull |blockCode|fences|blockquote|heading|html|table)((?:.|\n(?!\s*?\n|bull |blockCode|fences|blockquote|heading|html|table))+?)\n {0,3}(=+|-+) *(?:\n+|$)/, at = w(lt).replace(/bull/g, qe).replace(/blockCode/g, /(?: {4}| {0,3}\t)/).replace(/fences/g, / {0,3}(?:`{3,}|~{3,})/).replace(/blockquote/g, / {0,3}>/).replace(/heading/g, / {0,3}#{1,6}/).replace(/html/g, / {0,3}<[^\n>]+>\n/).replace(/\|table/g, "").getRegex(), bn = w(lt).replace(/bull/g, qe).replace(/blockCode/g, /(?: {4}| {0,3}\t)/).replace(/fences/g, / {0,3}(?:`{3,}|~{3,})/).replace(/blockquote/g, / {0,3}>/).replace(/heading/g, / {0,3}#{1,6}/).replace(/html/g, / {0,3}<[^\n>]+>\n/).replace(/table/g, / {0,3}\|?(?:[:\- ]*\|)+[\:\- ]*\n/).getRegex(), Ne = /^([^\n]+(?:\n(?!hr|heading|lheading|blockquote|fences|list|html|table| +\n)[^\n]+)*)/, yn = /^[^\n]+/, je = /(?!\s*\])(?:\\[\s\S]|[^\[\]\\])+/, wn = w(/^ {0,3}\[(label)\]: *(?:\n[ \t]*)?([^<\s][^\s]*|<.*?>)(?:(?: +(?:\n[ \t]*)?| *\n[ \t]*)(title))? *(?:\n+|$)/).replace("label", je).replace("title", /(?:"(?:\\"?|[^"\\])*"|'[^'\n]*(?:\n[^'\n]+)*\n?'|\([^()]*\))/).getRegex(), xn = w(/^(bull)([ \t][^\n]+?)?(?:\n|$)/).replace(/bull/g, qe).getRegex(), Re = "address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|figcaption|figure|footer|form|frame|frameset|h[1-6]|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|meta|nav|noframes|ol|optgroup|option|p|param|search|section|summary|table|tbody|td|tfoot|th|thead|title|tr|track|ul", He = /<!--(?:-?>|[\s\S]*?(?:-->|$))/, vn = w("^ {0,3}(?:<(script|pre|style|textarea)[\\s>][\\s\\S]*?(?:</\\1>[^\\n]*\\n+|$)|comment[^\\n]*(\\n+|$)|<\\?[\\s\\S]*?(?:\\?>\\n*|$)|<![A-Z][\\s\\S]*?(?:>\\n*|$)|<!\\[CDATA\\[[\\s\\S]*?(?:\\]\\]>\\n*|$)|</?(tag)(?: +|\\n|/?>)[\\s\\S]*?(?:(?:\\n[ 	]*)+\\n|$)|<(?!script|pre|style|textarea)([a-z][\\w-]*)(?:attribute)*? */?>(?=[ \\t]*(?:\\n|$))[\\s\\S]*?(?:(?:\\n[ 	]*)+\\n|$)|</(?!script|pre|style|textarea)[a-z][\\w-]*\\s*>(?=[ \\t]*(?:\\n|$))[\\s\\S]*?(?:(?:\\n[ 	]*)+\\n|$))", "i").replace("comment", He).replace("tag", Re).replace("attribute", / +[a-zA-Z:_][\w.:-]*(?: *= *"[^"\n]*"| *= *'[^'\n]*'| *= *[^\s"'=<>`]+)?/).getRegex(), ot = w(Ne).replace("hr", ge).replace("heading", " {0,3}#{1,6}(?:\\s|$)").replace("|lheading", "").replace("|table", "").replace("blockquote", " {0,3}>").replace("fences", " {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list", " {0,3}(?:[*+-]|1[.)])[ \\t]").replace("html", "</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag", Re).getRegex(), Sn = w(/^( {0,3}> ?(paragraph|[^\n]*)(?:\n|$))+/).replace("paragraph", ot).getRegex(), Oe = { blockquote: Sn, code: fn, def: wn, fences: mn, heading: kn, hr: ge, html: vn, lheading: at, list: xn, newline: gn, paragraph: ot, table: K, text: yn }, Je = w("^ *([^\\n ].*)\\n {0,3}((?:\\| *)?:?-+:? *(?:\\| *:?-+:? *)*(?:\\| *)?)(?:\\n((?:(?! *\\n|hr|heading|blockquote|code|fences|list|html).*(?:\\n|$))*)\\n*|$)").replace("hr", ge).replace("heading", " {0,3}#{1,6}(?:\\s|$)").replace("blockquote", " {0,3}>").replace("code", "(?: {4}| {0,3}	)[^\\n]").replace("fences", " {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list", " {0,3}(?:[*+-]|1[.)])[ \\t]").replace("html", "</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag", Re).getRegex(), An = { ...Oe, lheading: bn, table: Je, paragraph: w(Ne).replace("hr", ge).replace("heading", " {0,3}#{1,6}(?:\\s|$)").replace("|lheading", "").replace("table", Je).replace("blockquote", " {0,3}>").replace("fences", " {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list", " {0,3}(?:[*+-]|1[.)])[ \\t]").replace("html", "</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag", Re).getRegex() }, Cn = { ...Oe, html: w(`^ *(?:comment *(?:\\n|\\s*$)|<(tag)[\\s\\S]+?</\\1> *(?:\\n{2,}|\\s*$)|<tag(?:"[^"]*"|'[^']*'|\\s[^'"/>\\s]*)*?/?> *(?:\\n{2,}|\\s*$))`).replace("comment", He).replace(/tag/g, "(?!(?:a|em|strong|small|s|cite|q|dfn|abbr|data|time|code|var|samp|kbd|sub|sup|i|b|u|mark|ruby|rt|rp|bdi|bdo|span|br|wbr|ins|del|img)\\b)\\w+(?!:|[^\\w\\s@]*@)\\b").getRegex(), def: /^ *\[([^\]]+)\]: *<?([^\s>]+)>?(?: +(["(][^\n]+[")]))? *(?:\n+|$)/, heading: /^(#{1,6})(.*)(?:\n+|$)/, fences: K, lheading: /^(.+?)\n {0,3}(=+|-+) *(?:\n+|$)/, paragraph: w(Ne).replace("hr", ge).replace("heading", ` *#{1,6} *[^
+]`).replace("lheading", at).replace("|table", "").replace("blockquote", " {0,3}>").replace("|fences", "").replace("|list", "").replace("|html", "").replace("|tag", "").getRegex() }, Tn = /^\\([!"#$%&'()*+,\-./:;<=>?@\[\]\\^_`{|}~])/, $n = /^(`+)([^`]|[^`][\s\S]*?[^`])\1(?!`)/, it = /^( {2,}|\\)\n(?!\s*$)/, Rn = /^(`+|[^`])(?:(?= {2,}\n)|[\s\S]*?(?:(?=[\\<!\[`*_]|\b_|$)|[^ ](?= {2,}\n)))/, se = /[\p{P}\p{S}]/u, Le = /[\s\p{P}\p{S}]/u, Ze = /[^\s\p{P}\p{S}]/u, Ln = w(/^((?![*_])punctSpace)/, "u").replace(/punctSpace/g, Le).getRegex(), ct = /(?!~)[\p{P}\p{S}]/u, _n = /(?!~)[\s\p{P}\p{S}]/u, In = /(?:[^\s\p{P}\p{S}]|~)/u, Mn = w(/link|precode-code|html/, "g").replace("link", /\[(?:[^\[\]`]|(?<a>`+)[^`]+\k<a>(?!`))*?\]\((?:\\[\s\S]|[^\\\(\)]|\((?:\\[\s\S]|[^\\\(\)])*\))*\)/).replace("precode-", hn ? "(?<!`)()" : "(^^|[^`])").replace("code", /(?<b>`+)[^`]+\k<b>(?!`)/).replace("html", /<(?! )[^<>]*?>/).getRegex(), ut = /^(?:\*+(?:((?!\*)punct)|([^\s*]))?)|^_+(?:((?!_)punct)|([^\s_]))?/, Pn = w(ut, "u").replace(/punct/g, se).getRegex(), zn = w(ut, "u").replace(/punct/g, ct).getRegex(), dt = "^[^_*]*?__[^_*]*?\\*[^_*]*?(?=__)|[^*]+(?=[^*])|(?!\\*)punct(\\*+)(?=[\\s]|$)|notPunctSpace(\\*+)(?!\\*)(?=punctSpace|$)|(?!\\*)punctSpace(\\*+)(?=notPunctSpace)|[\\s](\\*+)(?!\\*)(?=punct)|(?!\\*)punct(\\*+)(?!\\*)(?=punct)|notPunctSpace(\\*+)(?=notPunctSpace)", En = w(dt, "gu").replace(/notPunctSpace/g, Ze).replace(/punctSpace/g, Le).replace(/punct/g, se).getRegex(), Vn = w(dt, "gu").replace(/notPunctSpace/g, In).replace(/punctSpace/g, _n).replace(/punct/g, ct).getRegex(), Bn = w("^[^_*]*?\\*\\*[^_*]*?_[^_*]*?(?=\\*\\*)|[^_]+(?=[^_])|(?!_)punct(_+)(?=[\\s]|$)|notPunctSpace(_+)(?!_)(?=punctSpace|$)|(?!_)punctSpace(_+)(?=notPunctSpace)|[\\s](_+)(?!_)(?=punct)|(?!_)punct(_+)(?!_)(?=punct)", "gu").replace(/notPunctSpace/g, Ze).replace(/punctSpace/g, Le).replace(/punct/g, se).getRegex(), Dn = w(/^~~?(?:((?!~)punct)|[^\s~])/, "u").replace(/punct/g, se).getRegex(), qn = "^[^~]+(?=[^~])|(?!~)punct(~~?)(?=[\\s]|$)|notPunctSpace(~~?)(?!~)(?=punctSpace|$)|(?!~)punctSpace(~~?)(?=notPunctSpace)|[\\s](~~?)(?!~)(?=punct)|(?!~)punct(~~?)(?!~)(?=punct)|notPunctSpace(~~?)(?=notPunctSpace)", Nn = w(qn, "gu").replace(/notPunctSpace/g, Ze).replace(/punctSpace/g, Le).replace(/punct/g, se).getRegex(), jn = w(/\\(punct)/, "gu").replace(/punct/g, se).getRegex(), Hn = w(/^<(scheme:[^\s\x00-\x1f<>]*|email)>/).replace("scheme", /[a-zA-Z][a-zA-Z0-9+.-]{1,31}/).replace("email", /[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+(@)[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)+(?![-_])/).getRegex(), On = w(He).replace("(?:-->|$)", "-->").getRegex(), Zn = w("^comment|^</[a-zA-Z][\\w:-]*\\s*>|^<[a-zA-Z][\\w-]*(?:attribute)*?\\s*/?>|^<\\?[\\s\\S]*?\\?>|^<![a-zA-Z]+\\s[\\s\\S]*?>|^<!\\[CDATA\\[[\\s\\S]*?\\]\\]>").replace("comment", On).replace("attribute", /\s+[a-zA-Z:_][\w.:-]*(?:\s*=\s*"[^"]*"|\s*=\s*'[^']*'|\s*=\s*[^\s"'=<>`]+)?/).getRegex(), me = /(?:\[(?:\\[\s\S]|[^\[\]\\])*\]|\\[\s\S]|`+(?!`)[^`]*?`+(?!`)|``+(?=\])|[^\[\]\\`])*?/, Gn = w(/^!?\[(label)\]\(\s*(href)(?:(?:[ \t]+(?:\n[ \t]*)?|\n[ \t]*)(title))?\s*\)/).replace("label", me).replace("href", /<(?:\\.|[^\n<>\\])+>|[^ \t\n\x00-\x1f]*/).replace("title", /"(?:\\"?|[^"\\])*"|'(?:\\'?|[^'\\])*'|\((?:\\\)?|[^)\\])*\)/).getRegex(), pt = w(/^!?\[(label)\]\[(ref)\]/).replace("label", me).replace("ref", je).getRegex(), ht = w(/^!?\[(ref)\](?:\[\])?/).replace("ref", je).getRegex(), Un = w("reflink|nolink(?!\\()", "g").replace("reflink", pt).replace("nolink", ht).getRegex(), Ye = /[hH][tT][tT][pP][sS]?|[fF][tT][pP]/, Ge = { _backpedal: K, anyPunctuation: jn, autolink: Hn, blockSkip: Mn, br: it, code: $n, del: K, delLDelim: K, delRDelim: K, emStrongLDelim: Pn, emStrongRDelimAst: En, emStrongRDelimUnd: Bn, escape: Tn, link: Gn, nolink: ht, punctuation: Ln, reflink: pt, reflinkSearch: Un, tag: Zn, text: Rn, url: K }, Fn = { ...Ge, link: w(/^!?\[(label)\]\((.*?)\)/).replace("label", me).getRegex(), reflink: w(/^!?\[(label)\]\s*\[([^\]]*)\]/).replace("label", me).getRegex() }, Pe = { ...Ge, emStrongRDelimAst: Vn, emStrongLDelim: zn, delLDelim: Dn, delRDelim: Nn, url: w(/^((?:protocol):\/\/|www\.)(?:[a-zA-Z0-9\-]+\.?)+[^\s<]*|^email/).replace("protocol", Ye).replace("email", /[A-Za-z0-9._+-]+(@)[a-zA-Z0-9-_]+(?:\.[a-zA-Z0-9-_]*[a-zA-Z0-9])+(?![-_])/).getRegex(), _backpedal: /(?:[^?!.,:;*_'"~()&]+|\([^)]*\)|&(?![a-zA-Z0-9]+;$)|[?!.,:;*_'"~)]+(?!$))+/, del: /^(~~?)(?=[^\s~])((?:\\[\s\S]|[^\\])*?(?:\\[\s\S]|[^\s~\\]))\1(?=[^~]|$)/, text: w(/^([`~]+|[^`~])(?:(?= {2,}\n)|(?=[a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-]+@)|[\s\S]*?(?:(?=[\\<!\[`*~_]|\b_|protocol:\/\/|www\.|$)|[^ ](?= {2,}\n)|[^a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-](?=[a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-]+@)))/).replace("protocol", Ye).getRegex() }, Qn = { ...Pe, br: w(it).replace("{2,}", "*").getRegex(), text: w(Pe.text).replace("\\b_", "\\b_| {2,}\\n").replace(/\{2,\}/g, "*").getRegex() }, fe = { normal: Oe, gfm: An, pedantic: Cn }, ae = { normal: Ge, gfm: Pe, breaks: Qn, pedantic: Fn }, Wn = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }, Ke = (t) => Wn[t];
 function F(t, e) {
   if (e) {
     if (B.escapeTest.test(t)) return t.replace(B.escapeReplace, Ke);
@@ -913,7 +913,7 @@ function oe(t, e, n) {
     s++;
   return t.slice(0, r - s);
 }
-function Wn(t, e) {
+function Jn(t, e) {
   if (t.indexOf(e[1]) === -1) return -1;
   let n = 0;
   for (let r = 0; r < t.length; r++) if (t[r] === "\\") r++;
@@ -935,7 +935,7 @@ function tt(t, e, n, r, s) {
   let o = { type: t[0].charAt(0) === "!" ? "image" : "link", raw: n, href: a, title: l, text: i, tokens: r.inlineTokens(i) };
   return r.state.inLink = !1, o;
 }
-function Jn(t, e, n) {
+function Kn(t, e, n) {
   let r = t.match(n.other.indentCodeCompensation);
   if (r === null) return e;
   let s = r[1];
@@ -970,7 +970,7 @@ var ke = class {
   fences(t) {
     let e = this.rules.block.fences.exec(t);
     if (e) {
-      let n = e[0], r = Jn(n, e[3] || "", this.rules);
+      let n = e[0], r = Kn(n, e[3] || "", this.rules);
       return { type: "code", raw: n, lang: e[2] ? e[2].trim().replace(this.rules.inline.anyPunctuation, "$1") : e[2], text: r };
     }
   }
@@ -1153,7 +1153,7 @@ ${c}` : c;
         let a = oe(n.slice(0, -1), "\\");
         if ((n.length - a.length) % 2 === 0) return;
       } else {
-        let a = Wn(e[2], "()");
+        let a = Jn(e[2], "()");
         if (a === -2) return;
         if (a > -1) {
           let l = (e[0].indexOf("!") === 0 ? 5 : 4) + e[1].length + a;
@@ -1794,7 +1794,7 @@ ${t}</tr>
   provideParser(t = this.block) {
     return t ? Z.parse : Z.parseInline;
   }
-}, Kn = class {
+}, Xn = class {
   defaults = De();
   options = this.setOptions;
   parse = this.parseMarkdown(!0);
@@ -1954,7 +1954,7 @@ Please report this to https://github.com/markedjs/marked.`, t) {
       throw n;
     };
   }
-}, X = new Kn();
+}, X = new Xn();
 function A(t, e) {
   return X.parse(t, e);
 }
@@ -1986,16 +1986,16 @@ A.walkTokens;
 A.parseInline;
 Z.parse;
 O.lex;
-const Xn = ["src"], es = ["innerHTML"], ts = {
+const es = ["src"], ts = ["innerHTML"], ns = {
   key: 0,
   class: "msg bot"
-}, ns = { key: 0 }, ss = ["onClick"], rs = {
+}, ss = { key: 0 }, rs = ["onClick"], ls = {
   key: 1,
   class: "export-chat"
-}, ls = { key: 0 }, as = {
+}, as = { key: 0 }, os = {
   key: 1,
   class: "content-button"
-}, os = { key: 2 }, is = {
+}, is = { key: 2 }, cs = {
   __name: "FabContent",
   setup(t) {
     const e = $e(), { data: n, exportMode: r, messages: s, userMessage: a, loading: l, showFaq: i } = Be(e), o = S(!1), u = S(null), c = S(!1), d = S(/* @__PURE__ */ new Set()), p = te(() => (n.value.faq || []).filter(
@@ -2025,9 +2025,9 @@ const Xn = ["src"], es = ["innerHTML"], ts = {
       await nt(), f();
     }), st(() => {
       u.value && (u.value.addEventListener("scroll", f), f());
-    }), (L, P) => k(r) ? (b(), R("div", rs, [
-      c.value ? M("", !0) : (b(), R("h3", ls, " Vuoi esportare la chat? ")),
-      c.value ? (b(), R("div", os, [...P[2] || (P[2] = [
+    }), (L, P) => k(r) ? (b(), R("div", ls, [
+      c.value ? M("", !0) : (b(), R("h3", as, " Vuoi esportare la chat? ")),
+      c.value ? (b(), R("div", is, [...P[2] || (P[2] = [
         v("div", { class: "success-animation" }, [
           v("svg", {
             class: "checkmark",
@@ -2048,7 +2048,7 @@ const Xn = ["src"], es = ["innerHTML"], ts = {
             })
           ])
         ], -1)
-      ])])) : (b(), R("div", as, [
+      ])])) : (b(), R("div", os, [
         v("button", { onClick: W }, " Si "),
         v("button", {
           onClick: P[0] || (P[0] = (I) => r.value = !1)
@@ -2071,16 +2071,16 @@ const Xn = ["src"], es = ["innerHTML"], ts = {
             key: 0,
             src: k(n).image,
             alt: "botAvatar"
-          }, null, 8, Xn)) : M("", !0),
+          }, null, 8, es)) : M("", !0),
           v("p", null, N(m % 2 === 0 ? k(n).name : "Tu"), 1)
         ], 2),
         _e(v("div", {
           class: Me({ msg: !0, bot: m % 2 === 0, user: m % 2 !== 0 }),
           innerHTML: k(A).parse(I)
-        }, null, 10, es), [
+        }, null, 10, ts), [
           [Qe, I !== ""]
         ]),
-        k(l) && m == k(s).length - 1 ? (b(), R("div", ts, [...P[1] || (P[1] = [
+        k(l) && m == k(s).length - 1 ? (b(), R("div", ns, [...P[1] || (P[1] = [
           v("span", { class: "loading-dots" }, [
             v("span"),
             v("span"),
@@ -2088,12 +2088,12 @@ const Xn = ["src"], es = ["innerHTML"], ts = {
           ], -1)
         ])])) : M("", !0)
       ]))), 128)),
-      k(i) && p.value.length ? (b(), R("div", ns, [
+      k(i) && p.value.length ? (b(), R("div", ss, [
         (b(!0), R(ue, null, Ie(p.value, (I, m) => (b(), R("button", {
           key: m,
           class: "faq-card",
           onClick: (T) => x(I)
-        }, N(I.name), 9, ss))), 128))
+        }, N(I.name), 9, rs))), 128))
       ])) : M("", !0),
       _e(v("div", {
         class: "arrow-dynamic",
@@ -2107,7 +2107,7 @@ const Xn = ["src"], es = ["innerHTML"], ts = {
       ])
     ], 512));
   }
-}, cs = /* @__PURE__ */ J(is, [["__scopeId", "data-v-3fb3dfcd"]]), us = {
+}, us = /* @__PURE__ */ Y(cs, [["__scopeId", "data-v-3fb3dfcd"]]), ds = {
   __name: "ChattyBot",
   props: {
     hostname: {
@@ -2153,35 +2153,35 @@ const Xn = ["src"], es = ["innerHTML"], ts = {
         ref: e,
         class: "fab-wheel"
       }, [
-        g(k(tn), { onToggleWheel: a }),
-        g(k(cs)),
-        g(k(an)),
-        g(k(dn))
+        g(k(nn), { onToggleWheel: a }),
+        g(k(us)),
+        g(k(on)),
+        g(k(pn))
       ], 512)
     ], 64));
   }
-}, Zs = /* @__PURE__ */ J(us, [["__scopeId", "data-v-b302e0c0"]]), gt = "generic-module-google-maps", ds = 100, ps = 1e4;
+}, Us = /* @__PURE__ */ Y(ds, [["__scopeId", "data-v-b302e0c0"]]), gt = "generic-module-google-maps", ps = 100, hs = 1e4;
 let ie = null;
-const ft = () => !!window.google?.maps?.places, hs = async () => {
+const ft = () => !!window.google?.maps?.places, gs = async () => {
   window.google?.maps?.importLibrary && await window.google.maps.importLibrary("places");
-  const t = Date.now() + ps;
+  const t = Date.now() + hs;
   for (; !ft(); ) {
     if (Date.now() > t) throw new Error("Google Maps Places non disponibile");
-    await new Promise((e) => setTimeout(e, ds));
+    await new Promise((e) => setTimeout(e, ps));
   }
   return window.google.maps;
-}, gs = (t) => {
+}, fs = (t) => {
   const e = document.createElement("script");
   return e.id = gt, e.async = !0, e.defer = !0, e.src = `https://maps.googleapis.com/maps/api/js?key=${t}&libraries=places&loading=async`, document.head.appendChild(e), e;
-}, fs = (t) => ft() ? Promise.resolve(window.google.maps) : ie || (t ? (ie = new Promise((e, n) => {
-  const r = document.getElementById(gt) || gs(t);
+}, ms = (t) => ft() ? Promise.resolve(window.google.maps) : ie || (t ? (ie = new Promise((e, n) => {
+  const r = document.getElementById(gt) || fs(t);
   r.addEventListener("load", () => e()), r.addEventListener("error", () => n(new Error("Caricamento di Google Maps fallito")));
-}).then(hs).catch((e) => {
+}).then(gs).catch((e) => {
   throw ie = null, e;
-}), ie) : Promise.reject(new Error("Google Maps API key mancante"))), ms = {
+}), ie) : Promise.reject(new Error("Google Maps API key mancante"))), ks = {
   key: 0,
   class: "error-message"
-}, ks = "it", bs = 300, ws = {
+}, bs = "it", ys = 300, ws = {
   __name: "AddressAutocomplete",
   props: {
     modelValue: {
@@ -2269,7 +2269,7 @@ const ft = () => !!window.google?.maps?.places, hs = async () => {
     }, T = (h) => h.replace(/[\s,]+/g, " ").trim().toLowerCase(), H = (h) => {
       if (!n.formatted) return h.formatted_address || h.name || "";
       const $ = [m(h, "route"), m(h, "street_number")].filter(Boolean).join(", "), z = m(h, "locality") || m(h, "administrative_area_level_3") || m(h, "postal_town"), E = m(h, "administrative_area_level_2", !0);
-      return [(h.types || []).some((yt) => a.includes(yt)) && h.name && T(h.name) !== T($) ? h.name : "", $, z, E].filter(Boolean).join(", ") || h.formatted_address || "";
+      return [(h.types || []).some((xt) => a.includes(xt)) && h.name && T(h.name) !== T($) ? h.name : "", $, z, E].filter(Boolean).join(", ") || h.formatted_address || "";
     }, re = (h) => (h || []).find((_) => _.types.includes("postal_code")), le = async (h) => {
       const _ = re(h.address_components);
       if (_) return _.long_name;
@@ -2285,7 +2285,7 @@ const ft = () => !!window.google?.maps?.places, hs = async () => {
         if (E) return E.long_name;
       }
       return "";
-    }, mt = async () => {
+    }, kt = async () => {
       clearTimeout(C), d.value = !0;
       const h = p.getPlace(), _ = h?.geometry?.location;
       if (!_) {
@@ -2301,39 +2301,39 @@ const ft = () => !!window.google?.maps?.places, hs = async () => {
       } else
         c.value = !0, I(!0), r("update:modelValue", $);
       r("addressComponents", { address: $, cap: await le(h) });
-    }, kt = (h) => {
+    }, bt = (h) => {
       f && (f = !1, c.value = !0, I(!1), r("coordinates", null), r("update:modelValue", h || ""));
-    }, bt = () => {
+    }, yt = () => {
       d.value = !0, clearTimeout(C), C = setTimeout(() => {
         if (f) return;
         const h = u.value;
         h && (I(!1), r("update:modelValue", h));
-      }, bs);
+      }, ys);
     }, wt = () => {
       const h = !n.showOtherLocation;
       r("update:showOtherLocation", h), r("update:show-other-location", h);
     };
     return st(async () => {
       try {
-        await fs(n.apiKey);
+        await ms(n.apiKey);
       } catch {
         return;
       }
       const h = o.value?.$el.querySelector("input");
       h && (x = new window.google.maps.Geocoder(), p = new window.google.maps.places.Autocomplete(h, {
         fields: s,
-        componentRestrictions: { country: ks }
-      }), p.addListener("place_changed", mt));
-    }), Rt(() => {
+        componentRestrictions: { country: bs }
+      }), p.addListener("place_changed", kt));
+    }), Lt(() => {
       clearTimeout(C), p && window.google?.maps?.event?.clearInstanceListeners(p);
     }), (h, _) => (b(), R(ue, null, [
-      g(Y, {
+      g(J, {
         ref_key: "fieldRef",
         ref: o,
         modelValue: u.value,
         "onUpdate:modelValue": [
           _[0] || (_[0] = ($) => u.value = $),
-          kt
+          bt
         ],
         label: t.label,
         class: Me(t.customClass),
@@ -2341,33 +2341,33 @@ const ft = () => !!window.google?.maps?.places, hs = async () => {
         "append-inner-icon": t.isCameback ? t.showOtherLocation ? k(q).minus : k(q).plus : "",
         autocomplete: "off",
         clearable: "",
-        onBlur: bt,
+        onBlur: yt,
         "onClick:appendInner": wt
       }, null, 8, ["modelValue", "label", "class", "rules", "append-inner-icon"]),
-      P.value ? (b(), R("div", ms, [
+      P.value ? (b(), R("div", ks, [
         (b(!0), R(ue, null, Ie(L.value, ($) => (b(), R("span", { key: $ }, N($), 1))), 128))
       ])) : M("", !0)
     ], 64));
   }
-}, Gs = /* @__PURE__ */ J(ws, [["__scopeId", "data-v-61163f8b"]]), ys = 5e3, xs = "EUR", vs = {
+}, Fs = /* @__PURE__ */ Y(ws, [["__scopeId", "data-v-61163f8b"]]), xs = 5e3, vs = "EUR", Ss = {
   anonymize_ip: !0,
   cookie_flags: "SameSite=None;Secure",
   cookie_domain: "auto",
   session_timeout: 1800
-}, Ss = {
+}, As = {
   analytics_storage: "denied",
   ad_storage: "denied",
   functionality_storage: "denied",
   personalization_storage: "denied",
   security_storage: "granted"
-}, As = (t) => t.replace(/^(?:www\.|test\.)+/, "");
-function Us(t = {}) {
+}, Cs = (t) => t.replace(/^(?:www\.|test\.)+/, "");
+function Qs(t = {}) {
   const {
     genericHostname: e,
-    projectName: n = typeof window < "u" ? As(window.location.hostname) : "",
+    projectName: n = typeof window < "u" ? Cs(window.location.hostname) : "",
     disabled: r = !1,
-    requestTimeout: s = ys,
-    ecommerceCurrency: a = xs,
+    requestTimeout: s = xs,
+    ecommerceCurrency: a = vs,
     debug: l = !1
   } = t;
   let i = null, o = null;
@@ -2402,10 +2402,10 @@ function Us(t = {}) {
     }, window.gtag("js", /* @__PURE__ */ new Date());
   }
   function x() {
-    window.gtag && window.gtag("consent", "default", Ss);
+    window.gtag && window.gtag("consent", "default", As);
   }
   function f() {
-    window.gtag && window.gtag("config", u(), { ...vs, debug_mode: l });
+    window.gtag && window.gtag("config", u(), { ...Ss, debug_mode: l });
   }
   async function C() {
     if (await c(), !d())
@@ -2462,12 +2462,26 @@ function Us(t = {}) {
     }
   };
 }
-function Fs(t) {
+function Ws(t) {
   return function(n) {
     typeof window > "u" || (t.initializeGoogleAnalytics(), n.config.globalProperties.$analytics = t.analytics, n.provide("analytics", t.analytics));
   };
 }
-const Cs = 500, Ts = {
+const Ts = 500;
+function $s() {
+  try {
+    const t = document.cookie.split("; ").find((e) => e.startsWith("klaro="));
+    return !!t && JSON.parse(decodeURIComponent(t.slice(6))).googleAnalytics === !0;
+  } catch {
+    return !1;
+  }
+}
+function mt(t) {
+  t.initializeGoogleAnalytics(), t.afterInitialization(() => {
+    t.updateConsent({ analytics_storage: "granted", ad_storage: "granted" });
+  });
+}
+const Rs = {
   it: {
     consentModal: {
       title: "Gestione dei Cookie",
@@ -2526,11 +2540,11 @@ const Cs = 500, Ts = {
     poweredBy: "Powered by Klaro!"
   }
 };
-function $s(t, e) {
+function Ls(t, e) {
   return {
     version: 1,
     lang: "it",
-    translations: Ts,
+    translations: Rs,
     services: [
       {
         name: "googleAnalytics",
@@ -2553,9 +2567,7 @@ function $s(t, e) {
           /^_gtag_GA_/
         ],
         callback(n) {
-          n ? (t.initializeGoogleAnalytics(), t.afterInitialization(() => {
-            t.updateConsent({ analytics_storage: "granted", ad_storage: "granted" });
-          })) : typeof window.gtag == "function" && t.updateConsent({ analytics_storage: "denied", ad_storage: "denied" });
+          n ? mt(t) : typeof window.gtag == "function" && t.updateConsent({ analytics_storage: "denied", ad_storage: "denied" });
         }
       }
     ],
@@ -2571,21 +2583,21 @@ function $s(t, e) {
     }
   };
 }
-function Qs(t, e = {}) {
+function Js(t, e = {}) {
   const { privacyPolicy: n = "/privacy-policy" } = e;
   return function() {
     if (typeof window > "u")
       return;
-    const s = $s(t, n);
-    return window.klaroConfig = s, new Promise((a) => {
+    const s = Ls(t, n);
+    return window.klaroConfig = s, $s() && mt(t), new Promise((a) => {
       const l = () => import("./klaroLoader--73YDI-k.js").then(({ default: o }) => {
         o.setup(s), window.klaro = o, a(o);
-      }), i = () => setTimeout(l, Cs);
+      }), i = () => setTimeout(l, Ts);
       document.readyState === "complete" ? i() : window.addEventListener("load", i, { once: !0 });
     });
   };
 }
-const Rs = { class: "cookie-settings" }, Ls = {
+const _s = { class: "cookie-settings" }, Is = {
   __name: "CookieSettings",
   props: {
     buttonText: {
@@ -2613,7 +2625,7 @@ const Rs = { class: "cookie-settings" }, Ls = {
     const e = () => {
       typeof window < "u" && window.klaro ? window.klaro.show(window.klaroConfig, !0) : console.warn("Klaro non è disponibile");
     };
-    return (n, r) => (b(), R("div", Rs, [
+    return (n, r) => (b(), R("div", _s, [
       g(G, {
         variant: t.variant,
         size: t.size,
@@ -2621,28 +2633,28 @@ const Rs = { class: "cookie-settings" }, Ls = {
         "prepend-icon": t.showIcon ? k(q).cookie : void 0,
         onClick: e
       }, {
-        default: w(() => [
+        default: y(() => [
           Q(N(t.buttonText), 1)
         ]),
         _: 1
       }, 8, ["variant", "size", "color", "prepend-icon"])
     ]));
   }
-}, Ws = /* @__PURE__ */ J(Ls, [["__scopeId", "data-v-eb0943fa"]]);
+}, Ys = /* @__PURE__ */ Y(Is, [["__scopeId", "data-v-eb0943fa"]]);
 export {
-  Gs as AddressAutocomplete,
-  Os as AuthManager,
-  Zs as ChattyBot,
-  Ws as CookieSettings,
-  Hs as Password,
-  At as askChangePassword,
-  Us as createAnalytics,
-  Fs as createAnalyticsPlugin,
-  Ks as createHttpClient,
-  Qs as createKlaroPlugin,
-  Xs as fileUtils,
-  vt as googleLogin,
-  xt as login,
-  St as registerUser,
+  Fs as AddressAutocomplete,
+  Gs as AuthManager,
+  Us as ChattyBot,
+  Ys as CookieSettings,
+  Zs as Password,
+  Ct as askChangePassword,
+  Qs as createAnalytics,
+  Ws as createAnalyticsPlugin,
+  er as createHttpClient,
+  Js as createKlaroPlugin,
+  tr as fileUtils,
+  St as googleLogin,
+  vt as login,
+  At as registerUser,
   j as validation
 };

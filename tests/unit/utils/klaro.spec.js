@@ -16,6 +16,7 @@ beforeEach(async () => {
   delete window.dataLayer;
   delete window.klaro;
   delete window.klaroConfig;
+  document.cookie = 'klaro=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
   document.querySelectorAll('script[src*="googletagmanager.com"]').forEach(script => script.remove());
   vi.useFakeTimers();
   const { default: klaro } = await import('@/utils/klaroLoader.js');
@@ -132,6 +133,40 @@ describe('createKlaroPlugin', () => {
     service.callback(false);
 
     expect(instance.updateConsent).not.toHaveBeenCalled();
+  });
+
+  it('se il consenso e\' gia\' salvato, lo concede subito senza aspettare il chunk di Klaro', async () => {
+    document.cookie = `klaro=${encodeURIComponent(JSON.stringify({ googleAnalytics: true }))}; path=/`;
+    const instance = fakeInstance('G-ABC123');
+    createKlaroPlugin(instance)();
+
+    expect(window.klaro).toBeUndefined();
+    expect(instance.initializeGoogleAnalytics).toHaveBeenCalledTimes(1);
+
+    await Promise.resolve();
+    await Promise.resolve();
+
+    expect(instance.updateConsent).toHaveBeenCalledWith({ analytics_storage: 'granted', ad_storage: 'granted' });
+  });
+
+  it.each([
+    ['rifiutato', encodeURIComponent(JSON.stringify({ googleAnalytics: false }))],
+    ['illeggibile', '%7Bnon-json'],
+    ['senza servizio', encodeURIComponent(JSON.stringify({}))]
+  ])('se il consenso salvato e\' %s, non concede nulla all\'avvio', (_, value) => {
+    document.cookie = `klaro=${value}; path=/`;
+    const instance = fakeInstance('G-ABC123');
+    createKlaroPlugin(instance)();
+
+    expect(instance.initializeGoogleAnalytics).not.toHaveBeenCalled();
+    expect(instance.updateConsent).not.toHaveBeenCalled();
+  });
+
+  it('senza consenso salvato non concede nulla all\'avvio', () => {
+    const instance = fakeInstance('G-ABC123');
+    createKlaroPlugin(instance)();
+
+    expect(instance.initializeGoogleAnalytics).not.toHaveBeenCalled();
   });
 
   it('la callback globale della config e\' un no-op innocuo', () => {
