@@ -98,14 +98,21 @@ export function createAnalytics(config = {}) {
     window.gtag = function () {
       window.dataLayer.push(arguments);
     };
+    // Consent Mode vuole il `default` prima di qualunque altro comando: i page_view del router
+    // (trackPageView) partono appena gtag esiste, molto prima del config ritardato di 1 s.
+    initConsentMode();
     window.gtag('js', new Date());
   }
 
+  // Una volta sola: ripeterlo dopo un `update` del banner ne azzererebbe la scelta.
+  let consentDefaultSet = false;
+
   function initConsentMode() {
-    if (!window.gtag) {
+    if (!window.gtag || consentDefaultSet) {
       return;
     }
 
+    consentDefaultSet = true;
     window.gtag('consent', 'default', CONSENT_DEFAULT);
   }
 
