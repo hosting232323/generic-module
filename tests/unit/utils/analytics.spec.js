@@ -156,12 +156,39 @@ describe('initializeGoogleAnalytics / afterInitialization', () => {
   });
 
   it('carica lo script gtag solo quando il tracciamento e\' abilitato', async () => {
+    vi.useFakeTimers();
     global.fetch = vi.fn(async () => trackingResponse('G-ABC123'));
 
     const instance = createAnalytics({ genericHostname: 'https://api.example', projectName: 'sito.it' });
     await instance.initializeGoogleAnalytics();
+    await vi.advanceTimersByTimeAsync(2000);
 
     expect(document.querySelector('script[src*="googletagmanager.com"]')).not.toBeNull();
+
+    vi.useRealTimers();
+  });
+
+  it('accoda i comandi subito ma scarica lo script solo dopo il load della pagina', async () => {
+    vi.useFakeTimers();
+    const readyState = vi.spyOn(document, 'readyState', 'get').mockReturnValue('loading');
+    global.fetch = vi.fn(async () => trackingResponse('G-ABC123'));
+
+    const instance = createAnalytics({ genericHostname: 'https://api.example', projectName: 'sito.it' });
+    await instance.initializeGoogleAnalytics();
+    await vi.advanceTimersByTimeAsync(5000);
+
+    // gtag esiste e il default del consenso e' gia' in coda, ma lo script non e' ancora in pagina
+    expect(typeof window.gtag).toBe('function');
+    expect(Array.from(window.dataLayer[0]).slice(0, 2)).toEqual(['consent', 'default']);
+    expect(document.querySelector('script[src*="googletagmanager.com"]')).toBeNull();
+
+    readyState.mockRestore();
+    window.dispatchEvent(new Event('load'));
+    await vi.advanceTimersByTimeAsync(2000);
+
+    expect(document.querySelectorAll('script[src*="googletagmanager.com"]')).toHaveLength(1);
+
+    vi.useRealTimers();
   });
 
   it('non tocca il DOM quando il tracciamento resta disabilitato', async () => {
@@ -174,13 +201,17 @@ describe('initializeGoogleAnalytics / afterInitialization', () => {
   });
 
   it('non duplica lo script se e\' gia\' presente in pagina', async () => {
+    vi.useFakeTimers();
     global.fetch = vi.fn(async () => trackingResponse('G-ABC123'));
 
     const instance = createAnalytics({ genericHostname: 'https://api.example', projectName: 'sito.it' });
     await instance.initializeGoogleAnalytics();
     await instance.initializeGoogleAnalytics();
+    await vi.advanceTimersByTimeAsync(2000);
 
     expect(document.querySelectorAll('script[src*="googletagmanager.com"]')).toHaveLength(1);
+
+    vi.useRealTimers();
   });
 
   it('imposta il default del consenso prima di ogni altro comando, anche prima del config ritardato', async () => {

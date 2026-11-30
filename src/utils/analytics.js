@@ -1,5 +1,9 @@
 const DEFAULT_REQUEST_TIMEOUT = 5000;
 const DEFAULT_ECOMMERCE_CURRENCY = 'EUR';
+// gtag.js si scarica a pagina caricata e CPU libera (requestIdleCallback), al piu' dopo 3 s; senza
+// requestIdleCallback dopo 1,5 s.
+const GTAG_MAX_DELAY = 3000;
+const GTAG_FALLBACK_DELAY = 1500;
 
 const GA_SETTINGS = {
   anonymize_ip: true,
@@ -88,11 +92,9 @@ export function createAnalytics(config = {}) {
       return;
     }
 
-    const trackingId = getTrackingId();
-    const script = document.createElement('script');
-    script.async = true;
-    script.src = `https://www.googletagmanager.com/gtag/js?id=${trackingId}`;
-    document.head.appendChild(script);
+    if (gtagScriptScheduled) {
+      return;
+    }
 
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () {
@@ -102,6 +104,41 @@ export function createAnalytics(config = {}) {
     // (trackPageView) partono appena gtag esiste, molto prima del config ritardato di 1 s.
     initConsentMode();
     window.gtag('js', new Date());
+
+    // I comandi restano in coda nel dataLayer e gtag.js li esegue in ordine quando arriva: lo
+    // script (~100 KB) si scarica dopo il load, fuori dal percorso critico della pagina.
+    scheduleGtagScript(getTrackingId());
+  }
+
+  // Una volta sola: loadGoogleAnalytics puo' essere richiamata prima che lo script sia in pagina.
+  let gtagScriptScheduled = false;
+
+  function scheduleGtagScript(trackingId) {
+    gtagScriptScheduled = true;
+
+    const appendScript = () => {
+      if (document.querySelector('script[src*="googletagmanager.com"]')) {
+        return;
+      }
+
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = `https://www.googletagmanager.com/gtag/js?id=${trackingId}`;
+      document.head.appendChild(script);
+    };
+    const afterLoad = () => {
+      if (typeof window.requestIdleCallback === 'function') {
+        window.requestIdleCallback(appendScript, { timeout: GTAG_MAX_DELAY });
+      } else {
+        setTimeout(appendScript, GTAG_FALLBACK_DELAY);
+      }
+    };
+
+    if (document.readyState === 'complete') {
+      afterLoad();
+    } else {
+      window.addEventListener('load', afterLoad, { once: true });
+    }
   }
 
   // Una volta sola: ripeterlo dopo un `update` del banner ne azzererebbe la scelta.
