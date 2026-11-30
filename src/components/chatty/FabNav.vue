@@ -2,16 +2,14 @@
   <nav class="fab-nav">
     <v-icon
       v-if="!exportMode"
+      :icon="icons.contentSave"
       @click="exportMode = true"
-    >
-      mdi-content-save
-    </v-icon>
+    />
     <v-icon
       v-if="exportMode"
+      :icon="icons.restore"
       @click="exportMode = false"
-    >
-      mdi-restore
-    </v-icon>
+    />
     <div class="avatar">
       <img
         :src="data.image"
@@ -31,6 +29,7 @@
 
 <script setup>
 import { storeToRefs } from 'pinia';
+import icons from '@/utils/icons';
 import { useChattyStore } from '@/stores/chatty';
 
 const chattyStore = useChattyStore();

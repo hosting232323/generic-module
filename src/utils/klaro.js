@@ -1,5 +1,27 @@
-import * as klaro from 'klaro/dist/klaro-no-css';
-import 'klaro/dist/klaro.css';
+// Klaro (JS + CSS) sta in klaroLoader.js e si carica con un import dinamico: pesa ~290 KB, quasi tutto
+// il bundle iniziale dei siti ospiti, e non serve al primo render.
+const START_DELAY = 500;
+
+// Consenso gia' salvato da Klaro: cookie `klaro`, JSON con encodeURIComponent (storage di default).
+function hasStoredAnalyticsConsent() {
+  try {
+    const cookie = document.cookie.split('; ').find((item) => item.startsWith('klaro='));
+    return !!cookie && JSON.parse(decodeURIComponent(cookie.slice('klaro='.length))).googleAnalytics === true;
+  } catch {
+    return false;
+  }
+}
+
+// Delega interamente il caricamento/consenso all'istanza analytics: e' l'unica fonte che conosce lo
+// stato reale del tracking id e dello script gtag. Reimplementarlo qui in parallelo e' la causa della
+// race che poteva lasciare il tracciamento rotto per tutta la sessione (due init concorrenti in corsa
+// sullo stesso script).
+function grantAnalyticsConsent(instance) {
+  instance.initializeGoogleAnalytics();
+  instance.afterInitialization(() => {
+    instance.updateConsent({ analytics_storage: 'granted', ad_storage: 'granted' });
+  });
+}
 
 const translations = {
   it: {
@@ -89,14 +111,7 @@ function buildKlaroConfig(instance, privacyPolicy) {
         ],
         callback(consent) {
           if (consent) {
-            // Delega interamente il caricamento/consenso all'istanza analytics: e' l'unica fonte
-            // che conosce lo stato reale del tracking id e dello script gtag. Reimplementarlo qui
-            // in parallelo e' la causa della race che poteva lasciare il tracciamento rotto per
-            // tutta la sessione (due init concorrenti in corsa sullo stesso script).
-            instance.initializeGoogleAnalytics();
-            instance.afterInitialization(() => {
-              instance.updateConsent({ analytics_storage: 'granted', ad_storage: 'granted' });
-            });
+            grantAnalyticsConsent(instance);
           } else if (typeof window.gtag === 'function') {
             instance.updateConsent({ analytics_storage: 'denied', ad_storage: 'denied' });
           }
@@ -126,12 +141,26 @@ export function createKlaroPlugin(instance, overrides = {}) {
     }
 
     const klaroConfig = buildKlaroConfig(instance, privacyPolicy);
-    klaro.setup(klaroConfig);
-
-    // Rendi Klaro disponibile globalmente. Serve anche la config: klaro.show()
-    // senza argomenti ricade sulla config di default della libreria, che non ha
-    // servizi, e non apre nulla.
-    window.klaro = klaro;
     window.klaroConfig = klaroConfig;
+
+    // Chi ha gia' accettato non aspetta il chunk di Klaro: il consenso torna `granted` subito, come
+    // quando Klaro partiva al mount, cosi' il primo page_view non parte senza consenso (la callback
+    // di Klaro lo rifara' a caricamento concluso, senza effetti: initializeGoogleAnalytics e' idempotente).
+    if (hasStoredAnalyticsConsent()) grantAnalyticsConsent(instance);
+
+    // Klaro si carica a pagina caricata e il banner compare subito dopo. Serve anche la config
+    // globale: klaro.show() senza argomenti ricade sulla config di default della libreria, che
+    // non ha servizi, e non apre nulla. window.klaro (usato da CookieSettings) e' pronto appena
+    // il chunk e' arrivato; la promessa restituita si risolve in quel momento.
+    return new Promise((resolve) => {
+      const start = () => import('./klaroLoader.js').then(({ default: klaro }) => {
+        klaro.setup(klaroConfig);
+        window.klaro = klaro;
+        resolve(klaro);
+      });
+      const scheduleStart = () => setTimeout(start, START_DELAY);
+      if (document.readyState === 'complete') scheduleStart();
+      else window.addEventListener('load', scheduleStart, { once: true });
+    });
   };
 }

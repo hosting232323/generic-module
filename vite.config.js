@@ -14,9 +14,12 @@ export default defineConfig({
       autoImport: true
     }),
     // Le funzioni pure (entry generic-module-utils) non hanno CSS proprio: lo
-    // stile va iniettato solo nel bundle completo con i componenti Vuetify.
+    // stile va iniettato solo nel bundle completo con i componenti Vuetify e nel
+    // chunk di Klaro, ognuno col proprio CSS (relativeCSSInjection): cosi' il CSS di
+    // Klaro arriva solo quando il banner viene caricato.
     cssInjectedByJsPlugin({
-      jsAssetsFilterFunction: (chunk) => chunk.fileName === 'generic-module.es.js'
+      relativeCSSInjection: true,
+      jsAssetsFilterFunction: (chunk) => chunk.fileName === 'generic-module.es.js' || chunk.fileName.startsWith('klaroLoader')
     })
   ],
   resolve: {
@@ -27,6 +30,7 @@ export default defineConfig({
   },
   build: {
     outDir: 'dist',
+    cssCodeSplit: true,
     lib: {
       entry: {
         'generic-module': fileURLToPath(new URL('./src/index.js', import.meta.url)),

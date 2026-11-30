@@ -20,7 +20,7 @@
             v-model="mail"
             :label="identifierLabel"
             :type="identifierType"
-            :prepend-icon="identifierType == 'email' ? 'mdi-email' : 'mdi-account'"
+            :prepend-icon="identifierType == 'email' ? icons.email : icons.account"
             outlined
             class="mb-2"
           />
@@ -28,8 +28,8 @@
             v-model="pass"
             :type="showPassword ? 'text' : 'password'"
             label="Password"
-            prepend-icon="mdi-lock"
-            :append-inner-icon="showPassword ? 'mdi-eye-off' : 'mdi-eye'"
+            :prepend-icon="icons.lock"
+            :append-inner-icon="showPassword ? icons.eyeOff : icons.eye"
             outlined
             class="mb-4"
             @click:append-inner="showPassword = !showPassword"
@@ -106,6 +106,7 @@
 
 <script setup>
 import http from '@/utils/http';
+import icons from '@/utils/icons';
 import { login, googleLogin } from '@/utils/auth';
 import { ref, computed } from 'vue';
 
