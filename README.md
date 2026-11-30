@@ -16,8 +16,9 @@ devono essere fornite dal progetto ospite.
 Il modulo importa i componenti Vuetify direttamente da `vuetify/components/*`
 (risolti dalla copia di Vuetify del progetto ospite), quindi funziona sia con
 `autoImport` sia con la registrazione globale. I font delle icone **non** sono
-inclusi: il progetto ospite deve importare `@mdi/font` per conto suo, tipicamente
-in `src/plugins/vuetify.js`:
+inclusi, ma i componenti del modulo non ne hanno bisogno: le loro icone sono percorsi SVG
+(prefisso `svg:`, set sempre presente in Vuetify). Il font `@mdi/font` serve al progetto ospite
+solo per le icone `mdi-*` che usa nel proprio codice, tipicamente in `src/plugins/vuetify.js`:
 
 ```js
 import '@mdi/font/css/materialdesignicons.css';
@@ -170,5 +171,9 @@ Note sulla build ([vite.config.js](vite.config.js)):
   progetti ospite senza registrazione globale dei componenti.
 - Il CSS dei componenti viene iniettato dal JS (`vite-plugin-css-injected-by-js`):
   il progetto ospite non deve importare nessun foglio di stile.
+- Klaro (JS + CSS, ~300 kB) sta in un chunk a parte (`klaroLoader-*.js`) caricato con un
+  import dinamico da `createKlaroPlugin`: parte a pagina caricata (`load` + 500 ms) e il banner
+  compare subito dopo. `window.klaroConfig` e' disponibile subito, `window.klaro` appena il chunk
+  e' arrivato. Il file va tenuto in `dist/` insieme agli altri.
 - Non importare asset pesanti (font, immagini) in `src`: in library mode Vite li
   inlina in base64 dentro il bundle.

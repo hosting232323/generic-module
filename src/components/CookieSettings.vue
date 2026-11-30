@@ -4,7 +4,7 @@
       :variant="variant"
       :size="size"
       :color="color"
-      :prepend-icon="showIcon ? 'mdi-cookie' : undefined"
+      :prepend-icon="showIcon ? icons.cookie : undefined"
       @click="openCookieSettings"
     >
       {{ buttonText }}
@@ -13,6 +13,8 @@
 </template>
 
 <script setup>
+import icons from '@/utils/icons';
+
 defineProps({
   buttonText: {
     type: String,
