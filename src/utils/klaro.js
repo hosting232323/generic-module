@@ -12,6 +12,24 @@ function hasStoredAnalyticsConsent() {
   }
 }
 
+// Il dialog del banner punta con aria-labelledby a un id che Klaro non renderizza: senza nome
+// accessibile Lighthouse lo segnala (aria-dialog-name). Gli do un nome appena compare nel DOM
+// (a chi ha gia' scelto il banner non compare mai: l'osservatore si ferma dopo qualche secondo).
+function nameNoticeDialog(title) {
+  const name = () => {
+    const dialog = document.getElementById('klaro-cookie-notice');
+    if (!dialog) return false;
+    dialog.removeAttribute('aria-labelledby');
+    dialog.setAttribute('aria-label', title);
+    return true;
+  };
+
+  if (name()) return;
+  const observer = new MutationObserver(() => name() && observer.disconnect());
+  observer.observe(document.body, { childList: true, subtree: true });
+  setTimeout(() => observer.disconnect(), 10000);
+}
+
 // Delega interamente il caricamento/consenso all'istanza analytics: e' l'unica fonte che conosce lo
 // stato reale del tracking id e dello script gtag. Reimplementarlo qui in parallelo e' la causa della
 // race che poteva lasciare il tracciamento rotto per tutta la sessione (due init concorrenti in corsa
@@ -155,6 +173,7 @@ export function createKlaroPlugin(instance, overrides = {}) {
     return new Promise((resolve) => {
       const start = () => import('./klaroLoader.js').then(({ default: klaro }) => {
         klaro.setup(klaroConfig);
+        nameNoticeDialog(klaroConfig.translations[klaroConfig.lang].consentModal.title);
         window.klaro = klaro;
         resolve(klaro);
       });

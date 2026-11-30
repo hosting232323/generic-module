@@ -1,6 +1,6 @@
 (function(){"use strict";try{if(typeof document<"u"){var a=document.createElement("style");a.appendChild(document.createTextNode('@import"https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap";.button-container[data-v-505b4527]{width:100%;max-width:300px}.google-btn[data-v-505b4527]{background-color:#fff!important;border:1px solid #ddd!important}.google-icon-wrapper[data-v-505b4527]{margin-right:8px;display:flex;align-items:center}.google-icon[data-v-505b4527]{width:18px;height:18px}.google-btn-text[data-v-505b4527]{color:#757575}.google-btn[data-v-505b4527]:hover{box-shadow:0 0 3px 3px #4285f44d!important}.google-btn[data-v-505b4527]:active{background-color:#eee!important}.fab-nav[data-v-7a029afd]{height:125px;display:flex;flex-shrink:0;justify-content:space-around;align-items:center;background-color:#fff;border-radius:30px;box-shadow:0 15px 60px #0003;z-index:10000;position:relative}.fab-nav i[data-v-7a029afd]{color:var(--theme-color);font-size:30px;cursor:pointer;width:30px;transition:color .3s ease}.fab-nav i[data-v-7a029afd]:hover{color:var(--theme-color-hover)}.avatar[data-v-7a029afd]{display:flex;justify-content:center;flex-direction:column;align-items:center}.avatar img[data-v-7a029afd]{width:50px}.avatar p[data-v-7a029afd]{color:#000;font-size:16px;margin:5px 0}.close[data-v-7a029afd]{width:32px;height:32px;position:relative;cursor:pointer;transition:background-color .3s ease}.close .line[data-v-7a029afd]{width:35px;height:5px;background-color:var(--theme-color);position:absolute;top:45%;transform:translateY(-50%);transition:background-color .3s ease}.close:hover .line[data-v-7a029afd]{background-color:var(--theme-color-hover)}.line[data-v-7a029afd]:nth-child(1){transform:rotate(45deg)}.line[data-v-7a029afd]:nth-child(2){transform:rotate(-45deg)}@media(min-width:768px)and (max-width:1440px){.fab-nav[data-v-7a029afd]{height:100px}.avatar p[data-v-7a029afd]{font-size:14px}}@media screen and (max-width:768px){.fab-nav[data-v-7a029afd]{height:75px;border-radius:0;width:100vw}.avatar p[data-v-7a029afd]{margin-top:0;margin-bottom:10px}}.fab-send[data-v-6dc6f1ae]{height:75px;display:flex;justify-content:center;align-items:center;background-color:#fff;box-shadow:0 -15px 60px #0000001a;z-index:999}.fab-send input[data-v-6dc6f1ae]{border-radius:30px 0 0;height:70px;width:80%;border:none;padding-left:40px;font-size:17px;color:#969ba6;outline:none;background-color:#fff}.fab-send input[data-v-6dc6f1ae]:focus{color:#000}.fab-send input[data-v-6dc6f1ae]:not(:placeholder-shown){color:#000}.fab-send button[data-v-6dc6f1ae]{display:flex;justify-content:center;align-items:center;height:70px;width:20%;font-size:20px;background-color:#fff;color:var(--theme-color);border:none;border-radius:0 30px 0 0;cursor:pointer;transition:color .3s ease}.fab-send button[data-v-6dc6f1ae]:hover{color:var(--theme-color-hover)}@media(min-width:768px)and (max-width:1440px){.fab-send[data-v-6dc6f1ae]{height:60px}.fab-send input[data-v-6dc6f1ae]{height:60px;font-size:15px}.fab-send button[data-v-6dc6f1ae]{height:60px;font-size:18px}}.fab-footer[data-v-859dcbee]{display:flex;justify-content:center;align-items:center;height:50px;border-top:1px solid;border-top-color:var(--border-color);background-color:#f9f9f9;border-radius:0 0 30px 30px;color:#000;flex-shrink:0;font-size:14px}.link-decoration[data-v-859dcbee]{color:var(--theme-color);text-decoration:none}.link-decoration[data-v-859dcbee]:hover{text-decoration:underline}@media screen and (max-width:768px){.fab-footer[data-v-859dcbee]{height:40px;font-size:12px;border-radius:0;padding:0 10px}}@media(min-width:768px)and (max-width:1440px){.fab-footer[data-v-859dcbee]{height:35px;font-size:13px}}.fab-content[data-v-3fb3dfcd]{position:relative;flex-grow:1;overflow-y:auto;padding:0 25px 10px;display:flex;flex-direction:column}.fab-content .bot[data-v-3fb3dfcd]{align-self:flex-start}.fab-content .user[data-v-3fb3dfcd]{align-self:flex-end;border-radius:25px 0 25px 25px!important}.fab-content .msg[data-v-3fb3dfcd]{background-color:#fff;padding:15px 20px;color:#000;border-radius:25px;margin:5px 0;line-height:20px;display:inline-block}.fab-content .msg p[data-v-3fb3dfcd]{width:auto}.first[data-v-3fb3dfcd]{border-radius:0 25px 25px!important}.fab-message[data-v-3fb3dfcd]{display:flex;flex-direction:column}.fab-message .msg.bot[data-v-3fb3dfcd] ol,.fab-message .msg.bot[data-v-3fb3dfcd] ul{padding-left:30px}.fab-message .msg.bot[data-v-3fb3dfcd] img{height:500px}.fab-content .sender[data-v-3fb3dfcd]{display:flex;align-items:center;color:#000;margin-top:15px}.fab-content .bot_s img[data-v-3fb3dfcd]{height:20px;margin-right:8px}.user_s[data-v-3fb3dfcd]{align-self:flex-end}#faq[data-v-3fb3dfcd]{display:flex;flex-wrap:wrap;-webkit-user-select:none;user-select:none;margin-top:10px}.faq-card[data-v-3fb3dfcd]{padding:8px 15px;margin:5px 10px 5px 0;border:2px solid var(--theme-color);font-size:15px;font-weight:600;border-radius:10px;background-color:#fff;color:var(--theme-color);text-align:center;cursor:pointer;transition:background-color .3s ease,color .3s ease}.faq-card[data-v-3fb3dfcd]:hover{background-color:var(--theme-color);color:#fff}.loading-dots[data-v-3fb3dfcd]{display:inline-flex;align-items:center;gap:6px;height:20px}.loading-dots span[data-v-3fb3dfcd]{width:10px;height:10px;background-color:var(--theme-color);border-radius:50%;display:inline-block;animation:bounce-3fb3dfcd 1.4s infinite ease-in-out both}.loading-dots span[data-v-3fb3dfcd]:nth-child(1){animation-delay:-.32s}.loading-dots span[data-v-3fb3dfcd]:nth-child(2){animation-delay:-.16s}.loading-dots span[data-v-3fb3dfcd]:nth-child(3){animation-delay:0s}.arrow-dynamic[data-v-3fb3dfcd]{position:fixed;bottom:120px;left:50%;transform:translate(-50%);z-index:9999;background-color:#fff;color:#000;width:30px;height:30px;border-radius:100%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 4px #0003;font-size:12px;cursor:pointer}.export-chat[data-v-3fb3dfcd]{display:flex;justify-content:center;align-items:center;flex-direction:column;flex-grow:1;border-radius:20px;padding:20px;margin-bottom:25%}.export-chat h3[data-v-3fb3dfcd]{font-size:24px;margin-bottom:20px;color:#333}.content-button[data-v-3fb3dfcd]{display:flex;justify-content:center;align-items:center}.content-button button[data-v-3fb3dfcd]{height:45px;width:80px;margin:0 10px;font-size:18px;border:none;border-radius:10px;cursor:pointer;transition:all .3s ease;color:#fff;box-shadow:0 0 5px #0000004d}.content-button button[data-v-3fb3dfcd]:nth-child(2){background-color:#ff5733}.content-button button[data-v-3fb3dfcd]:nth-child(1){background-color:#4caf50}.content-button button[data-v-3fb3dfcd]:hover{box-shadow:0 0 10px #0006;transform:scale(1.05)}.checkmark[data-v-3fb3dfcd]{width:100px;height:100px;border-radius:50%;display:block;stroke-width:2;stroke:#4bb71b;stroke-miterlimit:10;box-shadow:inset 0 0 #4bb71b;animation:fill-3fb3dfcd .4s ease-in-out .4s forwards,scale-3fb3dfcd .3s ease-in-out .9s both;position:relative;top:5px;right:5px;margin:0 auto}.checkmark__circle[data-v-3fb3dfcd]{stroke-dasharray:166;stroke-dashoffset:166;stroke-width:2;stroke-miterlimit:10;stroke:#4bb71b;fill:#eaeef3;animation:stroke-3fb3dfcd .6s ease-in-out}.checkmark__check[data-v-3fb3dfcd]{stroke-dasharray:48;stroke-dashoffset:48;animation:stroke-3fb3dfcd .3s ease-in-out .4s forwards}@keyframes stroke-3fb3dfcd{to{stroke-dashoffset:0}}@keyframes scale-3fb3dfcd{0%{transform:none}to{transform:scale(1)}}@keyframes fill-3fb3dfcd{0%{fill:none}to{fill:#eaeef3}}@keyframes bounce-3fb3dfcd{0%,80%,to{transform:scale(.6);opacity:.5}40%{transform:scale(1);opacity:1}}@media(min-width:768px)and (max-width:1440px){.fab-content .sender[data-v-3fb3dfcd]{font-size:13px}.fab-content .msg[data-v-3fb3dfcd]{padding:12px 16px;font-size:14px}}.fab[data-v-b302e0c0]{position:fixed;height:4rem;bottom:0;right:0;margin:30px;width:4rem;background:var(--theme-color);box-shadow:0 5px 20px var(--fab-shadow);border:1px solid var(--fab-border);border-radius:50% 50% 6px;cursor:pointer;z-index:99;transform:scale(1);transform-origin:bottom right;transition:all .3s ease}.fab[data-v-b302e0c0]:before{content:"";position:absolute;width:100%;height:100%;left:0;top:0;border-radius:50%;background-color:#ffffff1a}.fab[data-v-b302e0c0]:hover{background:var(--fab-hover);box-shadow:0 5px 20px 5px var(--fab-shadow)}.fab-dots[data-v-b302e0c0]{position:absolute;height:8px;width:8px;background-color:var(--dot-color);border-radius:50%;top:50%;transform:translate(0) translateY(-50%) rotate(0);opacity:1;animation:blink-b302e0c0 3s ease infinite;transition:all .3s ease}@keyframes blink-b302e0c0{50%{opacity:.25}}.fab-dots-1[data-v-b302e0c0]{left:15px;animation-delay:0s}.fab-dots-2[data-v-b302e0c0]{left:50%;transform:translate(-50%) translateY(-50%);animation-delay:.4s}.fab-dots-3[data-v-b302e0c0]{right:15px;animation-delay:.8s}.fab .fab-dots-2[data-v-b302e0c0]{transform:translate(-50%) translateY(-50%) rotate(0)}.fab-wheel[data-v-b302e0c0]{position:fixed;bottom:0;right:0;margin:45px;height:calc(100vh - 150px);width:500px;display:flex;flex-direction:column;border-radius:30px;color:#fff;background-color:#eaeef3;z-index:9999;transform:scale(0);transform-origin:bottom right;transition:all .3s ease;box-shadow:0 0 10px #0000004d;font-family:Roboto,sans-serif}@media(min-width:768px)and (max-width:1440px){.fab-wheel[data-v-b302e0c0]{height:85vh;margin:20px}}@media screen and (max-width:768px){.fab[data-v-b302e0c0]{height:60px;width:60px;margin:15px}.fab-dots[data-v-b302e0c0]{height:6px;width:6px}.fab-wheel[data-v-b302e0c0]{margin:0;height:100%;width:100vw;border-radius:0}}.error-message[data-v-61163f8b]{color:#b00020;font-size:12px;padding:6px 16px;margin-bottom:-20px;display:block;white-space:normal;word-wrap:break-word}.cookie-settings[data-v-eb0943fa]{display:inline-block}')),document.head.appendChild(a)}}catch(t){console.error("vite-plugin-css-injected-by-js",t)}})();
 import { v as j, d as ne, l as vt, g as St, r as At, a as Ct } from "./utils-entry-FQPP5AAT.js";
-import { c as er, f as tr } from "./utils-entry-FQPP5AAT.js";
+import { c as tr, f as nr } from "./utils-entry-FQPP5AAT.js";
 import { ref as S, openBlock as b, createBlock as V, withCtx as y, createVNode as g, createTextVNode as Q, toDisplayString as N, withModifiers as ye, unref as k, createCommentVNode as M, computed as te, createElementVNode as v, nextTick as nt, createElementBlock as R, withDirectives as _e, withKeys as Tt, isRef as $t, vModelText as Rt, watch as Ve, onMounted as st, Fragment as ue, renderList as Ie, normalizeClass as Me, vShow as Qe, onBeforeUnmount as Lt } from "vue";
 import { useRoute as _t, useRouter as It } from "vue-router";
 import { VAlert as we } from "vuetify/components/VAlert";
@@ -12,7 +12,7 @@ import { VImg as Te } from "vuetify/components/VImg";
 import { VTextField as J } from "vuetify/components/VTextField";
 import { defineStore as Pt, storeToRefs as Be } from "pinia";
 import { VIcon as pe } from "vuetify/components/VIcon";
-const Zs = {
+const Gs = {
   __name: "UserPassword",
   props: {
     logo: {
@@ -150,7 +150,7 @@ const Zs = {
     }));
   }
 };
-var zt = "M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,15.79 20,18V20H4V18C4,15.79 7.58,14 12,14Z", Et = "M11,4H13V16L18.5,10.5L19.92,11.92L12,19.84L4.08,11.92L5.5,10.5L11,16V4Z", Vt = "M15,9H5V5H15M12,19A3,3 0 0,1 9,16A3,3 0 0,1 12,13A3,3 0 0,1 15,16A3,3 0 0,1 12,19M17,3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V7L17,3Z", Bt = "M12,3A9,9 0 0,0 3,12A9,9 0 0,0 12,21A9,9 0 0,0 21,12C21,11.5 20.96,11 20.87,10.5C20.6,10 20,10 20,10H18V9C18,8 17,8 17,8H15V7C15,6 14,6 14,6H13V4C13,3 12,3 12,3M9.5,6A1.5,1.5 0 0,1 11,7.5A1.5,1.5 0 0,1 9.5,9A1.5,1.5 0 0,1 8,7.5A1.5,1.5 0 0,1 9.5,6M6.5,10A1.5,1.5 0 0,1 8,11.5A1.5,1.5 0 0,1 6.5,13A1.5,1.5 0 0,1 5,11.5A1.5,1.5 0 0,1 6.5,10M11.5,11A1.5,1.5 0 0,1 13,12.5A1.5,1.5 0 0,1 11.5,14A1.5,1.5 0 0,1 10,12.5A1.5,1.5 0 0,1 11.5,11M16.5,13A1.5,1.5 0 0,1 18,14.5A1.5,1.5 0 0,1 16.5,16H16.5A1.5,1.5 0 0,1 15,14.5H15A1.5,1.5 0 0,1 16.5,13M11,16A1.5,1.5 0 0,1 12.5,17.5A1.5,1.5 0 0,1 11,19A1.5,1.5 0 0,1 9.5,17.5A1.5,1.5 0 0,1 11,16Z", Dt = "M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4Z", qt = "M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9M12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17M12,4.5C7,4.5 2.73,7.61 1,12C2.73,16.39 7,19.5 12,19.5C17,19.5 21.27,16.39 23,12C21.27,7.61 17,4.5 12,4.5Z", Nt = "M11.83,9L15,12.16C15,12.11 15,12.05 15,12A3,3 0 0,0 12,9C11.94,9 11.89,9 11.83,9M7.53,9.8L9.08,11.35C9.03,11.56 9,11.77 9,12A3,3 0 0,0 12,15C12.22,15 12.44,14.97 12.65,14.92L14.2,16.47C13.53,16.8 12.79,17 12,17A5,5 0 0,1 7,12C7,11.21 7.2,10.47 7.53,9.8M2,4.27L4.28,6.55L4.73,7C3.08,8.3 1.78,10 1,12C2.73,16.39 7,19.5 12,19.5C13.55,19.5 15.03,19.2 16.38,18.66L16.81,19.08L19.73,22L21,20.73L3.27,3M12,7A5,5 0 0,1 17,12C17,12.64 16.87,13.26 16.64,13.82L19.57,16.75C21.07,15.5 22.27,13.86 23,12C21.27,7.61 17,4.5 12,4.5C10.6,4.5 9.26,4.75 8,5.2L10.17,7.35C10.74,7.13 11.35,7 12,7Z", jt = "M12,17A2,2 0 0,0 14,15C14,13.89 13.1,13 12,13A2,2 0 0,0 10,15A2,2 0 0,0 12,17M18,8A2,2 0 0,1 20,10V20A2,2 0 0,1 18,22H6A2,2 0 0,1 4,20V10C4,8.89 4.9,8 6,8H7V6A5,5 0 0,1 12,1A5,5 0 0,1 17,6V8H18M12,3A3,3 0 0,0 9,6V8H15V6A3,3 0 0,0 12,3Z", Ht = "M19,13H5V11H19V13Z", Ot = "M19,13H13V19H11V13H5V11H11V5H13V11H19V13Z", Zt = "M13,3A9,9 0 0,0 4,12H1L4.89,15.89L4.96,16.03L9,12H6A7,7 0 0,1 13,5A7,7 0 0,1 20,12A7,7 0 0,1 13,19C11.07,19 9.32,18.21 8.06,16.94L6.64,18.36C8.27,20 10.5,21 13,21A9,9 0 0,0 22,12A9,9 0 0,0 13,3Z", Gt = "M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M8,7.71V11.05L15.14,12L8,12.95V16.29L18,12L8,7.71Z", Ut = "M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M9,9H15V15H9";
+var zt = "M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,15.79 20,18V20H4V18C4,15.79 7.58,14 12,14Z", Et = "M11,4H13V16L18.5,10.5L19.92,11.92L12,19.84L4.08,11.92L5.5,10.5L11,16V4Z", Vt = "M15,9H5V5H15M12,19A3,3 0 0,1 9,16A3,3 0 0,1 12,13A3,3 0 0,1 15,16A3,3 0 0,1 12,19M17,3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V7L17,3Z", Bt = "M12,3A9,9 0 0,0 3,12A9,9 0 0,0 12,21A9,9 0 0,0 21,12C21,11.5 20.96,11 20.87,10.5C20.6,10 20,10 20,10H18V9C18,8 17,8 17,8H15V7C15,6 14,6 14,6H13V4C13,3 12,3 12,3M9.5,6A1.5,1.5 0 0,1 11,7.5A1.5,1.5 0 0,1 9.5,9A1.5,1.5 0 0,1 8,7.5A1.5,1.5 0 0,1 9.5,6M6.5,10A1.5,1.5 0 0,1 8,11.5A1.5,1.5 0 0,1 6.5,13A1.5,1.5 0 0,1 5,11.5A1.5,1.5 0 0,1 6.5,10M11.5,11A1.5,1.5 0 0,1 13,12.5A1.5,1.5 0 0,1 11.5,14A1.5,1.5 0 0,1 10,12.5A1.5,1.5 0 0,1 11.5,11M16.5,13A1.5,1.5 0 0,1 18,14.5A1.5,1.5 0 0,1 16.5,16H16.5A1.5,1.5 0 0,1 15,14.5H15A1.5,1.5 0 0,1 16.5,13M11,16A1.5,1.5 0 0,1 12.5,17.5A1.5,1.5 0 0,1 11,19A1.5,1.5 0 0,1 9.5,17.5A1.5,1.5 0 0,1 11,16Z", Dt = "M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4Z", qt = "M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9M12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17M12,4.5C7,4.5 2.73,7.61 1,12C2.73,16.39 7,19.5 12,19.5C17,19.5 21.27,16.39 23,12C21.27,7.61 17,4.5 12,4.5Z", Nt = "M11.83,9L15,12.16C15,12.11 15,12.05 15,12A3,3 0 0,0 12,9C11.94,9 11.89,9 11.83,9M7.53,9.8L9.08,11.35C9.03,11.56 9,11.77 9,12A3,3 0 0,0 12,15C12.22,15 12.44,14.97 12.65,14.92L14.2,16.47C13.53,16.8 12.79,17 12,17A5,5 0 0,1 7,12C7,11.21 7.2,10.47 7.53,9.8M2,4.27L4.28,6.55L4.73,7C3.08,8.3 1.78,10 1,12C2.73,16.39 7,19.5 12,19.5C13.55,19.5 15.03,19.2 16.38,18.66L16.81,19.08L19.73,22L21,20.73L3.27,3M12,7A5,5 0 0,1 17,12C17,12.64 16.87,13.26 16.64,13.82L19.57,16.75C21.07,15.5 22.27,13.86 23,12C21.27,7.61 17,4.5 12,4.5C10.6,4.5 9.26,4.75 8,5.2L10.17,7.35C10.74,7.13 11.35,7 12,7Z", jt = "M12,17A2,2 0 0,0 14,15C14,13.89 13.1,13 12,13A2,2 0 0,0 10,15A2,2 0 0,0 12,17M18,8A2,2 0 0,1 20,10V20A2,2 0 0,1 18,22H6A2,2 0 0,1 4,20V10C4,8.89 4.9,8 6,8H7V6A5,5 0 0,1 12,1A5,5 0 0,1 17,6V8H18M12,3A3,3 0 0,0 9,6V8H15V6A3,3 0 0,0 12,3Z", Ot = "M19,13H5V11H19V13Z", Ht = "M19,13H13V19H11V13H5V11H11V5H13V11H19V13Z", Zt = "M13,3A9,9 0 0,0 4,12H1L4.89,15.89L4.96,16.03L9,12H6A7,7 0 0,1 13,5A7,7 0 0,1 20,12A7,7 0 0,1 13,19C11.07,19 9.32,18.21 8.06,16.94L6.64,18.36C8.27,20 10.5,21 13,21A9,9 0 0,0 22,12A9,9 0 0,0 13,3Z", Gt = "M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M8,7.71V11.05L15.14,12L8,12.95V16.29L18,12L8,7.71Z", Ut = "M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M9,9H15V15H9";
 const D = (t) => `svg:${t}`, q = {
   account: D(zt),
   arrowDown: D(Et),
@@ -160,8 +160,8 @@ const D = (t) => `svg:${t}`, q = {
   eye: D(qt),
   eyeOff: D(Nt),
   lock: D(jt),
-  minus: D(Ht),
-  plus: D(Ot),
+  minus: D(Ot),
+  plus: D(Ht),
   restore: D(Zt),
   sendCircle: D(Gt),
   stopCircle: D(Ut)
@@ -634,7 +634,7 @@ const D = (t) => `svg:${t}`, q = {
       _: 1
     }));
   }
-}, Gs = {
+}, Us = {
   __name: "AuthManager",
   props: {
     logo: {
@@ -878,8 +878,8 @@ var hn = (() => {
   } catch {
     return !1;
   }
-})(), B = { codeRemoveIndent: /^(?: {1,4}| {0,3}\t)/gm, outputLinkReplace: /\\([\[\]])/g, indentCodeCompensation: /^(\s+)(?:```)/, beginningSpace: /^\s+/, endingHash: /#$/, startingSpaceChar: /^ /, endingSpaceChar: / $/, nonSpaceChar: /[^ ]/, newLineCharGlobal: /\n/g, tabCharGlobal: /\t/g, multipleSpaceGlobal: /\s+/g, blankLine: /^[ \t]*$/, doubleBlankLine: /\n[ \t]*\n[ \t]*$/, blockquoteStart: /^ {0,3}>/, blockquoteSetextReplace: /\n {0,3}((?:=+|-+) *)(?=\n|$)/g, blockquoteSetextReplace2: /^ {0,3}>[ \t]?/gm, listReplaceNesting: /^ {1,4}(?=( {4})*[^ ])/g, listIsTask: /^\[[ xX]\] +\S/, listReplaceTask: /^\[[ xX]\] +/, listTaskCheckbox: /\[[ xX]\]/, anyLine: /\n.*\n/, hrefBrackets: /^<(.*)>$/, tableDelimiter: /[:|]/, tableAlignChars: /^\||\| *$/g, tableRowBlankLine: /\n[ \t]*$/, tableAlignRight: /^ *-+: *$/, tableAlignCenter: /^ *:-+: *$/, tableAlignLeft: /^ *:-+ *$/, startATag: /^<a /i, endATag: /^<\/a>/i, startPreScriptTag: /^<(pre|code|kbd|script)(\s|>)/i, endPreScriptTag: /^<\/(pre|code|kbd|script)(\s|>)/i, startAngleBracket: /^</, endAngleBracket: />$/, pedanticHrefTitle: /^([^'"]*[^\s])\s+(['"])(.*)\2/, unicodeAlphaNumeric: /[\p{L}\p{N}]/u, escapeTest: /[&<>"']/, escapeReplace: /[&<>"']/g, escapeTestNoEncode: /[<>"']|&(?!(#\d{1,7}|#[Xx][a-fA-F0-9]{1,6}|\w+);)/, escapeReplaceNoEncode: /[<>"']|&(?!(#\d{1,7}|#[Xx][a-fA-F0-9]{1,6}|\w+);)/g, caret: /(^|[^\[])\^/g, percentDecode: /%25/g, findPipe: /\|/g, splitPipe: / \|/, slashPipe: /\\\|/g, carriageReturn: /\r\n|\r/g, spaceLine: /^ +$/gm, notSpaceStart: /^\S*/, endingNewline: /\n$/, listItemRegex: (t) => new RegExp(`^( {0,3}${t})((?:[	 ][^\\n]*)?(?:\\n|$))`), nextBulletRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}(?:[*+-]|\\d{1,9}[.)])((?:[ 	][^\\n]*)?(?:\\n|$))`), hrRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}((?:- *){3,}|(?:_ *){3,}|(?:\\* *){3,})(?:\\n+|$)`), fencesBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}(?:\`\`\`|~~~)`), headingBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}#`), htmlBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}<(?:[a-z].*>|!--)`, "i"), blockquoteBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}>`) }, gn = /^(?:[ \t]*(?:\n|$))+/, fn = /^((?: {4}| {0,3}\t)[^\n]+(?:\n(?:[ \t]*(?:\n|$))*)?)+/, mn = /^ {0,3}(`{3,}(?=[^`\n]*(?:\n|$))|~{3,})([^\n]*)(?:\n|$)(?:|([\s\S]*?)(?:\n|$))(?: {0,3}\1[~`]* *(?=\n|$)|$)/, ge = /^ {0,3}((?:-[\t ]*){3,}|(?:_[ \t]*){3,}|(?:\*[ \t]*){3,})(?:\n+|$)/, kn = /^ {0,3}(#{1,6})(?=\s|$)(.*)(?:\n+|$)/, qe = / {0,3}(?:[*+-]|\d{1,9}[.)])/, lt = /^(?!bull |blockCode|fences|blockquote|heading|html|table)((?:.|\n(?!\s*?\n|bull |blockCode|fences|blockquote|heading|html|table))+?)\n {0,3}(=+|-+) *(?:\n+|$)/, at = w(lt).replace(/bull/g, qe).replace(/blockCode/g, /(?: {4}| {0,3}\t)/).replace(/fences/g, / {0,3}(?:`{3,}|~{3,})/).replace(/blockquote/g, / {0,3}>/).replace(/heading/g, / {0,3}#{1,6}/).replace(/html/g, / {0,3}<[^\n>]+>\n/).replace(/\|table/g, "").getRegex(), bn = w(lt).replace(/bull/g, qe).replace(/blockCode/g, /(?: {4}| {0,3}\t)/).replace(/fences/g, / {0,3}(?:`{3,}|~{3,})/).replace(/blockquote/g, / {0,3}>/).replace(/heading/g, / {0,3}#{1,6}/).replace(/html/g, / {0,3}<[^\n>]+>\n/).replace(/table/g, / {0,3}\|?(?:[:\- ]*\|)+[\:\- ]*\n/).getRegex(), Ne = /^([^\n]+(?:\n(?!hr|heading|lheading|blockquote|fences|list|html|table| +\n)[^\n]+)*)/, yn = /^[^\n]+/, je = /(?!\s*\])(?:\\[\s\S]|[^\[\]\\])+/, wn = w(/^ {0,3}\[(label)\]: *(?:\n[ \t]*)?([^<\s][^\s]*|<.*?>)(?:(?: +(?:\n[ \t]*)?| *\n[ \t]*)(title))? *(?:\n+|$)/).replace("label", je).replace("title", /(?:"(?:\\"?|[^"\\])*"|'[^'\n]*(?:\n[^'\n]+)*\n?'|\([^()]*\))/).getRegex(), xn = w(/^(bull)([ \t][^\n]+?)?(?:\n|$)/).replace(/bull/g, qe).getRegex(), Re = "address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|figcaption|figure|footer|form|frame|frameset|h[1-6]|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|meta|nav|noframes|ol|optgroup|option|p|param|search|section|summary|table|tbody|td|tfoot|th|thead|title|tr|track|ul", He = /<!--(?:-?>|[\s\S]*?(?:-->|$))/, vn = w("^ {0,3}(?:<(script|pre|style|textarea)[\\s>][\\s\\S]*?(?:</\\1>[^\\n]*\\n+|$)|comment[^\\n]*(\\n+|$)|<\\?[\\s\\S]*?(?:\\?>\\n*|$)|<![A-Z][\\s\\S]*?(?:>\\n*|$)|<!\\[CDATA\\[[\\s\\S]*?(?:\\]\\]>\\n*|$)|</?(tag)(?: +|\\n|/?>)[\\s\\S]*?(?:(?:\\n[ 	]*)+\\n|$)|<(?!script|pre|style|textarea)([a-z][\\w-]*)(?:attribute)*? */?>(?=[ \\t]*(?:\\n|$))[\\s\\S]*?(?:(?:\\n[ 	]*)+\\n|$)|</(?!script|pre|style|textarea)[a-z][\\w-]*\\s*>(?=[ \\t]*(?:\\n|$))[\\s\\S]*?(?:(?:\\n[ 	]*)+\\n|$))", "i").replace("comment", He).replace("tag", Re).replace("attribute", / +[a-zA-Z:_][\w.:-]*(?: *= *"[^"\n]*"| *= *'[^'\n]*'| *= *[^\s"'=<>`]+)?/).getRegex(), ot = w(Ne).replace("hr", ge).replace("heading", " {0,3}#{1,6}(?:\\s|$)").replace("|lheading", "").replace("|table", "").replace("blockquote", " {0,3}>").replace("fences", " {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list", " {0,3}(?:[*+-]|1[.)])[ \\t]").replace("html", "</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag", Re).getRegex(), Sn = w(/^( {0,3}> ?(paragraph|[^\n]*)(?:\n|$))+/).replace("paragraph", ot).getRegex(), Oe = { blockquote: Sn, code: fn, def: wn, fences: mn, heading: kn, hr: ge, html: vn, lheading: at, list: xn, newline: gn, paragraph: ot, table: K, text: yn }, Je = w("^ *([^\\n ].*)\\n {0,3}((?:\\| *)?:?-+:? *(?:\\| *:?-+:? *)*(?:\\| *)?)(?:\\n((?:(?! *\\n|hr|heading|blockquote|code|fences|list|html).*(?:\\n|$))*)\\n*|$)").replace("hr", ge).replace("heading", " {0,3}#{1,6}(?:\\s|$)").replace("blockquote", " {0,3}>").replace("code", "(?: {4}| {0,3}	)[^\\n]").replace("fences", " {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list", " {0,3}(?:[*+-]|1[.)])[ \\t]").replace("html", "</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag", Re).getRegex(), An = { ...Oe, lheading: bn, table: Je, paragraph: w(Ne).replace("hr", ge).replace("heading", " {0,3}#{1,6}(?:\\s|$)").replace("|lheading", "").replace("table", Je).replace("blockquote", " {0,3}>").replace("fences", " {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list", " {0,3}(?:[*+-]|1[.)])[ \\t]").replace("html", "</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag", Re).getRegex() }, Cn = { ...Oe, html: w(`^ *(?:comment *(?:\\n|\\s*$)|<(tag)[\\s\\S]+?</\\1> *(?:\\n{2,}|\\s*$)|<tag(?:"[^"]*"|'[^']*'|\\s[^'"/>\\s]*)*?/?> *(?:\\n{2,}|\\s*$))`).replace("comment", He).replace(/tag/g, "(?!(?:a|em|strong|small|s|cite|q|dfn|abbr|data|time|code|var|samp|kbd|sub|sup|i|b|u|mark|ruby|rt|rp|bdi|bdo|span|br|wbr|ins|del|img)\\b)\\w+(?!:|[^\\w\\s@]*@)\\b").getRegex(), def: /^ *\[([^\]]+)\]: *<?([^\s>]+)>?(?: +(["(][^\n]+[")]))? *(?:\n+|$)/, heading: /^(#{1,6})(.*)(?:\n+|$)/, fences: K, lheading: /^(.+?)\n {0,3}(=+|-+) *(?:\n+|$)/, paragraph: w(Ne).replace("hr", ge).replace("heading", ` *#{1,6} *[^
-]`).replace("lheading", at).replace("|table", "").replace("blockquote", " {0,3}>").replace("|fences", "").replace("|list", "").replace("|html", "").replace("|tag", "").getRegex() }, Tn = /^\\([!"#$%&'()*+,\-./:;<=>?@\[\]\\^_`{|}~])/, $n = /^(`+)([^`]|[^`][\s\S]*?[^`])\1(?!`)/, it = /^( {2,}|\\)\n(?!\s*$)/, Rn = /^(`+|[^`])(?:(?= {2,}\n)|[\s\S]*?(?:(?=[\\<!\[`*_]|\b_|$)|[^ ](?= {2,}\n)))/, se = /[\p{P}\p{S}]/u, Le = /[\s\p{P}\p{S}]/u, Ze = /[^\s\p{P}\p{S}]/u, Ln = w(/^((?![*_])punctSpace)/, "u").replace(/punctSpace/g, Le).getRegex(), ct = /(?!~)[\p{P}\p{S}]/u, _n = /(?!~)[\s\p{P}\p{S}]/u, In = /(?:[^\s\p{P}\p{S}]|~)/u, Mn = w(/link|precode-code|html/, "g").replace("link", /\[(?:[^\[\]`]|(?<a>`+)[^`]+\k<a>(?!`))*?\]\((?:\\[\s\S]|[^\\\(\)]|\((?:\\[\s\S]|[^\\\(\)])*\))*\)/).replace("precode-", hn ? "(?<!`)()" : "(^^|[^`])").replace("code", /(?<b>`+)[^`]+\k<b>(?!`)/).replace("html", /<(?! )[^<>]*?>/).getRegex(), ut = /^(?:\*+(?:((?!\*)punct)|([^\s*]))?)|^_+(?:((?!_)punct)|([^\s_]))?/, Pn = w(ut, "u").replace(/punct/g, se).getRegex(), zn = w(ut, "u").replace(/punct/g, ct).getRegex(), dt = "^[^_*]*?__[^_*]*?\\*[^_*]*?(?=__)|[^*]+(?=[^*])|(?!\\*)punct(\\*+)(?=[\\s]|$)|notPunctSpace(\\*+)(?!\\*)(?=punctSpace|$)|(?!\\*)punctSpace(\\*+)(?=notPunctSpace)|[\\s](\\*+)(?!\\*)(?=punct)|(?!\\*)punct(\\*+)(?!\\*)(?=punct)|notPunctSpace(\\*+)(?=notPunctSpace)", En = w(dt, "gu").replace(/notPunctSpace/g, Ze).replace(/punctSpace/g, Le).replace(/punct/g, se).getRegex(), Vn = w(dt, "gu").replace(/notPunctSpace/g, In).replace(/punctSpace/g, _n).replace(/punct/g, ct).getRegex(), Bn = w("^[^_*]*?\\*\\*[^_*]*?_[^_*]*?(?=\\*\\*)|[^_]+(?=[^_])|(?!_)punct(_+)(?=[\\s]|$)|notPunctSpace(_+)(?!_)(?=punctSpace|$)|(?!_)punctSpace(_+)(?=notPunctSpace)|[\\s](_+)(?!_)(?=punct)|(?!_)punct(_+)(?!_)(?=punct)", "gu").replace(/notPunctSpace/g, Ze).replace(/punctSpace/g, Le).replace(/punct/g, se).getRegex(), Dn = w(/^~~?(?:((?!~)punct)|[^\s~])/, "u").replace(/punct/g, se).getRegex(), qn = "^[^~]+(?=[^~])|(?!~)punct(~~?)(?=[\\s]|$)|notPunctSpace(~~?)(?!~)(?=punctSpace|$)|(?!~)punctSpace(~~?)(?=notPunctSpace)|[\\s](~~?)(?!~)(?=punct)|(?!~)punct(~~?)(?!~)(?=punct)|notPunctSpace(~~?)(?=notPunctSpace)", Nn = w(qn, "gu").replace(/notPunctSpace/g, Ze).replace(/punctSpace/g, Le).replace(/punct/g, se).getRegex(), jn = w(/\\(punct)/, "gu").replace(/punct/g, se).getRegex(), Hn = w(/^<(scheme:[^\s\x00-\x1f<>]*|email)>/).replace("scheme", /[a-zA-Z][a-zA-Z0-9+.-]{1,31}/).replace("email", /[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+(@)[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)+(?![-_])/).getRegex(), On = w(He).replace("(?:-->|$)", "-->").getRegex(), Zn = w("^comment|^</[a-zA-Z][\\w:-]*\\s*>|^<[a-zA-Z][\\w-]*(?:attribute)*?\\s*/?>|^<\\?[\\s\\S]*?\\?>|^<![a-zA-Z]+\\s[\\s\\S]*?>|^<!\\[CDATA\\[[\\s\\S]*?\\]\\]>").replace("comment", On).replace("attribute", /\s+[a-zA-Z:_][\w.:-]*(?:\s*=\s*"[^"]*"|\s*=\s*'[^']*'|\s*=\s*[^\s"'=<>`]+)?/).getRegex(), me = /(?:\[(?:\\[\s\S]|[^\[\]\\])*\]|\\[\s\S]|`+(?!`)[^`]*?`+(?!`)|``+(?=\])|[^\[\]\\`])*?/, Gn = w(/^!?\[(label)\]\(\s*(href)(?:(?:[ \t]+(?:\n[ \t]*)?|\n[ \t]*)(title))?\s*\)/).replace("label", me).replace("href", /<(?:\\.|[^\n<>\\])+>|[^ \t\n\x00-\x1f]*/).replace("title", /"(?:\\"?|[^"\\])*"|'(?:\\'?|[^'\\])*'|\((?:\\\)?|[^)\\])*\)/).getRegex(), pt = w(/^!?\[(label)\]\[(ref)\]/).replace("label", me).replace("ref", je).getRegex(), ht = w(/^!?\[(ref)\](?:\[\])?/).replace("ref", je).getRegex(), Un = w("reflink|nolink(?!\\()", "g").replace("reflink", pt).replace("nolink", ht).getRegex(), Ye = /[hH][tT][tT][pP][sS]?|[fF][tT][pP]/, Ge = { _backpedal: K, anyPunctuation: jn, autolink: Hn, blockSkip: Mn, br: it, code: $n, del: K, delLDelim: K, delRDelim: K, emStrongLDelim: Pn, emStrongRDelimAst: En, emStrongRDelimUnd: Bn, escape: Tn, link: Gn, nolink: ht, punctuation: Ln, reflink: pt, reflinkSearch: Un, tag: Zn, text: Rn, url: K }, Fn = { ...Ge, link: w(/^!?\[(label)\]\((.*?)\)/).replace("label", me).getRegex(), reflink: w(/^!?\[(label)\]\s*\[([^\]]*)\]/).replace("label", me).getRegex() }, Pe = { ...Ge, emStrongRDelimAst: Vn, emStrongLDelim: zn, delLDelim: Dn, delRDelim: Nn, url: w(/^((?:protocol):\/\/|www\.)(?:[a-zA-Z0-9\-]+\.?)+[^\s<]*|^email/).replace("protocol", Ye).replace("email", /[A-Za-z0-9._+-]+(@)[a-zA-Z0-9-_]+(?:\.[a-zA-Z0-9-_]*[a-zA-Z0-9])+(?![-_])/).getRegex(), _backpedal: /(?:[^?!.,:;*_'"~()&]+|\([^)]*\)|&(?![a-zA-Z0-9]+;$)|[?!.,:;*_'"~)]+(?!$))+/, del: /^(~~?)(?=[^\s~])((?:\\[\s\S]|[^\\])*?(?:\\[\s\S]|[^\s~\\]))\1(?=[^~]|$)/, text: w(/^([`~]+|[^`~])(?:(?= {2,}\n)|(?=[a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-]+@)|[\s\S]*?(?:(?=[\\<!\[`*~_]|\b_|protocol:\/\/|www\.|$)|[^ ](?= {2,}\n)|[^a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-](?=[a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-]+@)))/).replace("protocol", Ye).getRegex() }, Qn = { ...Pe, br: w(it).replace("{2,}", "*").getRegex(), text: w(Pe.text).replace("\\b_", "\\b_| {2,}\\n").replace(/\{2,\}/g, "*").getRegex() }, fe = { normal: Oe, gfm: An, pedantic: Cn }, ae = { normal: Ge, gfm: Pe, breaks: Qn, pedantic: Fn }, Wn = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }, Ke = (t) => Wn[t];
+})(), B = { codeRemoveIndent: /^(?: {1,4}| {0,3}\t)/gm, outputLinkReplace: /\\([\[\]])/g, indentCodeCompensation: /^(\s+)(?:```)/, beginningSpace: /^\s+/, endingHash: /#$/, startingSpaceChar: /^ /, endingSpaceChar: / $/, nonSpaceChar: /[^ ]/, newLineCharGlobal: /\n/g, tabCharGlobal: /\t/g, multipleSpaceGlobal: /\s+/g, blankLine: /^[ \t]*$/, doubleBlankLine: /\n[ \t]*\n[ \t]*$/, blockquoteStart: /^ {0,3}>/, blockquoteSetextReplace: /\n {0,3}((?:=+|-+) *)(?=\n|$)/g, blockquoteSetextReplace2: /^ {0,3}>[ \t]?/gm, listReplaceNesting: /^ {1,4}(?=( {4})*[^ ])/g, listIsTask: /^\[[ xX]\] +\S/, listReplaceTask: /^\[[ xX]\] +/, listTaskCheckbox: /\[[ xX]\]/, anyLine: /\n.*\n/, hrefBrackets: /^<(.*)>$/, tableDelimiter: /[:|]/, tableAlignChars: /^\||\| *$/g, tableRowBlankLine: /\n[ \t]*$/, tableAlignRight: /^ *-+: *$/, tableAlignCenter: /^ *:-+: *$/, tableAlignLeft: /^ *:-+ *$/, startATag: /^<a /i, endATag: /^<\/a>/i, startPreScriptTag: /^<(pre|code|kbd|script)(\s|>)/i, endPreScriptTag: /^<\/(pre|code|kbd|script)(\s|>)/i, startAngleBracket: /^</, endAngleBracket: />$/, pedanticHrefTitle: /^([^'"]*[^\s])\s+(['"])(.*)\2/, unicodeAlphaNumeric: /[\p{L}\p{N}]/u, escapeTest: /[&<>"']/, escapeReplace: /[&<>"']/g, escapeTestNoEncode: /[<>"']|&(?!(#\d{1,7}|#[Xx][a-fA-F0-9]{1,6}|\w+);)/, escapeReplaceNoEncode: /[<>"']|&(?!(#\d{1,7}|#[Xx][a-fA-F0-9]{1,6}|\w+);)/g, caret: /(^|[^\[])\^/g, percentDecode: /%25/g, findPipe: /\|/g, splitPipe: / \|/, slashPipe: /\\\|/g, carriageReturn: /\r\n|\r/g, spaceLine: /^ +$/gm, notSpaceStart: /^\S*/, endingNewline: /\n$/, listItemRegex: (t) => new RegExp(`^( {0,3}${t})((?:[	 ][^\\n]*)?(?:\\n|$))`), nextBulletRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}(?:[*+-]|\\d{1,9}[.)])((?:[ 	][^\\n]*)?(?:\\n|$))`), hrRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}((?:- *){3,}|(?:_ *){3,}|(?:\\* *){3,})(?:\\n+|$)`), fencesBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}(?:\`\`\`|~~~)`), headingBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}#`), htmlBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}<(?:[a-z].*>|!--)`, "i"), blockquoteBeginRegex: (t) => new RegExp(`^ {0,${Math.min(3, t - 1)}}>`) }, gn = /^(?:[ \t]*(?:\n|$))+/, fn = /^((?: {4}| {0,3}\t)[^\n]+(?:\n(?:[ \t]*(?:\n|$))*)?)+/, mn = /^ {0,3}(`{3,}(?=[^`\n]*(?:\n|$))|~{3,})([^\n]*)(?:\n|$)(?:|([\s\S]*?)(?:\n|$))(?: {0,3}\1[~`]* *(?=\n|$)|$)/, ge = /^ {0,3}((?:-[\t ]*){3,}|(?:_[ \t]*){3,}|(?:\*[ \t]*){3,})(?:\n+|$)/, kn = /^ {0,3}(#{1,6})(?=\s|$)(.*)(?:\n+|$)/, qe = / {0,3}(?:[*+-]|\d{1,9}[.)])/, lt = /^(?!bull |blockCode|fences|blockquote|heading|html|table)((?:.|\n(?!\s*?\n|bull |blockCode|fences|blockquote|heading|html|table))+?)\n {0,3}(=+|-+) *(?:\n+|$)/, at = w(lt).replace(/bull/g, qe).replace(/blockCode/g, /(?: {4}| {0,3}\t)/).replace(/fences/g, / {0,3}(?:`{3,}|~{3,})/).replace(/blockquote/g, / {0,3}>/).replace(/heading/g, / {0,3}#{1,6}/).replace(/html/g, / {0,3}<[^\n>]+>\n/).replace(/\|table/g, "").getRegex(), bn = w(lt).replace(/bull/g, qe).replace(/blockCode/g, /(?: {4}| {0,3}\t)/).replace(/fences/g, / {0,3}(?:`{3,}|~{3,})/).replace(/blockquote/g, / {0,3}>/).replace(/heading/g, / {0,3}#{1,6}/).replace(/html/g, / {0,3}<[^\n>]+>\n/).replace(/table/g, / {0,3}\|?(?:[:\- ]*\|)+[\:\- ]*\n/).getRegex(), Ne = /^([^\n]+(?:\n(?!hr|heading|lheading|blockquote|fences|list|html|table| +\n)[^\n]+)*)/, yn = /^[^\n]+/, je = /(?!\s*\])(?:\\[\s\S]|[^\[\]\\])+/, wn = w(/^ {0,3}\[(label)\]: *(?:\n[ \t]*)?([^<\s][^\s]*|<.*?>)(?:(?: +(?:\n[ \t]*)?| *\n[ \t]*)(title))? *(?:\n+|$)/).replace("label", je).replace("title", /(?:"(?:\\"?|[^"\\])*"|'[^'\n]*(?:\n[^'\n]+)*\n?'|\([^()]*\))/).getRegex(), xn = w(/^(bull)([ \t][^\n]+?)?(?:\n|$)/).replace(/bull/g, qe).getRegex(), Re = "address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|figcaption|figure|footer|form|frame|frameset|h[1-6]|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|meta|nav|noframes|ol|optgroup|option|p|param|search|section|summary|table|tbody|td|tfoot|th|thead|title|tr|track|ul", Oe = /<!--(?:-?>|[\s\S]*?(?:-->|$))/, vn = w("^ {0,3}(?:<(script|pre|style|textarea)[\\s>][\\s\\S]*?(?:</\\1>[^\\n]*\\n+|$)|comment[^\\n]*(\\n+|$)|<\\?[\\s\\S]*?(?:\\?>\\n*|$)|<![A-Z][\\s\\S]*?(?:>\\n*|$)|<!\\[CDATA\\[[\\s\\S]*?(?:\\]\\]>\\n*|$)|</?(tag)(?: +|\\n|/?>)[\\s\\S]*?(?:(?:\\n[ 	]*)+\\n|$)|<(?!script|pre|style|textarea)([a-z][\\w-]*)(?:attribute)*? */?>(?=[ \\t]*(?:\\n|$))[\\s\\S]*?(?:(?:\\n[ 	]*)+\\n|$)|</(?!script|pre|style|textarea)[a-z][\\w-]*\\s*>(?=[ \\t]*(?:\\n|$))[\\s\\S]*?(?:(?:\\n[ 	]*)+\\n|$))", "i").replace("comment", Oe).replace("tag", Re).replace("attribute", / +[a-zA-Z:_][\w.:-]*(?: *= *"[^"\n]*"| *= *'[^'\n]*'| *= *[^\s"'=<>`]+)?/).getRegex(), ot = w(Ne).replace("hr", ge).replace("heading", " {0,3}#{1,6}(?:\\s|$)").replace("|lheading", "").replace("|table", "").replace("blockquote", " {0,3}>").replace("fences", " {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list", " {0,3}(?:[*+-]|1[.)])[ \\t]").replace("html", "</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag", Re).getRegex(), Sn = w(/^( {0,3}> ?(paragraph|[^\n]*)(?:\n|$))+/).replace("paragraph", ot).getRegex(), He = { blockquote: Sn, code: fn, def: wn, fences: mn, heading: kn, hr: ge, html: vn, lheading: at, list: xn, newline: gn, paragraph: ot, table: K, text: yn }, Je = w("^ *([^\\n ].*)\\n {0,3}((?:\\| *)?:?-+:? *(?:\\| *:?-+:? *)*(?:\\| *)?)(?:\\n((?:(?! *\\n|hr|heading|blockquote|code|fences|list|html).*(?:\\n|$))*)\\n*|$)").replace("hr", ge).replace("heading", " {0,3}#{1,6}(?:\\s|$)").replace("blockquote", " {0,3}>").replace("code", "(?: {4}| {0,3}	)[^\\n]").replace("fences", " {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list", " {0,3}(?:[*+-]|1[.)])[ \\t]").replace("html", "</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag", Re).getRegex(), An = { ...He, lheading: bn, table: Je, paragraph: w(Ne).replace("hr", ge).replace("heading", " {0,3}#{1,6}(?:\\s|$)").replace("|lheading", "").replace("table", Je).replace("blockquote", " {0,3}>").replace("fences", " {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list", " {0,3}(?:[*+-]|1[.)])[ \\t]").replace("html", "</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag", Re).getRegex() }, Cn = { ...He, html: w(`^ *(?:comment *(?:\\n|\\s*$)|<(tag)[\\s\\S]+?</\\1> *(?:\\n{2,}|\\s*$)|<tag(?:"[^"]*"|'[^']*'|\\s[^'"/>\\s]*)*?/?> *(?:\\n{2,}|\\s*$))`).replace("comment", Oe).replace(/tag/g, "(?!(?:a|em|strong|small|s|cite|q|dfn|abbr|data|time|code|var|samp|kbd|sub|sup|i|b|u|mark|ruby|rt|rp|bdi|bdo|span|br|wbr|ins|del|img)\\b)\\w+(?!:|[^\\w\\s@]*@)\\b").getRegex(), def: /^ *\[([^\]]+)\]: *<?([^\s>]+)>?(?: +(["(][^\n]+[")]))? *(?:\n+|$)/, heading: /^(#{1,6})(.*)(?:\n+|$)/, fences: K, lheading: /^(.+?)\n {0,3}(=+|-+) *(?:\n+|$)/, paragraph: w(Ne).replace("hr", ge).replace("heading", ` *#{1,6} *[^
+]`).replace("lheading", at).replace("|table", "").replace("blockquote", " {0,3}>").replace("|fences", "").replace("|list", "").replace("|html", "").replace("|tag", "").getRegex() }, Tn = /^\\([!"#$%&'()*+,\-./:;<=>?@\[\]\\^_`{|}~])/, $n = /^(`+)([^`]|[^`][\s\S]*?[^`])\1(?!`)/, it = /^( {2,}|\\)\n(?!\s*$)/, Rn = /^(`+|[^`])(?:(?= {2,}\n)|[\s\S]*?(?:(?=[\\<!\[`*_]|\b_|$)|[^ ](?= {2,}\n)))/, se = /[\p{P}\p{S}]/u, Le = /[\s\p{P}\p{S}]/u, Ze = /[^\s\p{P}\p{S}]/u, Ln = w(/^((?![*_])punctSpace)/, "u").replace(/punctSpace/g, Le).getRegex(), ct = /(?!~)[\p{P}\p{S}]/u, _n = /(?!~)[\s\p{P}\p{S}]/u, In = /(?:[^\s\p{P}\p{S}]|~)/u, Mn = w(/link|precode-code|html/, "g").replace("link", /\[(?:[^\[\]`]|(?<a>`+)[^`]+\k<a>(?!`))*?\]\((?:\\[\s\S]|[^\\\(\)]|\((?:\\[\s\S]|[^\\\(\)])*\))*\)/).replace("precode-", hn ? "(?<!`)()" : "(^^|[^`])").replace("code", /(?<b>`+)[^`]+\k<b>(?!`)/).replace("html", /<(?! )[^<>]*?>/).getRegex(), ut = /^(?:\*+(?:((?!\*)punct)|([^\s*]))?)|^_+(?:((?!_)punct)|([^\s_]))?/, Pn = w(ut, "u").replace(/punct/g, se).getRegex(), zn = w(ut, "u").replace(/punct/g, ct).getRegex(), dt = "^[^_*]*?__[^_*]*?\\*[^_*]*?(?=__)|[^*]+(?=[^*])|(?!\\*)punct(\\*+)(?=[\\s]|$)|notPunctSpace(\\*+)(?!\\*)(?=punctSpace|$)|(?!\\*)punctSpace(\\*+)(?=notPunctSpace)|[\\s](\\*+)(?!\\*)(?=punct)|(?!\\*)punct(\\*+)(?!\\*)(?=punct)|notPunctSpace(\\*+)(?=notPunctSpace)", En = w(dt, "gu").replace(/notPunctSpace/g, Ze).replace(/punctSpace/g, Le).replace(/punct/g, se).getRegex(), Vn = w(dt, "gu").replace(/notPunctSpace/g, In).replace(/punctSpace/g, _n).replace(/punct/g, ct).getRegex(), Bn = w("^[^_*]*?\\*\\*[^_*]*?_[^_*]*?(?=\\*\\*)|[^_]+(?=[^_])|(?!_)punct(_+)(?=[\\s]|$)|notPunctSpace(_+)(?!_)(?=punctSpace|$)|(?!_)punctSpace(_+)(?=notPunctSpace)|[\\s](_+)(?!_)(?=punct)|(?!_)punct(_+)(?!_)(?=punct)", "gu").replace(/notPunctSpace/g, Ze).replace(/punctSpace/g, Le).replace(/punct/g, se).getRegex(), Dn = w(/^~~?(?:((?!~)punct)|[^\s~])/, "u").replace(/punct/g, se).getRegex(), qn = "^[^~]+(?=[^~])|(?!~)punct(~~?)(?=[\\s]|$)|notPunctSpace(~~?)(?!~)(?=punctSpace|$)|(?!~)punctSpace(~~?)(?=notPunctSpace)|[\\s](~~?)(?!~)(?=punct)|(?!~)punct(~~?)(?!~)(?=punct)|notPunctSpace(~~?)(?=notPunctSpace)", Nn = w(qn, "gu").replace(/notPunctSpace/g, Ze).replace(/punctSpace/g, Le).replace(/punct/g, se).getRegex(), jn = w(/\\(punct)/, "gu").replace(/punct/g, se).getRegex(), On = w(/^<(scheme:[^\s\x00-\x1f<>]*|email)>/).replace("scheme", /[a-zA-Z][a-zA-Z0-9+.-]{1,31}/).replace("email", /[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+(@)[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)+(?![-_])/).getRegex(), Hn = w(Oe).replace("(?:-->|$)", "-->").getRegex(), Zn = w("^comment|^</[a-zA-Z][\\w:-]*\\s*>|^<[a-zA-Z][\\w-]*(?:attribute)*?\\s*/?>|^<\\?[\\s\\S]*?\\?>|^<![a-zA-Z]+\\s[\\s\\S]*?>|^<!\\[CDATA\\[[\\s\\S]*?\\]\\]>").replace("comment", Hn).replace("attribute", /\s+[a-zA-Z:_][\w.:-]*(?:\s*=\s*"[^"]*"|\s*=\s*'[^']*'|\s*=\s*[^\s"'=<>`]+)?/).getRegex(), me = /(?:\[(?:\\[\s\S]|[^\[\]\\])*\]|\\[\s\S]|`+(?!`)[^`]*?`+(?!`)|``+(?=\])|[^\[\]\\`])*?/, Gn = w(/^!?\[(label)\]\(\s*(href)(?:(?:[ \t]+(?:\n[ \t]*)?|\n[ \t]*)(title))?\s*\)/).replace("label", me).replace("href", /<(?:\\.|[^\n<>\\])+>|[^ \t\n\x00-\x1f]*/).replace("title", /"(?:\\"?|[^"\\])*"|'(?:\\'?|[^'\\])*'|\((?:\\\)?|[^)\\])*\)/).getRegex(), pt = w(/^!?\[(label)\]\[(ref)\]/).replace("label", me).replace("ref", je).getRegex(), ht = w(/^!?\[(ref)\](?:\[\])?/).replace("ref", je).getRegex(), Un = w("reflink|nolink(?!\\()", "g").replace("reflink", pt).replace("nolink", ht).getRegex(), Ye = /[hH][tT][tT][pP][sS]?|[fF][tT][pP]/, Ge = { _backpedal: K, anyPunctuation: jn, autolink: On, blockSkip: Mn, br: it, code: $n, del: K, delLDelim: K, delRDelim: K, emStrongLDelim: Pn, emStrongRDelimAst: En, emStrongRDelimUnd: Bn, escape: Tn, link: Gn, nolink: ht, punctuation: Ln, reflink: pt, reflinkSearch: Un, tag: Zn, text: Rn, url: K }, Fn = { ...Ge, link: w(/^!?\[(label)\]\((.*?)\)/).replace("label", me).getRegex(), reflink: w(/^!?\[(label)\]\s*\[([^\]]*)\]/).replace("label", me).getRegex() }, Pe = { ...Ge, emStrongRDelimAst: Vn, emStrongLDelim: zn, delLDelim: Dn, delRDelim: Nn, url: w(/^((?:protocol):\/\/|www\.)(?:[a-zA-Z0-9\-]+\.?)+[^\s<]*|^email/).replace("protocol", Ye).replace("email", /[A-Za-z0-9._+-]+(@)[a-zA-Z0-9-_]+(?:\.[a-zA-Z0-9-_]*[a-zA-Z0-9])+(?![-_])/).getRegex(), _backpedal: /(?:[^?!.,:;*_'"~()&]+|\([^)]*\)|&(?![a-zA-Z0-9]+;$)|[?!.,:;*_'"~)]+(?!$))+/, del: /^(~~?)(?=[^\s~])((?:\\[\s\S]|[^\\])*?(?:\\[\s\S]|[^\s~\\]))\1(?=[^~]|$)/, text: w(/^([`~]+|[^`~])(?:(?= {2,}\n)|(?=[a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-]+@)|[\s\S]*?(?:(?=[\\<!\[`*~_]|\b_|protocol:\/\/|www\.|$)|[^ ](?= {2,}\n)|[^a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-](?=[a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-]+@)))/).replace("protocol", Ye).getRegex() }, Qn = { ...Pe, br: w(it).replace("{2,}", "*").getRegex(), text: w(Pe.text).replace("\\b_", "\\b_| {2,}\\n").replace(/\{2,\}/g, "*").getRegex() }, fe = { normal: He, gfm: An, pedantic: Cn }, ae = { normal: Ge, gfm: Pe, breaks: Qn, pedantic: Fn }, Wn = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }, Ke = (t) => Wn[t];
 function F(t, e) {
   if (e) {
     if (B.escapeTest.test(t)) return t.replace(B.escapeReplace, Ke);
@@ -1048,17 +1048,17 @@ ${c}` : c;
           let C = this.rules.other.nextBulletRegex(f), W = this.rules.other.hrRegex(f), L = this.rules.other.fencesBeginRegex(f), P = this.rules.other.headingBeginRegex(f), I = this.rules.other.htmlBeginRegex(f), m = this.rules.other.blockquoteBeginRegex(f);
           for (; t; ) {
             let T = t.split(`
-`, 1)[0], H;
-            if (p = T, this.options.pedantic ? (p = p.replace(this.rules.other.listReplaceNesting, "  "), H = p) : H = p.replace(this.rules.other.tabCharGlobal, "    "), L.test(p) || P.test(p) || I.test(p) || m.test(p) || C.test(p) || W.test(p)) break;
-            if (H.search(this.rules.other.nonSpaceChar) >= f || !p.trim()) c += `
-` + H.slice(f);
+`, 1)[0], O;
+            if (p = T, this.options.pedantic ? (p = p.replace(this.rules.other.listReplaceNesting, "  "), O = p) : O = p.replace(this.rules.other.tabCharGlobal, "    "), L.test(p) || P.test(p) || I.test(p) || m.test(p) || C.test(p) || W.test(p)) break;
+            if (O.search(this.rules.other.nonSpaceChar) >= f || !p.trim()) c += `
+` + O.slice(f);
             else {
               if (x || d.replace(this.rules.other.tabCharGlobal, "    ").search(this.rules.other.nonSpaceChar) >= 4 || L.test(d) || P.test(d) || W.test(d)) break;
               c += `
 ` + p;
             }
             x = !p.trim(), u += T + `
-`, t = t.substring(T.length + 1), d = H.slice(f);
+`, t = t.substring(T.length + 1), d = O.slice(f);
           }
         }
         s.loose || (l ? s.loose = !0 : this.rules.other.doubleBlankLine.test(u) && (l = !0)), s.items.push({ type: "list_item", raw: u, task: !!this.options.gfm && this.rules.other.listIsTask.test(c), loose: !1, text: c, tokens: [] }), s.raw += u;
@@ -1261,7 +1261,7 @@ ${c}` : c;
       return { type: "text", raw: e[0], text: e[0], escaped: n };
     }
   }
-}, O = class ze {
+}, H = class ze {
   tokens;
   options;
   state;
@@ -1789,7 +1789,7 @@ ${t}</tr>
     return t;
   }
   provideLexer(t = this.block) {
-    return t ? O.lex : O.lexInline;
+    return t ? H.lex : H.lexInline;
   }
   provideParser(t = this.block) {
     return t ? Z.parse : Z.parseInline;
@@ -1802,7 +1802,7 @@ ${t}</tr>
   Parser = Z;
   Renderer = be;
   TextRenderer = Ue;
-  Lexer = O;
+  Lexer = H;
   Tokenizer = ke;
   Hooks = ce;
   constructor(...t) {
@@ -1915,7 +1915,7 @@ ${t}</tr>
     return this.defaults = { ...this.defaults, ...t }, this;
   }
   lexer(t, e) {
-    return O.lex(t, e ?? this.defaults);
+    return H.lex(t, e ?? this.defaults);
   }
   parser(t, e) {
     return Z.parse(t, e ?? this.defaults);
@@ -1927,14 +1927,14 @@ ${t}</tr>
       if (typeof e > "u" || e === null) return a(new Error("marked(): input parameter is undefined or null"));
       if (typeof e != "string") return a(new Error("marked(): input parameter is of type " + Object.prototype.toString.call(e) + ", string expected"));
       if (s.hooks && (s.hooks.options = s, s.hooks.block = t), s.async) return (async () => {
-        let l = s.hooks ? await s.hooks.preprocess(e) : e, i = await (s.hooks ? await s.hooks.provideLexer(t) : t ? O.lex : O.lexInline)(l, s), o = s.hooks ? await s.hooks.processAllTokens(i) : i;
+        let l = s.hooks ? await s.hooks.preprocess(e) : e, i = await (s.hooks ? await s.hooks.provideLexer(t) : t ? H.lex : H.lexInline)(l, s), o = s.hooks ? await s.hooks.processAllTokens(i) : i;
         s.walkTokens && await Promise.all(this.walkTokens(o, s.walkTokens));
         let u = await (s.hooks ? await s.hooks.provideParser(t) : t ? Z.parse : Z.parseInline)(o, s);
         return s.hooks ? await s.hooks.postprocess(u) : u;
       })().catch(a);
       try {
         s.hooks && (e = s.hooks.preprocess(e));
-        let l = (s.hooks ? s.hooks.provideLexer(t) : t ? O.lex : O.lexInline)(e, s);
+        let l = (s.hooks ? s.hooks.provideLexer(t) : t ? H.lex : H.lexInline)(e, s);
         s.hooks && (l = s.hooks.processAllTokens(l)), s.walkTokens && this.walkTokens(l, s.walkTokens);
         let i = (s.hooks ? s.hooks.provideParser(t) : t ? Z.parse : Z.parseInline)(l, s);
         return s.hooks && (i = s.hooks.postprocess(i)), i;
@@ -1974,8 +1974,8 @@ A.Parser = Z;
 A.parser = Z.parse;
 A.Renderer = be;
 A.TextRenderer = Ue;
-A.Lexer = O;
-A.lexer = O.lex;
+A.Lexer = H;
+A.lexer = H.lex;
 A.Tokenizer = ke;
 A.Hooks = ce;
 A.parse = A;
@@ -1985,7 +1985,7 @@ A.use;
 A.walkTokens;
 A.parseInline;
 Z.parse;
-O.lex;
+H.lex;
 const es = ["src"], ts = ["innerHTML"], ns = {
   key: 0,
   class: "msg bot"
@@ -2160,7 +2160,7 @@ const es = ["src"], ts = ["innerHTML"], ns = {
       ], 512)
     ], 64));
   }
-}, Us = /* @__PURE__ */ Y(ds, [["__scopeId", "data-v-b302e0c0"]]), gt = "generic-module-google-maps", ps = 100, hs = 1e4;
+}, Fs = /* @__PURE__ */ Y(ds, [["__scopeId", "data-v-b302e0c0"]]), gt = "generic-module-google-maps", ps = 100, hs = 1e4;
 let ie = null;
 const ft = () => !!window.google?.maps?.places, gs = async () => {
   window.google?.maps?.importLibrary && await window.google.maps.importLibrary("places");
@@ -2266,7 +2266,7 @@ const ft = () => !!window.google?.maps?.places, gs = async () => {
     }, m = (h, _, $ = !1) => {
       const z = (h.address_components || []).find((E) => E.types.includes(_));
       return z ? $ ? z.short_name : z.long_name : "";
-    }, T = (h) => h.replace(/[\s,]+/g, " ").trim().toLowerCase(), H = (h) => {
+    }, T = (h) => h.replace(/[\s,]+/g, " ").trim().toLowerCase(), O = (h) => {
       if (!n.formatted) return h.formatted_address || h.name || "";
       const $ = [m(h, "route"), m(h, "street_number")].filter(Boolean).join(", "), z = m(h, "locality") || m(h, "administrative_area_level_3") || m(h, "postal_town"), E = m(h, "administrative_area_level_2", !0);
       return [(h.types || []).some((xt) => a.includes(xt)) && h.name && T(h.name) !== T($) ? h.name : "", $, z, E].filter(Boolean).join(", ") || h.formatted_address || "";
@@ -2292,7 +2292,7 @@ const ft = () => !!window.google?.maps?.places, gs = async () => {
         f = !1, c.value = !0, I(!1), r("coordinates", null);
         return;
       }
-      const $ = H(h);
+      const $ = O(h);
       f = !0, u.value = $;
       const z = _.lat(), E = _.lng();
       if (r("coordinates", { lat: z, lng: E }), i.value) {
@@ -2349,7 +2349,7 @@ const ft = () => !!window.google?.maps?.places, gs = async () => {
       ])) : M("", !0)
     ], 64));
   }
-}, Fs = /* @__PURE__ */ Y(ws, [["__scopeId", "data-v-61163f8b"]]), xs = 5e3, vs = "EUR", Ss = {
+}, Qs = /* @__PURE__ */ Y(ws, [["__scopeId", "data-v-61163f8b"]]), xs = 5e3, vs = "EUR", Ss = {
   anonymize_ip: !0,
   cookie_flags: "SameSite=None;Secure",
   cookie_domain: "auto",
@@ -2361,7 +2361,7 @@ const ft = () => !!window.google?.maps?.places, gs = async () => {
   personalization_storage: "denied",
   security_storage: "granted"
 }, Cs = (t) => t.replace(/^(?:www\.|test\.)+/, "");
-function Qs(t = {}) {
+function Ws(t = {}) {
   const {
     genericHostname: e,
     projectName: n = typeof window < "u" ? Cs(window.location.hostname) : "",
@@ -2375,7 +2375,7 @@ function Qs(t = {}) {
   async function c() {
     if (!e)
       return u();
-    const m = e.endsWith("/") ? e : `${e}/`, T = new AbortController(), H = setTimeout(() => T.abort(), s);
+    const m = e.endsWith("/") ? e : `${e}/`, T = new AbortController(), O = setTimeout(() => T.abort(), s);
     try {
       const le = await (await fetch(
         `${m}analytics/tracking?project=${encodeURIComponent(n)}`,
@@ -2385,7 +2385,7 @@ function Qs(t = {}) {
     } catch {
       return u();
     } finally {
-      clearTimeout(H);
+      clearTimeout(O);
     }
     return u();
   }
@@ -2448,8 +2448,8 @@ function Qs(t = {}) {
           ...T
         });
       },
-      trackPurchase(m, T, H, re = a) {
-        typeof window.gtag < "u" && d() && window.gtag("event", "purchase", { transaction_id: m, value: H, currency: re, items: T });
+      trackPurchase(m, T, O, re = a) {
+        typeof window.gtag < "u" && d() && window.gtag("event", "purchase", { transaction_id: m, value: O, currency: re, items: T });
       },
       setUserProperty(m, T) {
         typeof window.gtag < "u" && d() && window.gtag("set", { [m]: T });
@@ -2462,7 +2462,7 @@ function Qs(t = {}) {
     }
   };
 }
-function Ws(t) {
+function Js(t) {
   return function(n) {
     typeof window > "u" || (t.initializeGoogleAnalytics(), n.config.globalProperties.$analytics = t.analytics, n.provide("analytics", t.analytics));
   };
@@ -2476,12 +2476,21 @@ function $s() {
     return !1;
   }
 }
+function Rs(t) {
+  const e = () => {
+    const r = document.getElementById("klaro-cookie-notice");
+    return r ? (r.removeAttribute("aria-labelledby"), r.setAttribute("aria-label", t), !0) : !1;
+  };
+  if (e()) return;
+  const n = new MutationObserver(() => e() && n.disconnect());
+  n.observe(document.body, { childList: !0, subtree: !0 }), setTimeout(() => n.disconnect(), 1e4);
+}
 function mt(t) {
   t.initializeGoogleAnalytics(), t.afterInitialization(() => {
     t.updateConsent({ analytics_storage: "granted", ad_storage: "granted" });
   });
 }
-const Rs = {
+const Ls = {
   it: {
     consentModal: {
       title: "Gestione dei Cookie",
@@ -2540,11 +2549,11 @@ const Rs = {
     poweredBy: "Powered by Klaro!"
   }
 };
-function Ls(t, e) {
+function _s(t, e) {
   return {
     version: 1,
     lang: "it",
-    translations: Rs,
+    translations: Ls,
     services: [
       {
         name: "googleAnalytics",
@@ -2583,21 +2592,21 @@ function Ls(t, e) {
     }
   };
 }
-function Js(t, e = {}) {
+function Ys(t, e = {}) {
   const { privacyPolicy: n = "/privacy-policy" } = e;
   return function() {
     if (typeof window > "u")
       return;
-    const s = Ls(t, n);
+    const s = _s(t, n);
     return window.klaroConfig = s, $s() && mt(t), new Promise((a) => {
       const l = () => import("./klaroLoader--73YDI-k.js").then(({ default: o }) => {
-        o.setup(s), window.klaro = o, a(o);
+        o.setup(s), Rs(s.translations[s.lang].consentModal.title), window.klaro = o, a(o);
       }), i = () => setTimeout(l, Ts);
       document.readyState === "complete" ? i() : window.addEventListener("load", i, { once: !0 });
     });
   };
 }
-const _s = { class: "cookie-settings" }, Is = {
+const Is = { class: "cookie-settings" }, Ms = {
   __name: "CookieSettings",
   props: {
     buttonText: {
@@ -2625,7 +2634,7 @@ const _s = { class: "cookie-settings" }, Is = {
     const e = () => {
       typeof window < "u" && window.klaro ? window.klaro.show(window.klaroConfig, !0) : console.warn("Klaro non è disponibile");
     };
-    return (n, r) => (b(), R("div", _s, [
+    return (n, r) => (b(), R("div", Is, [
       g(G, {
         variant: t.variant,
         size: t.size,
@@ -2640,19 +2649,19 @@ const _s = { class: "cookie-settings" }, Is = {
       }, 8, ["variant", "size", "color", "prepend-icon"])
     ]));
   }
-}, Ys = /* @__PURE__ */ Y(Is, [["__scopeId", "data-v-eb0943fa"]]);
+}, Ks = /* @__PURE__ */ Y(Ms, [["__scopeId", "data-v-eb0943fa"]]);
 export {
-  Fs as AddressAutocomplete,
-  Gs as AuthManager,
-  Us as ChattyBot,
-  Ys as CookieSettings,
-  Zs as Password,
+  Qs as AddressAutocomplete,
+  Us as AuthManager,
+  Fs as ChattyBot,
+  Ks as CookieSettings,
+  Gs as Password,
   Ct as askChangePassword,
-  Qs as createAnalytics,
-  Ws as createAnalyticsPlugin,
-  er as createHttpClient,
-  Js as createKlaroPlugin,
-  tr as fileUtils,
+  Ws as createAnalytics,
+  Js as createAnalyticsPlugin,
+  tr as createHttpClient,
+  Ys as createKlaroPlugin,
+  nr as fileUtils,
   St as googleLogin,
   vt as login,
   At as registerUser,
