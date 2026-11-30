@@ -169,6 +169,35 @@ describe('createKlaroPlugin', () => {
     expect(instance.initializeGoogleAnalytics).not.toHaveBeenCalled();
   });
 
+  it('da un nome accessibile al dialog del banner, anche se compare dopo il setup', async () => {
+    const ready = createKlaroPlugin(fakeInstance())();
+    await vi.advanceTimersByTimeAsync(500);
+    await ready;
+
+    const dialog = document.createElement('div');
+    dialog.id = 'klaro-cookie-notice';
+    dialog.setAttribute('aria-labelledby', 'id-cookie-title');
+    document.body.appendChild(dialog);
+    await Promise.resolve();
+
+    expect(dialog.getAttribute('aria-label')).toBe('Gestione dei Cookie');
+    expect(dialog.hasAttribute('aria-labelledby')).toBe(false);
+    dialog.remove();
+  });
+
+  it('da un nome accessibile al dialog del banner gia\' presente al setup', async () => {
+    const dialog = document.createElement('div');
+    dialog.id = 'klaro-cookie-notice';
+    document.body.appendChild(dialog);
+
+    const ready = createKlaroPlugin(fakeInstance())();
+    await vi.advanceTimersByTimeAsync(500);
+    await ready;
+
+    expect(dialog.getAttribute('aria-label')).toBe('Gestione dei Cookie');
+    dialog.remove();
+  });
+
   it('la callback globale della config e\' un no-op innocuo', () => {
     createKlaroPlugin(fakeInstance())();
 
