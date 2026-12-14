@@ -22,7 +22,7 @@
       <div
         v-show="message !== ''"
         :class="{msg: true, bot: index % 2 === 0, user: index % 2 !== 0}"
-        v-html="marked.parse(message)"
+        v-html="DOMPurify.sanitize(marked.parse(message))"
       />
       <!-- eslint-enable vue/no-v-html -->
 
@@ -99,6 +99,7 @@
 </template>
 
 <script setup>
+import DOMPurify from 'dompurify';
 import { marked } from 'marked';
 import icons from '@/utils/icons';
 import { storeToRefs } from 'pinia';
