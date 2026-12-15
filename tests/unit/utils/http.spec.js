@@ -157,7 +157,7 @@ describe('makeRequest - refresh del token scaduto', () => {
     expect(setToken).toHaveBeenCalledWith('');
   });
 
-  it('usa i default di configurazione (getToken/onError/onSessionExpired) quando non specificati', async () => {
+  it('senza getToken non legge il token da localStorage e usa gli altri default', async () => {
     localStorage.setItem('token', 'stored-token');
     let capturedToken;
     global.fetch = vi.fn(async (url, options) => {
@@ -169,7 +169,7 @@ describe('makeRequest - refresh del token scaduto', () => {
     client.makeRequest('/resource', 'GET', {}, vi.fn());
 
     await vi.waitFor(() => expect(global.alert).toHaveBeenCalledWith('Sessione scaduta'));
-    expect(capturedToken).toBe('stored-token');
+    expect(capturedToken).toBe('');
     localStorage.removeItem('token');
   });
 
