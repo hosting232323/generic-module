@@ -51,7 +51,7 @@ Opzioni di `createHttpClient` (tutte facoltative tranne `hostname`):
 | --- | --- | --- |
 | `hostname` | — | Base URL delle API. **Va sempre passato dal progetto ospite** (il modulo non legge nessun env: `import.meta.env` verrebbe risolto alla build del modulo, non dell'app). |
 | `authHeader` | `'Token'` | Nome dell'header di autenticazione. |
-| `getToken` | legge `localStorage.token` | Come recuperare il token. |
+| `getToken` | nessun token | Come recuperare il token. |
 | `setToken` | no-op | Come salvare il token (chiamato quando il server risponde con `new_token`). |
 | `router` | `undefined` | Istanza di vue-router, usata dal fallback di `onSessionExpired`. |
 | `onSessionExpired` | alert + redirect `/` | Chiamato quando il server risponde `status: 'session'`. |

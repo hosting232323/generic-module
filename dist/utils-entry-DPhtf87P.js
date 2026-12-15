@@ -38,7 +38,9 @@ Estensioni ammesse: ${B(n)}`;
   const {
     hostname: n,
     authHeader: a = "Token",
-    getToken: f = () => localStorage.getItem("token"),
+    // Di default nessun token: dove tenerlo lo decide l'app, e non in localStorage
+    // (un XSS lo leggerebbe).
+    getToken: f = () => "",
     setToken: i = () => {
     },
     router: p = void 0,
@@ -52,15 +54,15 @@ Estensioni ammesse: ${B(n)}`;
     onSessionExpired: D = () => {
       alert("Sessione scaduta"), p && p.push("/");
     }
-  } = t, S = (e, s = !1) => {
+  } = t, x = (e, s = !1) => {
     let u = {};
     return s ? u.Accept = "*/*" : u["Content-Type"] = "application/json", e && (u[a] = f()), u;
   };
-  let x = null, O = !1;
+  let S = null, O = !1;
   const M = (e) => String(e).startsWith(n), W = () => {
-    if (!x) {
+    if (!S) {
       const e = f();
-      x = fetch(`${n}${R}`, {
+      S = fetch(`${n}${R}`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -68,10 +70,10 @@ Estensioni ammesse: ${B(n)}`;
         },
         credentials: y
       }).then((s) => s.ok ? s.json() : null).then((s) => s && s.status === "ok" && s.access_token ? (i(s.access_token), !0) : !1).catch(() => !1).finally(() => {
-        x = null;
+        S = null;
       });
     }
-    return x;
+    return S;
   }, Z = () => F ? fetch(`${n}${F}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -100,21 +102,21 @@ Estensioni ammesse: ${B(n)}`;
       params: m = void 0,
       credentials: w = void 0
     } = u, h = b || n, E = new URL(`${h}${e}`);
-    m && Object.keys(m).forEach((r) => E.searchParams.append(r, m[r]));
+    m && Object.keys(m).forEach((o) => E.searchParams.append(o, m[o]));
     const l = {
       method: s,
-      headers: S(c)
+      headers: x(c)
     };
-    g !== void 0 && (l.body = JSON.stringify(g)), v(E, l, c, w || y).then((r) => {
-      if (c && r.status === 401)
+    g !== void 0 && (l.body = JSON.stringify(g)), v(E, l, c, w || y).then((o) => {
+      if (c && o.status === 401)
         return T({ status: "session", message: "Sessione scaduta" }), null;
-      if (!r.ok)
-        throw new Error(`Errore nella risposta del server: ${r.status} - ${r.statusText}`);
-      return r.json();
-    }).then((r) => {
-      r && P(r, d, c);
-    }).catch((r) => {
-      console.error("Errore nella richiesta:", r);
+      if (!o.ok)
+        throw new Error(`Errore nella risposta del server: ${o.status} - ${o.statusText}`);
+      return o.json();
+    }).then((o) => {
+      o && P(o, d, c);
+    }).catch((o) => {
+      console.error("Errore nella richiesta:", o);
     });
   }, q = (e) => typeof File < "u" && e instanceof File || typeof Blob < "u" && e instanceof Blob, U = (e) => {
     if (q(e))
@@ -143,26 +145,26 @@ Estensioni ammesse: ${B(n)}`;
         files: m = {},
         extensions: w = $,
         credentials: h = void 0
-      } = u, E = b || n, l = Object.keys(m).flatMap((o) => Q(o, m[o])), r = A.validateFiles(l.map((o) => o.file), w);
-      if (r) {
-        H(r), d && d({ status: "ko", message: r });
+      } = u, E = b || n, l = Object.keys(m).flatMap((r) => Q(r, m[r])), o = A.validateFiles(l.map((r) => r.file), w);
+      if (o) {
+        H(o), d && d({ status: "ko", message: o });
         return;
       }
       const k = new FormData();
-      k.append("data", JSON.stringify(g)), l.forEach((o) => k.append(o.name, o.file)), v(`${E}${e}`, {
+      k.append("data", JSON.stringify(g)), l.forEach((r) => k.append(r.name, r.file)), v(`${E}${e}`, {
         method: s,
-        headers: S(c, !0),
+        headers: x(c, !0),
         body: k
-      }, c, h || y).then((o) => {
-        if (c && o.status === 401)
+      }, c, h || y).then((r) => {
+        if (c && r.status === 401)
           return T({ status: "session", message: "Sessione scaduta" }), null;
-        if (!o.ok)
-          throw new Error(`Errore nella risposta del server: ${o.status} - ${o.statusText}`);
-        return o.json();
-      }).then((o) => {
-        o && P(o, d, c);
-      }).catch((o) => {
-        console.error("Errore nella richiesta:", o);
+        if (!r.ok)
+          throw new Error(`Errore nella risposta del server: ${r.status} - ${r.statusText}`);
+        return r.json();
+      }).then((r) => {
+        r && P(r, d, c);
+      }).catch((r) => {
+        console.error("Errore nella richiesta:", r);
       });
     },
     downloadRequest: (e, s = "GET", u = {}, d = null) => {
@@ -175,31 +177,31 @@ Estensioni ammesse: ${B(n)}`;
       let h, E;
       s == "GET" ? (h = new URL(`${w}${e}`), m && Object.keys(m).forEach((l) => h.searchParams.append(l, m[l])), E = {
         method: "GET",
-        headers: S(c)
+        headers: x(c)
       }) : (h = `${w}${e}`, E = {
         method: s,
-        headers: S(c),
+        headers: x(c),
         body: JSON.stringify(g)
       }), v(h, E, c).then(async (l) => {
         if (c && l.status === 401)
           throw T({ status: "session", message: "Sessione scaduta" }), new Error("Sessione scaduta");
         if (!l.ok)
           throw new Error(`Server error: ${l.status}`);
-        const r = l.headers.get("content-type");
-        if (r && r.includes("application/json")) {
+        const o = l.headers.get("content-type");
+        if (o && o.includes("application/json")) {
           const k = await l.json();
-          throw P(k, (o) => {
-            o.status === "ko" && H(o.message || "Errore durante il download");
+          throw P(k, (r) => {
+            r.status === "ko" && H(r.message || "Errore durante il download");
           }, c), new Error("Server returned JSON instead of a file");
         }
         return l.blob();
       }).then((l) => {
-        const r = URL.createObjectURL(l);
-        if (!window.open(r, "_blank")) {
-          const o = document.createElement("a");
-          o.href = r, document.body.appendChild(o), o.click(), document.body.removeChild(o);
+        const o = URL.createObjectURL(l);
+        if (!window.open(o, "_blank")) {
+          const r = document.createElement("a");
+          r.href = o, document.body.appendChild(r), r.click(), document.body.removeChild(r);
         }
-        setTimeout(() => URL.revokeObjectURL(r), 1e4);
+        setTimeout(() => URL.revokeObjectURL(o), 1e4);
       }).catch((l) => {
         console.error("Errore nel download:", l);
       }).finally(() => {

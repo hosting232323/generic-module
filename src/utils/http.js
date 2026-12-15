@@ -6,7 +6,9 @@ const createHttpClient = (config = {}) => {
   const {
     hostname: defaultHostname,
     authHeader = 'Token',
-    getToken = () => localStorage.getItem('token'),
+    // Di default nessun token: dove tenerlo lo decide l'app, e non in localStorage
+    // (un XSS lo leggerebbe).
+    getToken = () => '',
     setToken = () => {},
     router = undefined,
     allowedExtensions = fileUtils.defaultExtensions,
